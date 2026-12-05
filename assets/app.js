@@ -65,6 +65,34 @@
     catch (e) { toast('保存失败：浏览器存储满了'); }
   }
 
+  /* 版本化种子：只补缺失的课记录和任务，不覆盖用户已有修改 */
+  (function applySeed() {
+    var seed = window.WB_SEED;
+    if (!seed || !seed.v) return;
+    S.meta = S.meta || {};
+    if (S.meta.seedV === seed.v) return;
+    var fr = seed.fr || {};
+    Object.keys(fr).forEach(function (ck) {
+      if (!S.fr[ck]) S.fr[ck] = { lessons: {}, hw: [] };
+      var src = fr[ck].lessons || {};
+      Object.keys(src).forEach(function (n) {
+        var cur = S.fr[ck].lessons[n];
+        if (!cur || !cur.date) {
+          var rec = src[n];
+          S.fr[ck].lessons[n] = { date: rec.date || '', theme: rec.theme || '',
+            ppt: !!rec.ppt, hw: !!rec.hw, rev: rec.rev || {}, mastery: rec.mastery || 0 };
+        }
+      });
+    });
+    (seed.tasks || []).forEach(function (t) {
+      var exists = S.tasks.some(function (x) { return x.id === t.id || x.title === t.title; });
+      if (!exists) S.tasks.push({ id: t.id, title: t.title, cat: t.cat, course: t.course,
+        ddl: t.ddl || '', est: t.est || 30, pri: t.pri || '中', done: false });
+    });
+    S.meta.seedV = seed.v;
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+  })();
+
   var toastTimer;
   function toast(msg) {
     var t = $('#toast');
