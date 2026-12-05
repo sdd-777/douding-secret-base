@@ -1,5 +1,5 @@
 /* 豆丁の秘密基地 · Service Worker：秒开 + 离线可用 */
-var CACHE = 'douding-base-v13';
+var CACHE = 'douding-base-v14';
 var SHELL = [
   './', './index.html', './manifest.webmanifest',
   './assets/style.css', './assets/fonts.css',
@@ -25,12 +25,18 @@ self.addEventListener('activate', function (e) {
 });
 /* 静态资源：缓存优先，命中即秒开；后台静默更新，下次生效 */
 function staleWhileUpdate(req, e) {
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then(function (cached) {
+  /* 版本号在查询串里，必须按完整 URL 匹配；否则 ?v= 升级仍命中旧缓存。 */
+  e.respondWith(caches.match(req).then(function (cached) {
     var net = fetch(req).then(function (r) {
       if (r && r.status === 200) { var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
       return r;
     }).catch(function () { return null; });
-    return cached || net.then(function (r) { return r || caches.match('./index.html'); });
+    if (cached) return cached;
+    return net.then(function (r) {
+      if (r) return r;
+      var plain = req.url.split('?')[0];
+      return caches.match(plain).then(function (fallback) { return fallback || caches.match('./index.html'); });
+    });
   }));
 }
 self.addEventListener('fetch', function (e) {
