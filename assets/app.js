@@ -1031,23 +1031,29 @@
     e.preventDefault();
     deferredPrompt = e;
     var b = $('#btnInstall');
-    if (b) b.hidden = false;
+    if (b) b.textContent = '安装应用';
   });
   $('#btnInstall').addEventListener('click', function () {
     if (deferredPrompt) {
       deferredPrompt.prompt();
-      deferredPrompt.userChoice.then(function () {
+      deferredPrompt.userChoice.then(function (r) {
         deferredPrompt = null;
-        $('#btnInstall').hidden = true;
+        if (r && r.outcome === 'accepted') toast('正在安装…');
       });
     } else {
-      toast('点浏览器菜单里的「添加到主屏幕」');
+      toast('Chrome 菜单 → 「安装应用」；若无此项，点「添加到主屏幕」');
     }
   });
   window.addEventListener('appinstalled', function () {
-    $('#btnInstall').hidden = true;
-    toast('已装到桌面');
+    var b = $('#btnInstall');
+    if (b) { b.textContent = '已安装'; b.disabled = true; }
+    toast('安装完成');
   });
+  /* 已安装（standalone）时按钮转为不可用 */
+  if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) {
+    var b = $('#btnInstall');
+    if (b) { b.textContent = '已安装'; b.disabled = true; }
+  }
 
   /* ---------- 备份 ---------- */
   $('#btnExport').addEventListener('click', function () {

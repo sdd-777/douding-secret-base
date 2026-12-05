@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/mushroom-house.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261205e">
-<link rel="stylesheet" href="assets/style.css?v=20261205e">
+<link rel="stylesheet" href="assets/fonts.css?v=20261206a">
+<link rel="stylesheet" href="assets/style.css?v=20261206a">
 </head>
 <body>
 <div class="app">
@@ -70,7 +70,7 @@
         <div class="cell" id="gReviewCell"><span>复习</span><b id="chipReview">0</b><i></i></div>
         <div class="cell" id="gWaterCell"><span>饮水</span><b id="gWater">0</b><i></i></div>
         <div class="mob-actions">
-          <button class="btn-line sm" id="btnInstall" hidden>装到桌面</button>
+          <button class="btn-line sm" id="btnInstall">安装应用</button>
           <button class="btn-line sm" id="mExport">备份</button>
           <button class="btn-line sm" id="mImport">导入</button>
         </div>
@@ -315,14 +315,12 @@
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/feed.js?v=20261205e"></script>
-<script src="assets/app.js?v=20261205e"></script>
+<script src="data/feed.js?v=20261206a"></script>
+<script src="assets/app.js?v=20261206a"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
-if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('sw.js').catch(function () {});
-  });
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('sw.js').catch(function () {});
 }
 </script>
 </body>
