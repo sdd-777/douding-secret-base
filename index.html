@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/mushroom-house.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261206b">
-<link rel="stylesheet" href="assets/style.css?v=20261206b">
+<link rel="stylesheet" href="assets/fonts.css?v=20261206d">
+<link rel="stylesheet" href="assets/style.css?v=20261206d">
 </head>
 <body>
 <div class="app">
@@ -36,7 +36,7 @@
         <b>02</b><span>法语</span><em>基础法语 / 视听说</em>
       </button>
       <button class="nav-item" data-view="body">
-        <b>03</b><span>身体</span><em>喝水 · 锻炼 · 学习 · 化妆</em>
+        <b>03</b><span>打卡</span><em>喝水 · 早睡 · 锻炼 · 学习 · 化妆</em>
       </button>
       <button class="nav-item" data-view="task">
         <b>04</b><span>任务台</span><em>DDL · 排期</em>
@@ -167,18 +167,29 @@
         </div>
       </div>
 
+      <div class="block" id="mondayBlock">
+        <div class="sec-head"><h2><span class="sec-num">D</span>周一早八前复习</h2><span class="stamp" id="mondayStamp">截止 12.07 08:00</span></div>
+        <div id="mondayList" class="monday-list"></div>
+        <p class="hint">点击查看要点；复习完在下面打勾。周一 08:00 基础法语 I。</p>
+      </div>
+
       <div class="block">
-        <div class="sec-head"><h2><span class="sec-num">D</span>自学入口</h2><span class="stamp">Leçon 1–36</span></div>
+        <div class="sec-head"><h2><span class="sec-num">E</span>自学入口</h2><span class="stamp">Leçon 1–36</span></div>
         <div class="links" id="frLinks"></div>
       </div>
     </section>
 
-    <!-- ================= 03 身体 ================= -->
+    <!-- ================= 03 打卡 ================= -->
     <section class="view" id="view-body">
       <div class="grid-2">
         <div class="block">
-          <div class="sec-head">
-            <h2><span class="sec-num">A</span>饮水</h2>
+          <div class="sec-head"><img class="check-art" src="assets/check-sleep.svg" alt=""><h2><span class="sec-num">A</span>早睡打卡</h2><span class="stamp" id="sleepStreak">目标 23:30</span></div>
+          <div class="makeup-card"><button id="sleepToggle" class="makeup-btn sleep-btn" type="button"><span class="mk-mark">✓</span><b id="sleepLabel">今晚早睡了吗</b><em id="sleepTime">23:30 前躺下 · 点一下标记</em></button></div>
+          <div class="week" id="sleepWeek"></div><div id="sleepLog" class="ex-log"></div>
+          <p class="hint">睡前 1 小时洗漱 + 洗衣服；从 1:00 慢慢提前到 23:30。</p>
+        </div>
+        <div class="block">
+          <div class="sec-head"><img class="check-art" src="assets/check-water.svg" alt=""><h2><span class="sec-num">B</span>饮水</h2>
             <span class="stamp">目标 <input id="waterGoalInput" type="number" min="500" step="100" value="1800" class="goal-input"> ml · 还差 <b id="waterLeft">—</b></span>
           </div>
           <div class="ring-wrap">
@@ -204,7 +215,7 @@
         </div>
 
         <div class="block">
-          <div class="sec-head"><h2><span class="sec-num">B</span>锻炼</h2><span class="stamp" id="exWeek">本周 0 分钟</span></div>
+          <div class="sec-head"><img class="check-art" src="assets/check-exercise.svg" alt=""><h2><span class="sec-num">C</span>锻炼</h2><span class="stamp" id="exWeek">本周 0 分钟</span></div>
           <div class="ex-form">
             <select id="exType">
               <option>跑步</option><option>快走</option><option>力量</option>
@@ -222,7 +233,7 @@
 
       <div class="grid-2">
         <div class="block">
-          <div class="sec-head"><h2><span class="sec-num">C</span>学习打卡</h2><span class="stamp" id="studyWeek">本周 0 分钟</span></div>
+          <div class="sec-head"><img class="check-art" src="assets/check-study.svg" alt=""><h2><span class="sec-num">D</span>学习打卡</h2><span class="stamp" id="studyWeek">本周 0 分钟</span></div>
           <div class="ex-form study-form">
             <select id="studyType">
               <option>法语</option><option>法语视听说</option>
@@ -237,7 +248,7 @@
         </div>
 
         <div class="block">
-          <div class="sec-head"><h2><span class="sec-num">D</span>化妆打卡</h2><span class="stamp" id="makeupStreak">连续 0 天</span></div>
+          <div class="sec-head"><img class="check-art" src="assets/check-makeup.svg" alt=""><h2><span class="sec-num">E</span>化妆打卡</h2><span class="stamp" id="makeupStreak">连续 0 天</span></div>
           <div class="makeup-card">
             <button id="makeupToggle" class="makeup-btn" type="button">
               <span class="mk-mark">✓</span>
@@ -303,8 +314,12 @@
 
       <div class="block quiet schedule-block">
         <div class="schedule-text">
-          <div class="sec-head"><h2><span class="sec-num">C</span>课表 · 期末排班</h2><span class="stamp">待导入</span></div>
-          <p>把课表和期末考试安排发我（截图或文字都行），我排进这里，并倒推每门课的复习节点。在那之前，先把已知的 DDL 一条条加进来。</p>
+          <div class="sec-head"><h2><span class="sec-num">C</span>课表 · 期末排班</h2><span class="stamp" id="schedStamp">已导入</span></div>
+          <div class="sched-tabs" id="schedTabs"><button data-day="周一" class="on">一</button><button data-day="周二">二</button><button data-day="周三">三</button><button data-day="周四">四</button><button data-day="周五">五</button><button data-day="周六">六</button><button data-day="周日">日</button></div>
+          <div id="schedCourses" class="sched-list"></div>
+          <div class="sec-head" style="margin-top:14px"><h2><span class="sec-num">D</span>期末排班</h2></div>
+          <div id="examList" class="exam-list"></div>
+          <p class="hint" id="schedHint">已按你发的课表与期末排班导入；新增日程发我即可自动重排。</p>
         </div>
         <img class="schedule-art" src="assets/cats-umbrella.png" alt="" aria-hidden="true">
       </div>
@@ -315,9 +330,10 @@
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/seed.js?v=20261206b"></script>
-<script src="data/feed.js?v=20261206b"></script>
-<script src="assets/app.js?v=20261206b"></script>
+<script src="data/seed.js?v=20261206d"></script>
+<script src="data/schedule.js?v=20261206d"></script>
+<script src="data/feed.js?v=20261206d"></script>
+<script src="assets/app.js?v=20261206d"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {

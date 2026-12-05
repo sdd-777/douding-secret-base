@@ -1,10 +1,12 @@
 /* 豆丁の秘密基地 · Service Worker：秒开 + 离线可用 */
-var CACHE = 'douding-base-v8';
+var CACHE = 'douding-base-v10';
 var SHELL = [
   './', './index.html', './manifest.webmanifest',
   './assets/style.css', './assets/fonts.css',
   './assets/fonts/huifontp-sc-sub.woff2', './assets/fonts/honglei-banshu.woff2',
-  './assets/app.js', './data/lessons.js', './data/feed.js', './data/seed.js',
+  './assets/app.js', './data/lessons.js', './data/feed.js', './data/seed.js', './data/schedule.js',
+  './assets/check-water.svg', './assets/check-sleep.svg', './assets/check-exercise.svg',
+  './assets/check-study.svg', './assets/check-makeup.svg',
   './assets/mushroom-house.png', './assets/cats-umbrella.png',
   './assets/wash-blue.png', './assets/wash-green.png', './assets/wash-yellow.png',
   './assets/wash-pink.png', './assets/wash-rust.png',

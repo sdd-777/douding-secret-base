@@ -39,6 +39,7 @@
       ex: { log: {} },
       study: { log: {} },
       makeup: { log: {} },
+      sleep: { log: {} },
       fr: { base: { lessons: {}, hw: [] }, oral: { lessons: {}, hw: [] } },
       tasks: [],
       liveFeed: { at: '', cats: {} },
@@ -53,6 +54,7 @@
   if (!S.ex) S.ex = { log: {} };
   if (!S.study) S.study = { log: {} };
   if (!S.makeup) S.makeup = { log: {} };
+  if (!S.sleep) S.sleep = { log: {} };
   if (!S.fr) S.fr = { base: { lessons: {}, hw: [] }, oral: { lessons: {}, hw: [] } };
   if (!S.ui) S.ui = { course: 'base', cat: 'ai', filter: 'open', pf: 'all', auto: false };
   if (!S.tasks) S.tasks = [];
@@ -106,7 +108,7 @@
   var VIEW_META = {
     intel: { kicker: 'STATION 01 / 情报', title: '情报站', sub: 'AI 前沿 · 社会大事 · 时政热点 · 就业市场 · 企业出海', note: 'keep watching, keep wondering', wash: 'blue' },
     fr: { kicker: 'STATION 02 / 法语', title: '法语', sub: '基础法语 / 法语视听说 · 课后 D1、D3、D7 各过一遍', note: 'un peu chaque jour', wash: 'green' },
-    body: { kicker: 'STATION 03 / 身体', title: '身体', sub: '喝水 · 锻炼 · 学习 · 化妆，都是对自己的照顾', note: 'take care of yourself', wash: 'pink' },
+    body: { kicker: 'STATION 03 / 打卡', title: '打卡', sub: '早睡 · 喝水 · 锻炼 · 学习 · 化妆，都是对自己的照顾', note: 'take care of yourself', wash: 'pink' },
     task: { kicker: 'STATION 04 / 任务', title: '任务台', sub: '收口所有 DDL，按剩余时间倒排', note: 'one thing at a time', wash: 'yellow' }
   };
 
@@ -908,6 +910,101 @@
     save(); renderMakeup();
   });
 
+  /* ---------- 早睡打卡 ---------- */
+  function sleepStreak() {
+    var n = 0, d = ymd();
+    if (!S.sleep.log[d]) d = addDays(d, -1);
+    for (var i = 0; i < 400; i++) {
+      if (S.sleep.log[d]) { n++; d = addDays(d, -1); } else break;
+    }
+    return n;
+  }
+  function renderSleep() {
+    var rec = S.sleep.log[ymd()];
+    var btn = $('#sleepToggle');
+    if (!btn) return;
+    btn.classList.toggle('on', !!rec);
+    $('#sleepLabel').textContent = rec ? '昨晚早睡了' : '今晚早睡了吗';
+    $('#sleepTime').textContent = rec ? (rec.t + ' 标记') : '23:30 前躺下 · 点一下标记';
+    $('#sleepStreak').textContent = '连续 ' + sleepStreak() + ' 天';
+    var bars = [];
+    for (var j = 6; j >= 0; j--) {
+      var dd = addDays(ymd(), -j);
+      var on = !!S.sleep.log[dd];
+      bars.push('<div class="wbar"><i class="' + (on ? 'ok' : '') + '" style="height:' +
+        (on ? 44 : 5) + 'px;border-radius:50%"></i><span>' + dd.slice(5) + '</span></div>');
+    }
+    $('#sleepWeek').innerHTML = bars.join('');
+    var days = Object.keys(S.sleep.log).sort().reverse().slice(0, 7);
+    $('#sleepLog').innerHTML = days.length
+      ? days.map(function (d) {
+          return '<div class="ex-item"><span>' + d.slice(5) + ' ' + weekdayCN(d).slice(1) + '</span>' +
+            '<em>' + S.sleep.log[d].t + '</em></div>';
+        }).join('')
+      : '<p class="empty">还没有记录。</p>';
+  }
+  $('#sleepToggle').addEventListener('click', function () {
+    var d = ymd();
+    if (S.sleep.log[d]) { delete S.sleep.log[d]; toast('撤销今天的标记'); }
+    else { S.sleep.log[d] = { t: hhmm(new Date()) }; toast('早睡打卡，记下了'); }
+    save(); renderSleep();
+  });
+
+  /* ---------- 周一早八前法语复习督促 ---------- */
+  function renderMonday() {
+    var m = SC && SC.frenchMonday;
+    if (!m || !$('#mondayList')) return;
+    S.meta = S.meta || {};
+    if (!S.meta.mondayDone) S.meta.mondayDone = {};
+    var box = $('#mondayList');
+    box.innerHTML = m.items.map(function (x, i) {
+      var done = !!S.meta.mondayDone[i];
+      return '<div class="monday-item' + (done ? ' done' : '') + '" data-i="' + i + '">' +
+        '<b>' + (done ? '✓ ' : '○ ') + '第 ' + (i + 1) + ' 项</b>' + x + '</div>';
+    }).join('');
+    var left = dayDiff(ymd(), m.deadline.slice(0, 10));
+    $('#mondayStamp').textContent = left >= 0 ? ('距周一早八 ' + left + ' 天') : '周一早八已过';
+  }
+  $('#mondayList').addEventListener('click', function (e) {
+    var it = e.target.closest('.monday-item');
+    if (!it) return;
+    var i = it.dataset.i;
+    S.meta.mondayDone[i] = !S.meta.mondayDone[i];
+    save(); renderMonday();
+  });
+
+  /* ---------- 课表 · 期末排班 ---------- */
+  var SC = window.WB_SCHEDULE || null;
+  var schedDay = '周一';
+  function renderSchedule() {
+    if (!SC) return;
+    var list = SC.courses[schedDay] || [];
+    $('#schedCourses').innerHTML = list.length
+      ? list.map(function (c) {
+          return '<div class="sched-item"><span class="p">' + c.p + '</span>' +
+            '<span class="n">' + c.name + (c.note ? ' <em style="font-size:11px;color:var(--ink-3)">· ' + c.note + '</em>' : '') + '</span>' +
+            '<span class="pl">' + c.place + '</span></div>';
+        }).join('')
+      : '<p class="sched-empty">今天没有课，适合安排复习和番茄专注。</p>';
+    var today = ymd();
+    var exams = SC.exams.slice().filter(function (e) { return e.date; }).sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+    $('#examList').innerHTML = exams.map(function (e) {
+      var left = dayDiff(today, e.date);
+      var soon = left >= 0 && left <= 7;
+      return '<div class="exam-item' + (soon ? ' soon' : '') + '"><span class="d">' + e.date.slice(5) + '</span>' +
+        '<span class="n">' + e.name + '</span>' +
+        '<span class="t">' + e.time + (left >= 0 ? ' · 还有 ' + left + ' 天' : '') + '</span></div>';
+    }).join('');
+    $('#schedStamp').textContent = '已导入 ' + exams.length + ' 门';
+  }
+  $$('#schedTabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      schedDay = b.dataset.day;
+      $$('#schedTabs button').forEach(function (x) { x.classList.toggle('on', x === b); });
+      renderSchedule();
+    });
+  });
+
   /* =========================================================
      04 任务台
      ========================================================= */
@@ -1007,25 +1104,117 @@
     });
   });
 
-  $('#planBtn').addEventListener('click', function () {
-    var open = openTasks().slice().sort(function (a, b) {
+  /* ---------- 按时段 + 25 分钟番茄排期 ---------- */
+  function toMin(t) { var p = t.split(':'); return (+p[0]) * 60 + (+p[1]); }
+  function toTime(m) { return pad(Math.floor(m / 60)) + ':' + pad(m % 60); }
+  function classBusy(day) {
+    var R = SC && SC.routine;
+    var c = (SC && SC.courses[day]) || [];
+    var busy = [];
+    c.forEach(function (x) {
+      var p = x.p.split('-').map(function (n) { return SC.periods[n]; });
+      if (p.length === 2) busy.push({ s: toMin(p[0]), e: toMin(p[1]), label: x.name });
+    });
+    /* 固定生活时段 */
+    var wake = R ? R.wake[day === '周六' || day === '周日' ? 'weekend' : (c.some(function (k) { return k.note === '早八'; }) ? 'earlyClass' : 'noEarlyClass')] : '08:00';
+    var w = toMin(wake);
+    busy.push({ s: w, e: w + R.morningWashMin + R.breakfastMin, label: '洗漱 + 早饭' });
+    busy.push({ s: toMin('12:00'), e: toMin('12:00') + R.lunchMin + R.napMin, label: '午饭 + 午休' });
+    busy.push({ s: toMin('18:00'), e: toMin('18:00') + R.dinnerMin + R.afterDinnerWalkMin, label: '晚饭 + 散步' });
+    var sleep = toMin(R.sleepTarget);
+    busy.push({ s: sleep - R.winddownMin, e: sleep, label: '洗漱 + 洗衣服' });
+    return { busy: busy, wake: w, sleep: sleep };
+  }
+  function freeSlots(day) {
+    var R = SC.routine, info = classBusy(day);
+    var blocks = [
+      { s: info.wake + R.morningWashMin + R.breakfastMin + 15, e: toMin('11:55') },
+      { s: toMin('13:00'), e: toMin('17:30') },
+      { s: toMin('19:00'), e: info.sleep - R.winddownMin }
+    ];
+    var out = [];
+    blocks.forEach(function (b) {
+      if (b.e <= b.s) return;
+      var cur = b.s;
+      info.busy.sort(function (x, y) { return x.s - y.s; }).forEach(function (x) {
+        if (x.e <= cur || x.s >= b.e) return;
+        if (x.s - cur >= R.pomodoroMin) out.push({ s: cur, e: x.s });
+        cur = Math.max(cur, x.e);
+      });
+      if (b.e - cur >= R.pomodoroMin) out.push({ s: cur, e: b.e });
+    });
+    return out;
+  }
+  function reviewFor(date) {
+    if (!SC) return [];
+    var out = [];
+    SC.review.forEach(function (r) {
+      r.rounds.forEach(function (rd) {
+        var d = addDays(r.exam, rd.d);
+        if (d === date) out.push({ course: r.course, focus: rd.focus, note: rd.note, exam: r.exam });
+      });
+    });
+    return out;
+  }
+  function buildPlan(date) {
+    var day = weekdayCN(date), R = SC.routine;
+    var special = (SC.specialDays || []).filter(function (x) { return x.date === date; })[0];
+    if (special && special.noOtherTasks) {
+      var h = '<div class="plan-row special"><b>☀</b><span>' + special.label + ' · 今天只排地铁轻任务</span><em>不排其他任务</em></div>';
+      special.light.forEach(function (t) {
+        h += '<div class="plan-row"><b>' + t.min + '′</b><span>' + t.title + '</span><em>地铁上 · 25 分钟番茄</em></div>';
+      });
+      return h;
+    }
+    var slots = freeSlots(day);
+    var reviews = reviewFor(date);
+    var tasks = openTasks().slice().sort(function (a, b) {
       if ((a.ddl || '9999') !== (b.ddl || '9999')) return (a.ddl || '9999') < (b.ddl || '9999') ? -1 : 1;
       return priWeight(a.pri) - priWeight(b.pri);
     });
-    if (!open.length) { $('#planOut').innerHTML = '<p class="empty">没有待办，今天可以休息。</p>'; return; }
-    var budget = 150, used = 0, html = '';
-    open.forEach(function (t) {
-      if (used + t.est > budget + 20) return;
-      used += t.est;
-      html += '<div class="plan-row"><b>' + t.est + '′</b><span>' + t.title + '</span>' +
-        '<em>' + (t.ddl ? (t.ddl < ymd() ? '已逾期' : t.ddl.slice(5) + ' 截止') : '无 DDL') + '</em></div>';
+    var items = [];
+    reviews.forEach(function (r) {
+      items.push({ title: r.course + '复习 · ' + r.focus, min: 50,
+        tag: r.note || ('考前 ' + Math.abs(SC.review.filter(function (x) { return x.course === r.course; })[0].rounds.filter(function (q) { return addDays(r.exam, q.d) === date; })[0].d) + ' 天'),
+        note: r.note });
     });
-    html += '<div class="plan-row total"><b>' + used + '′</b><span>合计</span><em>' +
-      (used > 150 ? '超出预算，拆到明天' : '约 ' + (Math.round(used / 30) / 2) + ' 小时') + '</em></div>';
-    $('#planOut').innerHTML = html;
-    toast('按 DDL 和优先级排好了');
+    tasks.forEach(function (t) { items.push({ title: t.title, min: t.est || 30, tag: t.ddl ? t.ddl.slice(5) + ' 截止' : '无 DDL' }); });
+    var h = '', si = 0, ci = 0, total = 0, deferred = [];
+    var MAX_DAY = 12, MAX_ITEM = 4;
+    items.forEach(function (it) {
+      var need = Math.min(Math.ceil(it.min / R.pomodoroMin), MAX_ITEM);
+      if (need < Math.ceil(it.min / R.pomodoroMin)) deferred.push(it.title);
+      if (total >= MAX_DAY * R.pomodoroMin) { deferred.push(it.title); return; }
+      need = Math.min(need, MAX_DAY - Math.floor(total / R.pomodoroMin));
+      var placed = 0;
+      while (placed < need && si < slots.length) {
+        var sl = slots[si];
+        if (sl.e - sl.s < R.pomodoroMin) { si++; continue; }
+        var t0 = sl.s;
+        var sessions = Math.min(need - placed, Math.floor((sl.e - sl.s) / (R.pomodoroMin + R.breakMin)) + 1);
+        for (var k = 0; k < sessions; k++) {
+          h += '<div class="plan-row"><b>' + toTime(t0) + '</b><span>' + (k === 0 ? it.title : '继续 · ' + it.title) +
+            '</span><em>' + R.pomodoroMin + '′ 番茄 · ' + it.tag + '</em></div>' + (it.note && k === 0 ? '<div class="plan-note">' + it.note + '</div>' : '');
+          t0 += R.pomodoroMin + R.breakMin; total += R.pomodoroMin;
+        }
+        placed += sessions;
+        sl.s = t0;
+        if (sl.e - sl.s < R.pomodoroMin) si++;
+      }
+    });
+    if (!h) h = '<p class="empty">今天没有待办和复习节点。看书、出去逛逛，也是正事。</p>';
+    else {
+      h += '<div class="plan-row total"><b>' + total + '′</b><span>今日专注</span><em>约 ' + (Math.round(total / R.pomodoroMin)) + ' 个番茄 · 每 25 分钟休息 5 分钟</em></div>';
+      if (deferred.length) h += '<div class="plan-row quiet"><b>→</b><span>顺延明天：' + deferred.slice(0, 4).join('、') + (deferred.length > 4 ? ' 等' : '') + '</span><em>劳逸结合，不硬塞</em></div>';
+      h += '<div class="plan-row quiet"><b>☕</b><span>看书 / 出去逛逛</span><em>闲暇时 · 劳逸结合</em></div>';
+    }
+    return h;
+  }
+  $('#planBtn').addEventListener('click', function () {
+    if (!SC) { $('#planOut').innerHTML = '<p class="empty">日程数据未载入。</p>'; return; }
+    $('#planOut').innerHTML = buildPlan(ymd());
+    toast('已按课表、DDL 和复习节点排好');
   });
-
   $('#bulkToggle').addEventListener('click', function () {
     var b = $('#bulkBox');
     b.hidden = !b.hidden;
@@ -1110,6 +1299,7 @@
         if (!S.ex) S.ex = { log: {} };
         if (!S.study) S.study = { log: {} };
         if (!S.makeup) S.makeup = { log: {} };
+        if (!S.sleep) S.sleep = { log: {} };
         if (!S.fr) S.fr = { base: { lessons: {}, hw: [] }, oral: { lessons: {}, hw: [] } };
         if (!S.tasks) S.tasks = [];
         if (!S.liveFeed || typeof S.liveFeed !== 'object') S.liveFeed = { at: '', cats: {} };
@@ -1131,12 +1321,14 @@
     $$('#taskFilters .tab').forEach(function (x) { x.classList.toggle('on', x.dataset.filter === S.ui.filter); });
     $$('#pfTabs .tab').forEach(function (x) { x.classList.toggle('on', x.dataset.pf === S.ui.pf); });
     renderUnits(); renderReview(); renderHw(); renderLinks();
-    renderWater(); renderEx(); renderStudy(); renderMakeup();
+    renderWater(); renderEx(); renderStudy(); renderMakeup(); renderSleep(); renderMonday();
+    renderSchedule();
     renderTasks();
     syncChrome();
   }
 
   renderAll();
+  if (SC && $('#planOut')) $('#planOut').innerHTML = buildPlan(ymd());
   save();
   (function initNote() {
     var m = VIEW_META.intel;
