@@ -123,7 +123,7 @@ b,strong{font-weight:600}
 }
 .view-note::after{
   content:"";position:absolute;left:0;right:-8px;bottom:0;height:8px;
-  background-image:url(wash-blue.png);background-repeat:no-repeat;
+  background-image:url(wash-blue.webp);background-repeat:no-repeat;
   background-position:left center;background-size:100% 100%;
   opacity:.55;
 }
@@ -146,8 +146,8 @@ b,strong{font-weight:600}
 /* ---------- 栏目 ---------- */
 .block{border-top:1px solid var(--ink-2);padding-top:15px;margin-bottom:46px}
 .block.quiet{border-top-color:var(--rule-2)}
-.block.quiet p{font-size:16.5px;color:var(--ink-2);line-height:1.85;max-width:62ch;margin:0}
-/* 课表待导入：文字 + 雨中猫留白 */
+.block.quiet>.schedule-text>p.hint{font-size:16.5px;color:var(--ink-2);line-height:1.85;max-width:62ch;margin:0}
+/* 课表：文字 + 雨中猫留白 */
 .schedule-block{display:flex;justify-content:space-between;align-items:center;gap:28px;padding-top:18px}
 .schedule-text{flex:1;min-width:0}
 .schedule-art{width:190px;flex:0 0 auto;mix-blend-mode:multiply;opacity:.9}
@@ -182,7 +182,7 @@ b,strong{font-weight:600}
 /* 左侧一笔水彩 */
 .brief::before{
   content:"";position:absolute;left:-6px;top:8px;bottom:8px;width:14px;
-  background:url(wash-blue.png) center/100% 100% no-repeat;
+  background:url(wash-blue.webp) center/100% 100% no-repeat;
   opacity:.4;pointer-events:none;
 }
 .brief-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
@@ -447,7 +447,7 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 
 .plan-out{display:flex;flex-direction:column}
 .plan-row{
-  display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:baseline;
+  display:grid;grid-template-columns:17px 62px minmax(0,1fr) auto;gap:10px;align-items:baseline;
   padding:8px 2px;border-top:1px solid var(--rule);font-size:14.5px;
 }
 .plan-row:first-child{border-top:0}
@@ -573,7 +573,66 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 .monday-item{padding:10px 12px;border:1px solid var(--rule);border-radius:10px;background:rgba(255,255,255,.5);font-size:13px;line-height:1.7;cursor:pointer}
 .monday-item.done{background:#EFF3EB;color:var(--ink-3)}
 .monday-item b{display:block;font-size:12px;color:var(--ink-3);margin-bottom:2px}
-.plan-note{font-size:11px;color:var(--ink-3);margin:-2px 0 6px 46px;line-height:1.5}
+.plan-note{font-size:11px;color:var(--ink-3);margin:-2px 0 6px 89px;line-height:1.5}
+
+/* ---------- 任务台：时段计划 / DDL / 信息收件箱 ---------- */
+.plan-nav{gap:9px}
+.plan-date{border:1px solid var(--rule-2);background:rgba(253,251,245,.85);padding:3px 7px;font-size:13px;color:var(--ink)}
+.plan-hint{margin:0 0 8px}
+.plan-row .plan-check{width:15px;height:15px;accent-color:var(--accent-2);margin:0;transform:translateY(2px)}
+.plan-row .slot{font-size:12px;color:var(--accent-2);white-space:nowrap}
+.plan-row.done>span{text-decoration:line-through;color:var(--ink-3)}
+.plan-row.done .slot{text-decoration:none;color:var(--ink-3)}
+.plan-row .cheer{color:var(--accent-2);font-size:12px}
+.plan-row.special{grid-template-columns:17px 62px minmax(0,1fr) auto}
+.plan-row.total{grid-template-columns:17px 62px minmax(0,1fr) auto}
+.plan-row.quiet .slot{color:var(--ink-3)}
+
+.ddl-form{display:grid;grid-template-columns:minmax(0,1fr) 148px 108px 104px auto;gap:7px;margin-bottom:10px}
+.ddl-form input,.ddl-form select{border:1px solid var(--rule-2);background:rgba(253,251,245,.85);padding:7px 8px;min-width:0}
+.ddl-list{display:grid;gap:7px}
+.ddl-item{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:rgba(255,255,255,.48)}
+.ddl-item .left{font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.35}
+.ddl-item .left b{display:block;font-size:14px;font-weight:400;color:var(--ink-2)}
+.ddl-item .left.soon b{color:var(--alert)}
+.ddl-item .left.past b{color:var(--ink-3)}
+.ddl-item .ttl{font-size:14px;line-height:1.5}
+.ddl-item .meta{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-top:2px}
+.ddl-item .ddl-ops{display:flex;gap:8px;align-items:center;white-space:nowrap}
+.ddl-item button{border:0;background:none;color:var(--ink-3);font-size:12px;padding:2px 4px}
+.ddl-item button:hover{color:var(--alert)}
+.ddl-empty{font-size:13px;color:var(--ink-3);padding:8px 0}
+
+.inbox-text{width:100%;border:1px dashed var(--rule-2);border-radius:10px;background:rgba(255,255,255,.62);padding:10px 12px;resize:vertical;font-size:14px;line-height:1.6;min-height:92px}
+.inbox-text:focus{outline:none;border-color:var(--accent-2);background:var(--paper-3)}
+.drop-hint.active{border-color:var(--accent-2);background:rgba(138,158,124,.12);color:var(--ink-2)}
+.inbox-actions{gap:8px;margin-top:9px}
+.inbox-actions button{padding:5px 10px;font-size:13px}
+.inbox-results{display:grid;gap:8px;margin-top:10px}
+.inbox-item{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:10px;align-items:start;padding:9px 11px;border:1px solid var(--rule);border-radius:10px;background:rgba(255,255,255,.5)}
+.inbox-item input{width:15px;height:15px;accent-color:var(--accent-2);margin:3px 0 0}
+.inbox-item .ev-title{font-size:14px;line-height:1.5}
+.inbox-item .ev-meta{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-top:3px;line-height:1.6}
+.inbox-item .ev-ev{font-size:12px;color:var(--ink-3);margin-top:3px}
+.inbox-item .ev-pri{font-family:var(--mono);font-size:12px;border:1px solid var(--rule-2);border-radius:7px 2px 7px 2px/2px 7px 2px 7px;padding:1px 6px;color:var(--ink-3);white-space:nowrap}
+.inbox-item .ev-pri.P0{border-color:var(--alert);color:var(--alert)}
+.inbox-item .ev-pri.P1{border-color:var(--gold);color:#7A5B12}
+.inbox-item .ev-pri.P2{border-color:var(--accent);color:var(--accent-2)}
+
+@media(max-width:900px){
+  .ddl-form{grid-template-columns:1fr 1fr}
+  .ddl-form #ddlTitle{grid-column:1/-1}
+}
+@media(max-width:640px){
+  .plan-nav{gap:5px}
+  .plan-date{width:128px;padding:3px 4px}
+  .plan-row{grid-template-columns:17px 56px minmax(0,1fr);gap:8px}
+  .plan-row>em{grid-column:3;font-size:11px}
+  .ddl-form{grid-template-columns:1fr}
+  .ddl-item{grid-template-columns:60px minmax(0,1fr)}
+  .ddl-item .ddl-ops{grid-column:2}
+  .inbox-actions button{flex:1 1 auto}
+}
 
 /* ---------- 动态水杯 ---------- */
 .cup-wrap{position:relative;width:150px;height:190px;margin:2px auto 10px}

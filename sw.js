@@ -1,5 +1,5 @@
 /* 豆丁の秘密基地 · Service Worker：秒开 + 离线可用 */
-var CACHE = 'douding-base-v12';
+var CACHE = 'douding-base-v13';
 var SHELL = [
   './', './index.html', './manifest.webmanifest',
   './assets/style.css', './assets/fonts.css',
@@ -7,9 +7,9 @@ var SHELL = [
   './assets/app.js', './data/lessons.js', './data/feed.js', './data/seed.js', './data/water-inbox.js', './data/schedule.js',
   './assets/check-water.svg', './assets/check-sleep.svg', './assets/check-exercise.svg',
   './assets/check-study.svg', './assets/check-makeup.svg',
-  './assets/mushroom-house.png', './assets/cats-umbrella.png',
-  './assets/wash-blue.png', './assets/wash-green.png', './assets/wash-yellow.png',
-  './assets/wash-pink.png', './assets/wash-rust.png',
+  './assets/mushroom-house.webp', './assets/cats-umbrella.webp',
+  './assets/wash-blue.webp', './assets/wash-green.webp', './assets/wash-yellow.webp',
+  './assets/wash-pink.webp', './assets/wash-rust.webp',
   './icon-mushroom-192.png', './icon-mushroom-512.png'
 ];
 self.addEventListener('install', function (e) {

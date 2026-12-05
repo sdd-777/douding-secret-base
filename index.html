@@ -11,17 +11,17 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="豆丁基地">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="assets/mushroom-house.png" type="image/png">
+<link rel="icon" href="icon-mushroom-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261206f">
-<link rel="stylesheet" href="assets/style.css?v=20261206f">
+<link rel="stylesheet" href="assets/fonts.css?v=20261206h">
+<link rel="stylesheet" href="assets/style.css?v=20261206h">
 </head>
 <body>
 <div class="app">
 
   <aside class="spine">
     <div class="brand">
-      <img src="assets/mushroom-house.png" alt="" aria-hidden="true">
+      <img src="assets/mushroom-house.webp" alt="" aria-hidden="true">
       <div class="brand-txt">
         <b>豆丁の秘密基地</b>
         <span id="brandDate">2026.12.04</span>
@@ -281,28 +281,56 @@
     <section class="view" id="view-task">
       <div class="block">
         <div class="sec-head">
-          <h2><span class="sec-num">A</span>今日焦点</h2>
-          <div class="tabs">
-            <button class="tab" id="planBtn">排今天的计划</button>
-            <button class="tab" id="bulkToggle">批量粘贴</button>
+          <h2><span class="sec-num">A</span>时段计划</h2>
+          <div class="tabs plan-nav">
+            <button class="tab" id="planPrev" title="前一天">←</button>
+            <input type="date" id="planDate" class="plan-date" aria-label="计划日期">
+            <button class="tab" id="planNext" title="后一天">→</button>
+            <button class="tab on" id="planBtn">重新排</button>
           </div>
         </div>
+        <p class="hint plan-hint">25 分钟一段，休息 5 分钟。已避开上课、考试、吃饭、出行和睡前洗漱。</p>
         <div class="plan-out" id="planOut"></div>
-        <div class="bulk" id="bulkBox" hidden>
-          <p class="hint">一行一条：标题 | 2026-12-10 | 40 | 高</p>
-          <textarea id="bulkText" rows="4" placeholder="法语 Leçon 6 作业 | 2026-12-08 | 40 | 高
-视听说 U2 复述 | 2026-12-10 | 30 | 中"></textarea>
-          <button class="btn" id="bulkAdd">导入</button>
+      </div>
+
+      <div class="block" id="ddlBlock">
+        <div class="sec-head"><h2><span class="sec-num">B</span>DDL 小本子</h2><span class="stamp" id="ddlStamp">—</span></div>
+        <div class="ddl-form">
+          <input id="ddlTitle" placeholder="要记住的截止事项，例如：交法语作业">
+          <input id="ddlDate" type="date" aria-label="截止日期">
+          <input id="ddlTime" type="time" aria-label="截止时间">
+          <select id="ddlKind"><option>作业</option><option>考试</option><option>报名</option><option>其他</option></select>
+          <button class="btn" id="ddlAdd">记上</button>
         </div>
+        <div id="ddlList" class="ddl-list"></div>
+      </div>
+
+      <div class="block" id="inboxBlock">
+        <div class="sec-head"><h2><span class="sec-num">C</span>信息收件箱</h2><span class="stamp">截图 · 剪贴板 · 文字</span></div>
+        <p class="hint">把通知、群聊、课表截图里的文字丢进来，自动挑出 DDL / 考试 / 调课 / 报名，再勾进任务台。图片转文字要联网。</p>
+        <textarea id="inboxText" class="inbox-text" rows="4" placeholder="粘贴通知文字，或把截图直接拖到这里／按 Ctrl+V 粘贴…"></textarea>
+        <div class="drop-hint" id="inboxDrop">截图可以直接粘贴或拖进来；也可以选图片和 txt / md 文件。</div>
+        <input type="file" id="inboxFile" accept="image/*,.txt,.md,.html,.json" multiple hidden>
+        <div class="btn-row inbox-actions">
+          <button class="btn-line sm" id="inboxClipboard">读剪贴板文字</button>
+          <button class="btn-line sm" id="inboxFileBtn">选图片 / 文件</button>
+          <button class="btn-line sm" id="inboxOCR">图片转文字</button>
+          <button class="btn" id="inboxExtract">开始提取</button>
+          <button class="btn-line sm" id="inboxToTasks">选中加入任务台</button>
+          <button class="btn-line sm" id="inboxClear">清空</button>
+        </div>
+        <p class="hint" id="inboxStatus">还没放入内容。</p>
+        <div id="inboxResults" class="inbox-results"></div>
       </div>
 
       <div class="block">
         <div class="sec-head">
-          <h2><span class="sec-num">B</span>清单</h2>
+          <h2><span class="sec-num">D</span>清单</h2>
           <div class="tabs" id="taskFilters">
             <button class="tab on" data-filter="open">未完成<b></b></button>
             <button class="tab" data-filter="done">已完成</button>
             <button class="tab" data-filter="all">全部</button>
+            <button class="tab" id="bulkToggle">批量粘贴</button>
           </div>
         </div>
 
@@ -322,20 +350,27 @@
           <button id="tAdd" class="btn">加入</button>
         </div>
 
+        <div class="bulk" id="bulkBox" hidden>
+          <p class="hint">一行一条：标题 | 2026-12-10 | 40 | 高</p>
+          <textarea id="bulkText" rows="4" placeholder="法语 Leçon 6 作业 | 2026-12-08 | 40 | 高
+视听说 U2 复述 | 2026-12-10 | 30 | 中"></textarea>
+          <button class="btn" id="bulkAdd">导入</button>
+        </div>
+
         <div id="taskList" class="tasks"></div>
         <p class="hint" id="taskSum"></p>
       </div>
 
       <div class="block quiet schedule-block">
         <div class="schedule-text">
-          <div class="sec-head"><h2><span class="sec-num">C</span>课表 · 期末排班</h2><span class="stamp" id="schedStamp">已导入</span></div>
-          <div class="sched-tabs" id="schedTabs"><button data-day="周一" class="on">一</button><button data-day="周二">二</button><button data-day="周三">三</button><button data-day="周四">四</button><button data-day="周五">五</button><button data-day="周六">六</button><button data-day="周日">日</button></div>
+          <div class="sec-head"><h2><span class="sec-num">E</span>课表 · 期末排班</h2><span class="stamp" id="schedStamp">载入中…</span></div>
+          <div class="sched-tabs" id="schedTabs"><button data-day="周一">一</button><button data-day="周二">二</button><button data-day="周三">三</button><button data-day="周四">四</button><button data-day="周五">五</button><button data-day="周六">六</button><button data-day="周日">日</button></div>
           <div id="schedCourses" class="sched-list"></div>
-          <div class="sec-head" style="margin-top:14px"><h2><span class="sec-num">D</span>期末排班</h2></div>
+          <div class="sec-head" style="margin-top:14px"><h2><span class="sec-num">F</span>期末排班</h2><span class="stamp">按日期先后</span></div>
           <div id="examList" class="exam-list"></div>
-          <p class="hint" id="schedHint">已按你发的课表与期末排班导入；新增日程发我即可自动重排。</p>
+          <p class="hint" id="schedHint">点星期切换课表；淡红是 7 天内要考的。新增日程发我即可自动重排。</p>
         </div>
-        <img class="schedule-art" src="assets/cats-umbrella.png" alt="" aria-hidden="true">
+        <img class="schedule-art" src="assets/cats-umbrella.webp" alt="" aria-hidden="true" loading="lazy">
       </div>
     </section>
   </main>
@@ -344,11 +379,11 @@
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/seed.js?v=20261206f"></script>
-<script src="data/water-inbox.js?v=20261206f"></script>
-<script src="data/schedule.js?v=20261206f"></script>
-<script src="data/feed.js?v=20261206f"></script>
-<script src="assets/app.js?v=20261206f"></script>
+<script src="data/seed.js?v=20261206h"></script>
+<script src="data/water-inbox.js?v=20261206h"></script>
+<script src="data/schedule.js?v=20261206h"></script>
+<script src="data/feed.js?v=20261206h"></script>
+<script src="assets/app.js?v=20261206h"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
