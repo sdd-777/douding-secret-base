@@ -1,3 +1,12 @@
+/* ふい字P · 简中补全版 */
+@font-face {
+  font-family: 'HuiFontP';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./fonts/huifontp-sc-sub.woff2) format('woff2');
+}
+
 /* ふい字P · 简中补全版已内嵌在 index.html（沙箱预览可加载） */
 
 /* 鸿雷板书简体 · 缺字兜底 */
