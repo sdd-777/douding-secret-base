@@ -1,5 +1,5 @@
 /* 豆丁の秘密基地 · Service Worker：秒开 + 离线可用 */
-var CACHE = 'douding-base-v5';
+var CACHE = 'douding-base-v6';
 var SHELL = [
   './', './index.html', './manifest.webmanifest',
   './assets/style.css', './assets/fonts.css',
@@ -36,6 +36,12 @@ self.addEventListener('fetch', function (e) {
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (/\/manifest\.webmanifest/.test(url.pathname)) {
+    e.respondWith(fetch(req).then(function (r) {
+      var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put('./manifest.webmanifest', copy); }); return r;
+    }).catch(function () { return caches.match('./manifest.webmanifest'); }));
+    return;
+  }
   if (/\/data\/feed\.js/.test(url.pathname)) {
     e.respondWith(fetch(req).then(function (r) {
       var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put('./data/feed.js', copy); }); return r;
