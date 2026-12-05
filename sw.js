@@ -1,5 +1,5 @@
 /* 豆丁の秘密基地 · Service Worker：离线可用 + 加速打开 */
-var CACHE = 'douding-base-v2';
+var CACHE = 'douding-base-v3';
 var SHELL = [
   './',
   './index.html',
