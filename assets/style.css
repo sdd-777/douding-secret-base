@@ -574,3 +574,41 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 .monday-item.done{background:#EFF3EB;color:var(--ink-3)}
 .monday-item b{display:block;font-size:12px;color:var(--ink-3);margin-bottom:2px}
 .plan-note{font-size:11px;color:var(--ink-3);margin:-2px 0 6px 46px;line-height:1.5}
+
+/* ---------- 动态水杯 ---------- */
+.cup-wrap{position:relative;width:150px;height:190px;margin:2px auto 10px}
+.cup-paper{position:absolute;left:16px;top:28px;width:118px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(168,201,214,.18),rgba(168,201,214,0) 70%)}
+.cup-svg{position:relative;width:100%;height:100%;overflow:visible}
+.cup-glass{fill:rgba(255,255,255,.42);stroke:#9DB7BE;stroke-width:2.2;stroke-linejoin:round}
+.cup-rim{fill:none;stroke:#9DB7BE;stroke-width:2.2;stroke-linecap:round}
+.cup-shine{fill:none;stroke:#fff;stroke-width:3;opacity:.75;stroke-linecap:round}
+.cup-marks line{stroke:#A8BEC4;stroke-width:1.4;stroke-linecap:round}
+#waterFill{transition:y .8s cubic-bezier(.22,.61,.36,1),height .8s cubic-bezier(.22,.61,.36,1)}
+#waterWave{transition:d .8s cubic-bezier(.22,.61,.36,1);animation:waterSway 3.2s ease-in-out infinite}
+@keyframes waterSway{0%,100%{transform:translateX(-3px)}50%{transform:translateX(3px)}}
+.cup-txt{position:absolute;inset:44px 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+.cup-txt b{font-family:var(--mono);font-size:30px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.cup-txt span{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--ink-3);margin-top:2px}
+.cup-txt em{font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--ink-3);margin-top:5px;background:rgba(255,255,255,.6);padding:1px 6px;border-radius:8px}
+@media(max-width:640px){.cup-wrap{width:132px;height:168px}.cup-txt{inset:40px 0 auto}.cup-txt b{font-size:26px}.cup-txt em{font-size:9.5px}}
+
+/* ---------- 早睡渐进计划 ---------- */
+.sleep-plan{display:grid;gap:5px;margin:2px 0 8px}
+.sleep-row{display:grid;grid-template-columns:66px 78px 1fr 62px 30px;gap:6px;align-items:center;padding:6px 8px;border:1px solid var(--rule);border-radius:9px;background:rgba(255,255,255,.4);font-size:12px}
+.sleep-row.today{background:#F1ECF8;border-color:#B9AACE}
+.sp-date{color:var(--ink-2);font-family:var(--mono)}
+.sp-date em{font-style:normal;font-size:10px;color:var(--ink-3)}
+.sp-goal{color:var(--ink-3);font-size:11px}
+.sp-goal b{color:var(--ink);font-size:13px}
+.sp-actual{color:var(--ink-2)}
+.sleep-time{width:82px;max-width:100%;border:0;border-bottom:1px dashed var(--rule-2);background:none;font-family:var(--mono);font-size:12px;color:var(--ink);padding:1px}
+.sp-st{font-size:10.5px;text-align:right}
+.sp-ok{color:#6F9A73}.sp-mid{color:#B08A50}.sp-late{color:#B4634F}.sp-miss{color:var(--ink-3)}.sp-today{color:#8C7BA8}.sp-wait{color:var(--ink-3)}
+.sp-btn{border:1px solid #CFC4E0;background:rgba(154,143,184,.09);border-radius:7px;padding:2px 0;font-family:var(--mono);font-size:12px;color:var(--ink);cursor:pointer}
+@media(max-width:640px){
+  .sleep-row{grid-template-columns:60px 1fr 58px 28px;gap:4px;padding:6px}
+  .sp-actual{grid-column:1/3;grid-row:2}
+  .sleep-time{width:92px}
+  .sp-st{grid-column:3;grid-row:2}
+  .sp-btn{grid-column:4;grid-row:1/3}
+}

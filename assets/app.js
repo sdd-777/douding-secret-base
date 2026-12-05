@@ -95,6 +95,22 @@
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
   })();
 
+  /* 聊天里回复的喝水量：按 id 去重合并，跨会话同步 */
+  (function applyWaterInbox() {
+    var box = window.WB_WATER_INBOX;
+    if (!box || !box.length) return;
+    var changed = false;
+    box.forEach(function (w) {
+      var d = w.d || '';
+      if (!d || !w.ml) return;
+      var arr = S.water.log[d] || (S.water.log[d] = []);
+      if (arr.some(function (x) { return x.id === w.id; })) return;
+      arr.push({ id: w.id, t: w.t || '', ml: +w.ml, note: w.note || '聊天回复' });
+      changed = true;
+    });
+    if (changed) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  })();
+
   var toastTimer;
   function toast(msg) {
     var t = $('#toast');
@@ -714,12 +730,18 @@
   function renderWater() {
     var tot = waterToday();
     var goal = S.water.goal;
-    var C = 2 * Math.PI * 82;
-    var arc = $('#waterArc');
-    arc.style.strokeDasharray = C;
-    arc.style.strokeDashoffset = C * (1 - Math.min(1, tot / goal));
+    var pct = Math.min(1, tot / goal);
+    var top = 182 - 140 * pct;
+    var fill = $('#waterFill');
+    if (fill) {
+      fill.setAttribute('y', top.toFixed(1));
+      fill.setAttribute('height', (182 - top).toFixed(1));
+      var wave = $('#waterWave');
+      if (wave) wave.setAttribute('d', 'M0 ' + top.toFixed(1) + ' q20 -6 40 0 t40 0 t40 0 t40 0 v20 H0 Z');
+    }
     $('#waterVal').textContent = tot;
-    $('#waterCups').textContent = Math.round(tot / 250) + ' 杯';
+    var cups = (tot / 520).toFixed(1).replace(/\.0$/, '');
+    $('#waterCups').textContent = cups + ' 杯（520ml 保温杯）';
     $('#waterGoalInput').value = goal;
     var left = $('#waterLeft');
     if (left) left.textContent = tot >= goal ? '达标' : (goal - tot) + ' ml';
@@ -727,7 +749,7 @@
     var arr = S.water.log[ymd()] || [];
     $('#waterLog').innerHTML = arr.length
       ? arr.map(function (x) {
-          return '<div class="ex-item"><span>' + x.t + '</span><em>+' + x.ml + ' ml</em></div>';
+          return '<div class="ex-item"><span>' + x.t + (x.note ? ' · ' + x.note : '') + '</span><em>+' + x.ml + ' ml</em></div>';
         }).join('')
       : '<p class="empty">今天还没喝。点上面按钮记一杯。</p>';
 
@@ -910,44 +932,67 @@
     save(); renderMakeup();
   });
 
-  /* ---------- 早睡打卡 ---------- */
-  function sleepStreak() {
-    var n = 0, d = ymd();
-    if (!S.sleep.log[d]) d = addDays(d, -1);
-    for (var i = 0; i < 400; i++) {
-      if (S.sleep.log[d]) { n++; d = addDays(d, -1); } else break;
-    }
-    return n;
+  /* ---------- 早睡打卡 · 一周渐进计划 ---------- */
+  function bedMin(t) {
+    var p = (t || '00:00').split(':');
+    var m = (+p[0]) * 60 + (+p[1]);
+    if (m < 12 * 60) m += 24 * 60;   /* 00:xx / 01:xx 视为次日凌晨 */
+    return m;
+  }
+  function sleepTargetOn(d) {
+    var plan = SC && SC.routine && SC.routine.sleepPlan;
+    if (!plan || !plan.length) return '00:30';
+    var hit = plan.filter(function (x) { return x.d === d; })[0];
+    if (hit) return hit.target;
+    if (d < plan[0].d) return plan[0].target;
+    return plan[plan.length - 1].target;
   }
   function renderSleep() {
-    var rec = S.sleep.log[ymd()];
-    var btn = $('#sleepToggle');
-    if (!btn) return;
-    btn.classList.toggle('on', !!rec);
-    $('#sleepLabel').textContent = rec ? '昨晚早睡了' : '今晚早睡了吗';
-    $('#sleepTime').textContent = rec ? (rec.t + ' 标记') : '23:30 前躺下 · 点一下标记';
-    $('#sleepStreak').textContent = '连续 ' + sleepStreak() + ' 天';
-    var bars = [];
-    for (var j = 6; j >= 0; j--) {
-      var dd = addDays(ymd(), -j);
-      var on = !!S.sleep.log[dd];
-      bars.push('<div class="wbar"><i class="' + (on ? 'ok' : '') + '" style="height:' +
-        (on ? 44 : 5) + 'px;border-radius:50%"></i><span>' + dd.slice(5) + '</span></div>');
-    }
-    $('#sleepWeek').innerHTML = bars.join('');
-    var days = Object.keys(S.sleep.log).sort().reverse().slice(0, 7);
-    $('#sleepLog').innerHTML = days.length
-      ? days.map(function (d) {
-          return '<div class="ex-item"><span>' + d.slice(5) + ' ' + weekdayCN(d).slice(1) + '</span>' +
-            '<em>' + S.sleep.log[d].t + '</em></div>';
-        }).join('')
-      : '<p class="empty">还没有记录。</p>';
+    var box = $('#sleepPlan');
+    if (!box || !SC || !SC.routine || !SC.routine.sleepPlan) return;
+    var today = ymd();
+    var plan = SC.routine.sleepPlan;
+    var html = plan.map(function (x) {
+      var rec = S.sleep.log[x.d];
+      var isToday = x.d === today;
+      var passed = x.d < today;
+      var st = '';
+      if (rec) {
+        var diff = bedMin(rec.t) - bedMin(x.target);
+        st = diff <= 15 ? '<span class="sp-ok">达标</span>'
+           : diff <= 45 ? '<span class="sp-mid">晚 ' + diff + ' 分</span>'
+           : '<span class="sp-late">晚 ' + diff + ' 分</span>';
+      } else if (passed) st = '<span class="sp-miss">未记录</span>';
+      else if (isToday) st = '<span class="sp-today">今晚</span>';
+      else st = '<span class="sp-wait">待打卡</span>';
+      var wd = weekdayCN(x.d);
+      return '<div class="sleep-row' + (isToday ? ' today' : '') + '">' +
+        '<span class="sp-date">' + x.d.slice(5) + ' <em>' + wd + '</em></span>' +
+        '<span class="sp-goal">目标 <b>' + x.target + '</b></span>' +
+        '<span class="sp-actual">' + (rec ? '实际 ' + rec.t : '<input type="time" class="sleep-time" data-d="' + x.d + '" value="' + x.target + '" step="300">') + '</span>' +
+        '<span class="sp-st">' + st + '</span>' +
+        '<button class="sp-btn" data-sleep="' + x.d + '" type="button">' + (rec ? '改' : '记') + '</button>' +
+        '</div>';
+    }).join('');
+    box.innerHTML = html;
+    var done = plan.filter(function (x) {
+      var rec = S.sleep.log[x.d];
+      return rec && (bedMin(rec.t) - bedMin(x.target) <= 15);
+    }).length;
+    $('#sleepStreak').textContent = '本周达标 ' + done + '/' + plan.length;
   }
-  $('#sleepToggle').addEventListener('click', function () {
-    var d = ymd();
-    if (S.sleep.log[d]) { delete S.sleep.log[d]; toast('撤销今天的标记'); }
-    else { S.sleep.log[d] = { t: hhmm(new Date()) }; toast('早睡打卡，记下了'); }
+  function saveSleepDay(d) {
+    var input = $('.sleep-time[data-d="' + d + '"]');
+    var t = input ? input.value : (S.sleep.log[d] ? S.sleep.log[d].t : '00:30');
+    if (!t) { toast('先选实际躺下时间'); return; }
+    S.sleep.log[d] = { t: t, target: sleepTargetOn(d), at: hhmm(new Date()) };
     save(); renderSleep();
+    var diff = bedMin(t) - bedMin(sleepTargetOn(d));
+    toast(diff <= 15 ? '达标，比目标还早或差不多，真棒' : '记下了，明天再提前一点就好');
+  }
+  $('#sleepPlan').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-sleep]');
+    if (b) saveSleepDay(b.dataset.sleep);
   });
 
   /* ---------- 周一早八前法语复习督促 ---------- */

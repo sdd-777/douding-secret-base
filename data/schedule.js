@@ -5,7 +5,16 @@ window.WB_SCHEDULE = {
   v: '20261205a',
   /* 作息基线 */
   routine: {
-    sleepTarget: '23:30',        // 早睡目标（从 1:00 逐步提前）
+    sleepTarget: '00:30',        // 一周渐进后的最终目标
+    sleepPlan: [
+      { d: '2026-12-06', target: '01:30' },
+      { d: '2026-12-07', target: '01:20' },
+      { d: '2026-12-08', target: '01:10' },
+      { d: '2026-12-09', target: '01:00' },
+      { d: '2026-12-10', target: '00:50' },
+      { d: '2026-12-11', target: '00:40' },
+      { d: '2026-12-12', target: '00:30' }
+    ],
     sleepOld: '01:00',
     winddownMin: 60,             // 睡前 1 小时洗漱 + 洗衣服
     morningWashMin: 10,

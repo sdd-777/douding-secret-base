@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/mushroom-house.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261206d">
-<link rel="stylesheet" href="assets/style.css?v=20261206d">
+<link rel="stylesheet" href="assets/fonts.css?v=20261206f">
+<link rel="stylesheet" href="assets/style.css?v=20261206f">
 </head>
 <body>
 <div class="app">
@@ -184,28 +184,42 @@
       <div class="grid-2">
         <div class="block">
           <div class="sec-head"><img class="check-art" src="assets/check-sleep.svg" alt=""><h2><span class="sec-num">A</span>早睡打卡</h2><span class="stamp" id="sleepStreak">目标 23:30</span></div>
-          <div class="makeup-card"><button id="sleepToggle" class="makeup-btn sleep-btn" type="button"><span class="mk-mark">✓</span><b id="sleepLabel">今晚早睡了吗</b><em id="sleepTime">23:30 前躺下 · 点一下标记</em></button></div>
-          <div class="week" id="sleepWeek"></div><div id="sleepLog" class="ex-log"></div>
-          <p class="hint">睡前 1 小时洗漱 + 洗衣服；从 1:00 慢慢提前到 23:30。</p>
+          <div class="sleep-plan" id="sleepPlan"></div>
+          <p class="hint">每天比前一天早 10 分钟，睡前 1 小时洗漱 + 洗衣服。填入实际躺下时间，系统会判断是否达标。</p>
         </div>
         <div class="block">
           <div class="sec-head"><img class="check-art" src="assets/check-water.svg" alt=""><h2><span class="sec-num">B</span>饮水</h2>
             <span class="stamp">目标 <input id="waterGoalInput" type="number" min="500" step="100" value="1800" class="goal-input"> ml · 还差 <b id="waterLeft">—</b></span>
           </div>
-          <div class="ring-wrap">
-            <svg viewBox="0 0 200 200" class="ring">
-              <circle cx="100" cy="100" r="82" class="ring-bg"></circle>
-              <circle cx="100" cy="100" r="82" class="ring-arc" id="waterArc"></circle>
+          <div class="cup-wrap">
+            <div class="cup-paper"></div>
+            <svg viewBox="0 0 160 200" class="cup-svg" aria-hidden="true">
+              <defs>
+                <clipPath id="cupClip"><path d="M35 42 L125 42 L116 168 Q114 182 100 182 L60 182 Q46 182 44 168 Z"></path></clipPath>
+                <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#B9DDE8"></stop><stop offset="1" stop-color="#7FB6CA"></stop>
+                </linearGradient>
+              </defs>
+              <path class="cup-glass" d="M35 42 L125 42 L116 168 Q114 182 100 182 L60 182 Q46 182 44 168 Z"></path>
+              <g clip-path="url(#cupClip)">
+                <rect id="waterFill" x="30" y="182" width="100" height="0" fill="url(#waterGrad)"></rect>
+                <path id="waterWave" d="M0 182 q20 -7 40 0 t40 0 t40 0 t40 0 v20 H0 Z" fill="#C9E7EF" opacity="0.9"></path>
+              </g>
+              <path class="cup-rim" d="M32 42 Q80 36 128 42"></path>
+              <path class="cup-shine" d="M52 62 q-6 38 -2 72"></path>
+              <g class="cup-marks">
+                <line x1="108" y1="70" x2="119" y2="70"></line>
+                <line x1="111" y1="106" x2="119" y2="106"></line>
+                <line x1="108" y1="142" x2="119" y2="142"></line>
+              </g>
             </svg>
-            <div class="ring-txt">
-              <b id="waterVal">0</b><span>ml</span><em id="waterCups">0 杯</em>
-            </div>
+            <div class="cup-txt"><b id="waterVal">0</b><span>ml</span><em id="waterCups">0 杯</em></div>
           </div>
           <div class="btn-row">
             <div class="quick">
-              <button data-water="200">+200</button>
-              <button data-water="350">+350</button>
-              <button data-water="500">+500</button>
+              <button data-water="260">半杯 260</button>
+              <button data-water="520">一杯 520</button>
+              <button data-water="180">一口 180</button>
             </div>
             <button class="btn-line sm" id="waterUndo">撤销</button>
           </div>
@@ -330,10 +344,11 @@
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/seed.js?v=20261206d"></script>
-<script src="data/schedule.js?v=20261206d"></script>
-<script src="data/feed.js?v=20261206d"></script>
-<script src="assets/app.js?v=20261206d"></script>
+<script src="data/seed.js?v=20261206f"></script>
+<script src="data/water-inbox.js?v=20261206f"></script>
+<script src="data/schedule.js?v=20261206f"></script>
+<script src="data/feed.js?v=20261206f"></script>
+<script src="assets/app.js?v=20261206f"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
