@@ -1,0 +1,36 @@
+name: 手机更新收件箱同步
+
+on:
+  schedule:
+    # 每 15 分钟读一次邮箱
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 读取邮件并写入收件箱
+        env:
+          IMAP_HOST: ${{ secrets.IMAP_HOST }}
+          IMAP_USER: ${{ secrets.IMAP_USER }}
+          IMAP_PASS: ${{ secrets.IMAP_PASS }}
+        run: python scripts/sync_inbox.py
+      - name: 提交更新
+        run: |
+          git config user.name "douding-bot"
+          git config user.email "douding-bot@users.noreply.github.com"
+          git add data/phone-inbox.js
+          if git diff --staged --quiet; then
+            echo "无新更新，跳过提交"
+          else
+            git commit -m "chore: 同步手机更新 $(date -u +%Y-%m-%dT%H:%M)"
+            git push
+          fi
