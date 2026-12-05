@@ -171,12 +171,8 @@
 
   function renderBrief() {
     var F = window.WB_FEED || { brief: [], updatedAt: '—' };
-    var lt = S.liveFeed.at ? (' · 实时 ' + S.liveFeed.at) : '';
-    $('#feedStamp').textContent = (F.updatedAt || '—') + lt;
+    $('#feedStamp').textContent = (F.updatedAt || '—');
     var lines = (F.brief || []).slice();
-    var liveN = 0;
-    CAT_KEYS.forEach(function (k) { liveN += (S.liveFeed.cats[k] || []).length; });
-    if (liveN) lines.unshift('实时：手机直连热榜抓到 ' + liveN + ' 条，已自动归类到五个分类，离线也能看。');
     $('#intelBrief').innerHTML = lines.map(function (s) { return '<li>' + s + '</li>'; }).join('');
   }
 
@@ -1115,9 +1111,5 @@
   })();
   $('#brandDate').textContent = ymd().replace(/-/g, '.');
   if (S.ui.auto) setAuto(true);
-  /* 启动即抓实时情报：在线更新，离线回落到 localStorage 缓存 */
-  setTimeout(function () {
-    if (navigator.onLine !== false) refreshFeed(true);
-    else refreshLive(true);
-  }, 300);
+  /* 启动不自动抓热榜：首屏只读静态精选，秒开。点「刷新情报」才联网。 */
 })();

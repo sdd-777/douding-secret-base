@@ -1,77 +1,52 @@
-/* 豆丁の秘密基地 · Service Worker：离线可用 + 加速打开 */
-var CACHE = 'douding-base-v3';
+/* 豆丁の秘密基地 · Service Worker：秒开 + 离线可用 */
+var CACHE = 'douding-base-v4';
 var SHELL = [
-  './',
-  './index.html',
-  './manifest.webmanifest',
-  './assets/style.css',
-  './assets/fonts.css',
-  './assets/app.js',
-  './data/lessons.js',
-  './data/feed.js',
-  './assets/mushroom-house.png',
-  './assets/cats-umbrella.png',
-  './assets/wash-blue.png',
-  './assets/wash-green.png',
-  './assets/wash-yellow.png',
-  './assets/wash-pink.png',
-  './assets/wash-rust.png',
-  './icon-192.png',
-  './icon-512.png'
+  './', './index.html', './manifest.webmanifest',
+  './assets/style.css', './assets/fonts.css',
+  './assets/fonts/huifontp-sc-sub.woff2', './assets/fonts/honglei-banshu.woff2',
+  './assets/app.js', './data/lessons.js', './data/feed.js',
+  './assets/mushroom-house.png', './assets/cats-umbrella.png',
+  './assets/wash-blue.png', './assets/wash-green.png', './assets/wash-yellow.png',
+  './assets/wash-pink.png', './assets/wash-rust.png',
+  './icon-192.png', './icon-512.png'
 ];
-
 self.addEventListener('install', function (e) {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(function (c) {
-    return Promise.all(SHELL.map(function (u) {
-      return c.add(u).catch(function () { return null; });
-    }));
+    return Promise.all(SHELL.map(function (u) { return c.add(u).catch(function () { return null; }); }));
   }));
 });
-
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== CACHE; })
-      .map(function (k) { return caches.delete(k); }));
+    return Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
-
+/* 静态资源：缓存优先，命中即秒开；后台静默更新，下次生效 */
+function staleWhileUpdate(req, e) {
+  e.respondWith(caches.match(req, { ignoreSearch: true }).then(function (cached) {
+    var net = fetch(req).then(function (r) {
+      if (r && r.status === 200) { var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
+      return r;
+    }).catch(function () { return null; });
+    return cached || net.then(function (r) { return r || caches.match('./index.html'); });
+  }));
+}
 self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;   /* 热榜/统计接口交给浏览器 */
-
-  /* 情报数据：联网优先，保证「刷新情报」拿到最新 */
+  if (url.origin !== self.location.origin) return;
   if (/\/data\/feed\.js/.test(url.pathname)) {
     e.respondWith(fetch(req).then(function (r) {
-      var copy = r.clone();
-      caches.open(CACHE).then(function (c) { c.put(req, copy); });
-      return r;
-    }).catch(function () { return caches.match(req, { ignoreSearch: true }); }));
+      var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put('./data/feed.js', copy); }); return r;
+    }).catch(function () { return caches.match('./data/feed.js'); }));
     return;
   }
-
-  /* 页面导航：联网优先，断网回落到缓存首页 */
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then(function (r) {
-      var copy = r.clone();
-      caches.open(CACHE).then(function (c) { c.put('./index.html', copy); });
-      return r;
-    }).catch(function () {
-      return caches.match('./index.html').then(function (r) {
-        return r || caches.match('./');
-      });
-    }));
+      var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put('./index.html', copy); }); return r;
+    }).catch(function () { return caches.match('./index.html').then(function (r) { return r || caches.match('./'); }); }));
     return;
   }
-
-  /* 静态资源：网络优先，断网回落缓存。保证改版后手机能立即拿到新代码 */
-  e.respondWith(fetch(req).then(function (r) {
-    if (r && r.status === 200) {
-      var copy = r.clone();
-      caches.open(CACHE).then(function (c) { c.put(req, copy); });
-    }
-    return r;
-  }).catch(function () { return caches.match(req, { ignoreSearch: true }); }));
+  staleWhileUpdate(req, e);
 });
