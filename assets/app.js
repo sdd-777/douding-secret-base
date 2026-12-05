@@ -43,6 +43,7 @@
       fr: { base: { lessons: {}, hw: [] }, oral: { lessons: {}, hw: [] } },
       tasks: [],
       ddl: [],
+      inboxIds: [],
       planDone: {},
       liveFeed: { at: '', cats: {} },
       ui: { course: 'base', cat: 'ai', filter: 'open', pf: 'all', auto: false },
@@ -61,6 +62,7 @@
   if (!S.ui) S.ui = { course: 'base', cat: 'ai', filter: 'open', pf: 'all', auto: false };
   if (!S.tasks) S.tasks = [];
   if (!S.ddl || !Array.isArray(S.ddl)) S.ddl = [];
+  if (!S.inboxIds || !Array.isArray(S.inboxIds)) S.inboxIds = [];
   if (!S.planDone || typeof S.planDone !== 'object') S.planDone = {};
   if (!S.ui.pf) S.ui.pf = 'all';
   if (!S.liveFeed || typeof S.liveFeed !== 'object') S.liveFeed = { at: '', cats: {} };
@@ -111,6 +113,41 @@
       if (arr.some(function (x) { return x.id === w.id; })) return;
       arr.push({ id: w.id, t: w.t || '', ml: +w.ml, note: w.note || '聊天回复' });
       changed = true;
+    });
+    if (changed) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  })();
+
+  /* 手机 WorkBuddy 通用更新：task / ddl / water，按 id 去重 */
+  (function applyPhoneInbox() {
+    var box = window.WB_PHONE_INBOX;
+    if (!box || !box.length) return;
+    S.inboxIds = S.inboxIds || [];
+    var changed = false;
+    function seen(id) { return S.inboxIds.indexOf(id) > -1; }
+    function mark(id) { if (!seen(id)) S.inboxIds.push(id); }
+    box.forEach(function (x) {
+      if (!x || !x.id || seen(x.id)) return;
+      var ok = false;
+      if (x.type === 'task' && x.title) {
+        if (!S.tasks.some(function (t) { return t.id === x.id || t.title === x.title; })) {
+          S.tasks.push({ id: x.id, title: x.title, cat: x.cat || '其他', course: x.course || '通识',
+            ddl: x.ddl || '', est: +x.est || 30, pri: x.pri || '中', done: false, source: '手机 WorkBuddy' });
+          ok = true;
+        }
+      } else if (x.type === 'ddl' && x.title) {
+        if (!S.ddl.some(function (d) { return d.id === x.id || d.title === x.title; })) {
+          S.ddl.push({ id: x.id, title: x.title, date: x.date || '', time: x.time || '',
+            kind: x.kind || '其他', done: false });
+          ok = true;
+        }
+      } else if (x.type === 'water' && x.d && +x.ml) {
+        var arr = S.water.log[x.d] || (S.water.log[x.d] = []);
+        if (!arr.some(function (w) { return w.id === x.id; })) {
+          arr.push({ id: x.id, t: x.t || '', ml: +x.ml, note: x.note || '手机 WorkBuddy' });
+          ok = true;
+        }
+      }
+      if (ok) { mark(x.id); changed = true; }
     });
     if (changed) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
   })();
