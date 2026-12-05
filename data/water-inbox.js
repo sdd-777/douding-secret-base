@@ -3,5 +3,6 @@
    格式：{ id:'inbox-YYYYMMDD-HHMM', d:'YYYY-MM-DD', t:'HH:MM', ml:数字, note:'来源' }
    前端按 id 去重合并进 localStorage，不会重复计数。 */
 window.WB_WATER_INBOX = [
-  { id: 'inbox-20261205-1422', d: '2026-12-05', t: '14:22', ml: 260, note: '12:30提醒 · 半杯（520ml 保温杯）' }
+  { id: 'inbox-20261205-1422', d: '2026-12-05', t: '14:22', ml: 260, note: '12:30提醒 · 半杯（520ml 保温杯）' },
+  { id: 'inbox-20261205-1533', d: '2026-12-05', t: '15:33', ml: 130, note: '15:30提醒 · 半杯的半杯' }
 ];
