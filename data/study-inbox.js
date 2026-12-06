@@ -8,5 +8,6 @@
 
    phase: start=开始 / done=完成；learned=学到了什么；min=这次学了多久（可空）。 */
 window.WB_STUDY_INBOX = [
-  { id:'study-20261206-1214', d:'2026-12-06', t:'12:14', phase:'start', title:'法语作业第五课练习', learned:'', min:0 }
+  { id:'study-20261206-1214', d:'2026-12-06', t:'12:14', phase:'start', title:'法语作业第五课练习', learned:'', min:0 },
+  { id:'study-20261206-1309', d:'2026-12-06', t:'13:09', phase:'done', title:'法语作业第五课练习', learned:'家具/衣服类词阴阳性；les/des 区分；单词含义与写法', min:0 }
 ];
