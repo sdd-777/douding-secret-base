@@ -1,39 +1,39 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-05 12:02（3/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-06 03:43（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-05 12:02",
+  updatedAt: "2026-12-06 03:43",
   brief: [
-    "AI：谷歌突然宣布淘汰P-256 CA证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？",
-    "出海：小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
-    "就业：我在体制内单位工作了十年，连续多次评为优秀获得嘉奖，前段时间单位提拔干部，我没获机会很失落应怎么办？",
-    "民生：沈海高速隧道事故亲历者发声"
+    "AI：英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
+    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
+    "就业：沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
+    "民生：1分钟了解吉坑隧道起火事故始末"
   ],
   ai: [
     {
       tag: "实时·知乎",
-      t: "谷歌突然宣布淘汰P-256 CA证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？",
-      s: "热度 193万 · 来自知乎实时热榜",
+      t: "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
+      s: "热度 102万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-05",
-      url: "https://www.zhihu.com/question/2112199119024427845",
+      d: "12-06",
+      url: "https://www.zhihu.com/question/2112321945593181625",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "怎么看 OpenAI  业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？",
-      s: "热度 193万 · 来自知乎实时热榜",
+      t: "怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？",
+      s: "热度 103万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-05",
-      url: "https://www.zhihu.com/question/2112231007864803989",
+      d: "12-06",
+      url: "https://www.zhihu.com/question/2112565731204375932",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
-      s: "热度 571万 · 来自知乎实时热榜",
+      t: "新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？",
+      s: "热度 301万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-05",
-      url: "https://www.zhihu.com/question/2112152076054688842",
+      d: "12-06",
+      url: "https://www.zhihu.com/question/2111981991000274495",
       live: true
     },
     {
@@ -87,93 +87,48 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·知乎",
-      t: "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
-      s: "热度 162万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-05",
-      url: "https://www.zhihu.com/question/2112275417541501345",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "沈海高速隧道事故亲历者发声",
-      s: "热度 34万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-05",
-      url: "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E6%25B2%2588%25E6%25B5%25B7%25E9%25AB%2598%25E9%2580%259F%25E9%259A%25A7%25E9%2581%2593%25E4%25BA%258B%25E6%2595%2585%25E4%25BA%25B2%25E5%258E%2586%25E8%2580%2585%25E5%258F%2591%25E5%25A3%25B0",
+      tag: "实时·百度",
+      t: "1分钟了解吉坑隧道起火事故始末",
+      s: "热度 618.3万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-06",
+      url: "https://www.baidu.com/s?wd=1%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%A7%8B%E6%9C%AB&tn=15007414_23_dg",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "隧道火灾多为烟熏致死 逃生者狂奔",
-      s: "热度 676.2万 · 来自百度实时热榜",
+      t: "隧道事故有遇难者是分拣鲍鱼苗女工",
+      s: "热度 647.0万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-05",
-      url: "https://www.baidu.com/s?wd=%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E5%A4%9A%E4%B8%BA%E7%83%9F%E7%86%8F%E8%87%B4%E6%AD%BB+%E9%80%83%E7%94%9F%E8%80%85%E7%8B%82%E5%A5%94&tn=15007414_23_dg",
+      d: "12-06",
+      url: "https://www.baidu.com/s?wd=%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%9C%89%E9%81%87%E9%9A%BE%E8%80%85%E6%98%AF%E5%88%86%E6%8B%A3%E9%B2%8D%E9%B1%BC%E8%8B%97%E5%A5%B3%E5%B7%A5&tn=15007414_23_dg",
       live: true
     },
     {
-      tag: "实时·百度",
-      t: "福建隧道事故亲历者：有人熏得全是灰",
-      s: "热度 704.0万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-05",
-      url: "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E4%BA%B2%E5%8E%86%E8%80%85%EF%BC%9A%E6%9C%89%E4%BA%BA%E7%86%8F%E5%BE%97%E5%85%A8%E6%98%AF%E7%81%B0&tn=15007414_23_dg",
+      tag: "实时·头条",
+      t: "未来房价还会不会涨",
+      s: "热度 43730513 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-06",
+      url: "https://www.toutiao.com/trending/7715991966437084722/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715991966437084722%22%2C%22hot_board_impr_id%22%3A%2220261206114315DCFD24CFB907BF4F57C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%AA%E6%9D%A5%E6%88%BF%E4%BB%B7%E8%BF%98%E4%BC%9A%E4%B8%8D%E4%BC%9A%E6%B6%A8%22%7D&rank=&style_id=40132&topic_id=7715991966437084722",
       live: true
     },
     {
-      tag: "实时·微博",
-      t: "唐嫣新剧一个月房贷还八万",
-      s: "热度 40万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-05",
-      url: "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E5%2594%2590%25E5%25AB%25A3%25E6%2596%25B0%25E5%2589%25A7%25E4%25B8%2580%25E4%25B8%25AA%25E6%259C%2588%25E6%2588%25BF%25E8%25B4%25B7%25E8%25BF%2598%25E5%2585%25AB%25E4%25B8%2587",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "华人厨师纽约地铁被殴打 已宣告身亡",
-      s: "热度 742.9万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-05",
-      url: "https://www.baidu.com/s?wd=%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E8%A2%AB%E6%AE%B4%E6%89%93+%E5%B7%B2%E5%AE%A3%E5%91%8A%E8%BA%AB%E4%BA%A1&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "致26死隧道事故逃生者在隧道内狂奔",
-      s: "热度 97万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-05",
-      url: "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E8%2587%25B426%25E6%25AD%25BB%25E9%259A%25A7%25E9%2581%2593%25E4%25BA%258B%25E6%2595%2585%25E9%2580%2583%25E7%2594%259F%25E8%2580%2585%25E5%259C%25A8%25E9%259A%25A7%25E9%2581%2593%25E5%2586%2585%25E7%258B%2582%25E5%25A5%2594",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "福建隧道火灾已致26人死亡",
-      s: "热度 771.3万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-05",
-      url: "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1&tn=15007414_23_dg",
+      tag: "实时·头条",
+      t: "宁德市委书记：尽快查清事故直接原因",
+      s: "热度 88062439 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-06",
+      url: "https://www.toutiao.com/trending/7715992730761839130/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715992730761839130%22%2C%22hot_board_impr_id%22%3A%2220261206114315DCFD24CFB907BF4F57C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AE%81%E5%BE%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%EF%BC%9A%E5%B0%BD%E5%BF%AB%E6%9F%A5%E6%B8%85%E4%BA%8B%E6%95%85%E7%9B%B4%E6%8E%A5%E5%8E%9F%E5%9B%A0%22%7D&rank=&style_id=40132&topic_id=7715992730761839130",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "沈海高速一隧道内发生交通事故，已致 26 人死亡，具体情况如何？隧道内发生事故该如何逃生？",
-      s: "热度 980万 · 来自知乎实时热榜",
+      t: "手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？",
+      s: "热度 481万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-05",
-      url: "https://www.zhihu.com/question/2112483284211069254",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "宁德福鼎隧道事故致26死",
-      s: "热度 750万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-05",
-      url: "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E5%25AE%2581%25E5%25BE%25B7%25E7%25A6%258F%25E9%25BC%258E%25E9%259A%25A7%25E9%2581%2593%25E4%25BA%258B%25E6%2595%2585%25E8%2587%25B426%25E6%25AD%25BB",
+      d: "12-06",
+      url: "https://www.zhihu.com/question/2111675083508937299",
       live: true
     },
     {
@@ -262,20 +217,11 @@ window.WB_FEED = {
   jobs: [
     {
       tag: "实时·知乎",
-      t: "我在体制内单位工作了十年，连续多次评为优秀获得嘉奖，前段时间单位提拔干部，我没获机会很失落应怎么办？",
-      s: "热度 151万 · 来自知乎实时热榜",
+      t: "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
+      s: "热度 249万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-05",
-      url: "https://www.zhihu.com/question/2106350314852967317",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "美国11月非农就业人数减少0.6万人，预估增加9万人，远低于市场预期，意味着什么？将带来哪些影响？",
-      s: "热度 193万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-05",
-      url: "https://www.zhihu.com/question/2112242057830065612",
+      d: "12-06",
+      url: "https://www.zhihu.com/question/2112665017787213643",
       live: true
     },
     {
@@ -328,15 +274,6 @@ window.WB_FEED = {
     }
   ],
   global: [
-    {
-      tag: "实时·知乎",
-      t: "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
-      s: "热度 162万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-05",
-      url: "https://www.zhihu.com/question/2112275417541501345",
-      live: true
-    },
     {
       scope: "境内",
       tag: "新规",
