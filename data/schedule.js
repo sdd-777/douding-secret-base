@@ -25,6 +25,9 @@ window.WB_SCHEDULE = {
     afterDinnerWalkMin: 10,
     pomodoroMin: 25,
     breakMin: 5,
+    longBreakMin: 20,          // 每 4 个番茄后长休
+    cycle: 4,                  // 4 个番茄一轮
+    maxBlockMin: 50,           // 单个任务块上限，超过就拆行
     wake: { earlyClass: '07:20', noEarlyClass: '08:30', weekend: '09:00' }
   },
   /* 课表：key = 周一..周日；节次按截图时间段 */
@@ -130,9 +133,21 @@ window.WB_SCHEDULE = {
       { d: -1, focus: '公式速记', note: '' }
     ]}
   ],
+  /* 固定日程（讲座 / 训练 / 约见）：与上课同等地占用时间，排期自动避让 */
+  events: [
+    { date: '2026-12-06', s: '19:00', e: '20:30', label: '学联内训讲座', place: '梯十二教室' },
+    { date: '2026-12-07', s: '19:00', e: '19:20', label: '语音训练', place: '红瓦楼526' }
+  ],
+  /* 法语练习册进度：1–16 课，已完成 6；4/8/12/16 留到其他课写完再补 */
+  frWorkbook: {
+    total: 16,
+    done: [6],
+    deferred: [4, 8, 12, 16],
+    minPerLesson: 45           // 写 + 批改一课
+  },
   /* 特殊日程：不排正式任务，只排地铁轻任务 */
   specialDays: [
-    { date: '2026-12-13', type: '出行', label: '和朋友出去玩',
+    { date: '2026-12-13', type: '出行', label: '和 miki citywalk',
       light: [
         { title: '法语听力：L09 听音频 1 遍', min: 25 },
         { title: '英语 shadow 跟读', min: 25 },

@@ -387,6 +387,12 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 .wbar span{font-family:var(--mono);font-size:12px;line-height:12px;color:var(--ink-3);white-space:nowrap}
 
 .ex-form{display:grid;grid-template-columns:1fr 84px auto;gap:7px;margin-bottom:4px}
+/* 锻炼表单：骑行等可填公里，输入框按需显隐 */
+.ex-form.exercise{display:flex;flex-wrap:wrap;align-items:center}
+.ex-form.exercise select{flex:1 1 110px;min-width:0}
+.ex-form.exercise input{width:80px;flex:0 0 auto}
+.ex-form.exercise #exKm{width:96px}
+.ex-form.exercise .btn{flex:0 0 auto}
 .ex-form select,.ex-form input{border:1px solid var(--rule-2);background:rgba(253,251,245,.85);padding:7px 9px}
 .ex-log{display:flex;flex-direction:column;margin-top:6px}
 .ex-item{display:flex;gap:10px;align-items:baseline;padding:7px 2px;border-top:1px solid var(--rule);font-size:14.5px}
@@ -603,6 +609,10 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 .plan-row.special{grid-template-columns:17px 62px minmax(0,1fr) auto}
 .plan-row.total{grid-template-columns:17px 62px minmax(0,1fr) auto}
 .plan-row.quiet .slot{color:var(--ink-3)}
+/* 长休息行：淡蓝底，弱化但可辨识 */
+.plan-row.rest{grid-template-columns:17px 62px minmax(0,1fr) auto;background:rgba(138,167,196,.10);border-radius:7px;border-top:0;margin:3px 0}
+.plan-row.rest b{color:var(--blue)}
+.plan-row.rest span{color:var(--ink-2)}
 
 .ddl-form{display:grid;grid-template-columns:minmax(0,1fr) 148px 108px 104px auto;gap:7px;margin-bottom:10px}
 .ddl-form input,.ddl-form select{border:1px solid var(--rule-2);background:rgba(253,251,245,.85);padding:7px 8px;min-width:0}

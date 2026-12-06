@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-mushroom-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261206k">
-<link rel="stylesheet" href="assets/style.css?v=20261206k">
+<link rel="stylesheet" href="assets/fonts.css?v=20261206m">
+<link rel="stylesheet" href="assets/style.css?v=20261206m">
 </head>
 <body>
 <div class="app">
@@ -230,18 +230,19 @@
 
         <div class="block">
           <div class="sec-head"><img class="check-art" src="assets/check-exercise.svg" alt=""><h2><span class="sec-num">C</span>锻炼</h2><span class="stamp" id="exWeek">本周 0 分钟</span></div>
-          <div class="ex-form">
+          <div class="ex-form exercise">
             <select id="exType">
-              <option>跑步</option><option>快走</option><option>力量</option>
-              <option>瑜伽</option><option>游泳</option><option>球类</option><option>拉伸</option>
+              <option>跑步</option><option>快走</option><option>骑行</option><option>力量</option>
+              <option>瑜伽</option><option>游泳</option><option>跳绳</option><option>球类</option><option>拉伸</option>
             </select>
-            <input id="exMin" type="number" min="5" step="5" value="30">
+            <input id="exMin" type="number" min="0" step="5" value="30" placeholder="分钟">
+            <input id="exKm" type="number" min="0" step="0.5" placeholder="公里" hidden>
             <button id="exAdd" class="btn">打卡</button>
           </div>
           <div id="exLog" class="ex-log"></div>
           <div class="week" id="exWeekBars"></div>
           <div id="exWeekList" class="ex-log"></div>
-          <p class="hint">每周三次、每次 30 分钟就够。走路上下课也算。</p>
+          <p class="hint">每周三次、每次 30 分钟就够。跑步/快走/骑行/游泳可填公里，跳绳这类只填时长；两个都填也行。</p>
         </div>
       </div>
 
@@ -293,7 +294,7 @@
             <button class="tab on" id="planBtn">重新排</button>
           </div>
         </div>
-        <p class="hint plan-hint">25 分钟一段，休息 5 分钟。已避开上课、考试、吃饭、出行和睡前洗漱。</p>
+        <p class="hint plan-hint">按真实时长排，25 分钟一个番茄、短休 5 分钟，每 4 个番茄长休 20 分钟。已避开上课、讲座、考试、吃饭、出行和睡前洗漱。</p>
         <div class="plan-out" id="planOut"></div>
       </div>
 
@@ -383,17 +384,17 @@
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/seed.js?v=20261206k"></script>
-<script src="data/water-inbox.js?v=20261206k"></script>
-<script src="data/study-inbox.js?v=20261206k"></script>
-<script src="data/phone-inbox.js?v=20261206k"></script>
-<script src="data/schedule.js?v=20261206k"></script>
-<script src="data/feed.js?v=20261206k"></script>
-<script src="assets/app.js?v=20261206k"></script>
+<script src="data/seed.js?v=20261206m"></script>
+<script src="data/water-inbox.js?v=20261206m"></script>
+<script src="data/study-inbox.js?v=20261206m"></script>
+<script src="data/phone-inbox.js?v=20261206m"></script>
+<script src="data/schedule.js?v=20261206m"></script>
+<script src="data/feed.js?v=20261206m"></script>
+<script src="assets/app.js?v=20261206m"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-  navigator.serviceWorker.register('sw.js?v=20261206k').catch(function () {});
+  navigator.serviceWorker.register('sw.js?v=20261206m').catch(function () {});
 }
 </script>
 </body>

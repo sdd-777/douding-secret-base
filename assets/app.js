@@ -46,6 +46,7 @@
       ddl: [],
       inboxIds: [],
       planDone: {},
+      frDone: [6],
       liveFeed: { at: '', cats: {} },
       ui: { course: 'base', cat: 'ai', filter: 'open', pf: 'all', auto: false },
       meta: { created: ymd() }
@@ -66,6 +67,7 @@
   if (!S.ddl || !Array.isArray(S.ddl)) S.ddl = [];
   if (!S.inboxIds || !Array.isArray(S.inboxIds)) S.inboxIds = [];
   if (!S.planDone || typeof S.planDone !== 'object') S.planDone = {};
+  if (!Array.isArray(S.frDone)) S.frDone = [6];
   if (!S.ui.pf) S.ui.pf = 'all';
   if (!S.liveFeed || typeof S.liveFeed !== 'object') S.liveFeed = { at: '', cats: {} };
   if (!S.liveFeed.cats || typeof S.liveFeed.cats !== 'object') S.liveFeed.cats = {};
@@ -857,6 +859,25 @@
     save(); renderWater(); syncChrome();
   });
 
+  var EX_DIST = ['跑步', '快走', '骑行', '游泳'];
+  function exText(x) {
+    var parts = [x.type];
+    if (x.min) parts.push(x.min + ' 分钟');
+    if (x.km) parts.push(x.km + ' km');
+    return parts.join(' · ');
+  }
+  function exWeekKm() {
+    var t = 0;
+    for (var i = 6; i >= 0; i--) {
+      t += (S.ex.log[addDays(ymd(), -i)] || []).reduce(function (s, x) { return s + (+x.km || 0); }, 0);
+    }
+    return Math.round(t * 10) / 10;
+  }
+  function syncExDist() {
+    var show = EX_DIST.indexOf($('#exType').value) >= 0;
+    $('#exKm').hidden = !show;
+    if (!show) $('#exKm').value = '';
+  }
   function exWeekTotal() {
     var t = 0;
     for (var i = 6; i >= 0; i--) {
@@ -875,10 +896,11 @@
     var arr = S.ex.log[ymd()] || [];
     $('#exLog').innerHTML = arr.length
       ? arr.map(function (x) {
-          return '<div class="ex-item"><span>' + x.type + ' · ' + x.min + ' 分钟</span><em>' + x.t + '</em></div>';
+          return '<div class="ex-item"><span>' + esc(exText(x)) + '</span><em>' + x.t + '</em></div>';
         }).join('')
       : '<p class="empty">今天还没动。15 分钟快走也算。</p>';
-    $('#exWeek').textContent = '本周 ' + exWeekTotal() + ' 分钟 · ' + exWeekCount() + ' 次';
+    var kmW = exWeekKm();
+    $('#exWeek').textContent = '本周 ' + exWeekTotal() + ' 分钟' + (kmW ? ' · ' + kmW + ' km' : '') + ' · ' + exWeekCount() + ' 次';
 
     var max = 1;
     for (var i = 6; i >= 0; i--) {
@@ -900,7 +922,7 @@
       var list = S.ex.log[day] || [];
       if (!list.length) continue;
       rows += '<div class="ex-item"><span>' + day.slice(5) + ' ' + weekdayCN(day).slice(1) + '</span>' +
-        '<span style="color:var(--ink-3)">' + list.map(function (x) { return x.type + ' ' + x.min + '′'; }).join(' / ') + '</span>' +
+        '<span style="color:var(--ink-3)">' + list.map(exText).join(' / ') + '</span>' +
         '<em>' + list.reduce(function (s, x) { return s + x.min; }, 0) + ' 分钟</em></div>';
     }
     var wl = $('#exWeekList');
@@ -910,13 +932,20 @@
         : '';
     }
   }
+  $('#exType').addEventListener('change', syncExDist);
+  syncExDist();
   $('#exAdd').addEventListener('click', function () {
     var type = $('#exType').value;
-    var min = Math.max(5, +$('#exMin').value || 30);
+    var min = Math.max(0, Math.round(+$('#exMin').value || 0));
+    var km = EX_DIST.indexOf(type) >= 0 ? Math.max(0, +$('#exKm').value || 0) : 0;
+    if (!min && !km) { toast('时长和公里数，至少填一个'); return; }
     var d = ymd();
     if (!S.ex.log[d]) S.ex.log[d] = [];
-    S.ex.log[d].push({ type: type, min: min, t: hhmm(new Date()) });
-    save(); renderEx(); toast(type + ' ' + min + ' 分钟，记下了');
+    var rec = { type: type, min: min, t: hhmm(new Date()) };
+    if (km) rec.km = km;
+    S.ex.log[d].push(rec);
+    $('#exKm').value = '';
+    save(); renderEx(); toast(type + ' ' + (min ? min + ' 分钟' : '') + (km ? ' ' + km + ' 公里' : '') + '，记下了');
   });
 
   /* ---------- 学习打卡 ---------- */
@@ -1544,6 +1573,10 @@
       var m = (e.time || '').match(/(\d{1,2}:\d{2})-(\d{1,2}:\d{2})/);
       if (m) busy.push({ s: toMin(m[1]) - 15, e: toMin(m[2]) + 15, label: '考试 · ' + e.name });
     });
+    (SC.events || []).forEach(function (ev) {
+      if (ev.date !== date) return;
+      busy.push({ s: toMin(ev.s), e: toMin(ev.e), label: ev.label + (ev.place ? ' · ' + ev.place : '') });
+    });
     var wakeKey = day === '周六' || day === '周日' ? 'weekend'
       : (c.some(function (k) { return k.note === '早八'; }) ? 'earlyClass' : 'noEarlyClass');
     var w = toMin(R.wake[wakeKey] || '08:00');
@@ -1551,15 +1584,18 @@
     busy.push({ s: toMin('12:00'), e: toMin('12:00') + R.lunchMin + R.napMin, label: '午饭 + 午休' });
     busy.push({ s: toMin('18:00'), e: toMin('18:00') + R.dinnerMin + R.afterDinnerWalkMin, label: '晚饭 + 散步' });
     var sleep = toMin(sleepTargetFor(date));
+    if (sleep < 720) sleep += 1440;   // 01:30 属次日凌晨，补一天避免时间倒挂
     busy.push({ s: sleep - R.winddownMin, e: sleep, label: '洗漱 + 洗衣服' });
     return { busy: busy, wake: w };
   }
   function freeSlots(date, day) {
     var R = SC.routine, info = classBusy(date, day);
+    var sleepM = toMin(sleepTargetFor(date));
+    if (sleepM < 720) sleepM += 1440;
     var blocks = [
       { s: info.wake + R.morningWashMin + R.breakfastMin + 15, e: toMin('11:55') },
       { s: toMin('13:00'), e: toMin('17:30') },
-      { s: toMin('19:00'), e: toMin(sleepTargetFor(date)) - R.winddownMin }
+      { s: toMin('19:00'), e: sleepM - R.winddownMin }
     ];
     var out = [];
     blocks.forEach(function (b) {
@@ -1586,11 +1622,8 @@
     return out;
   }
   function concreteStep(it, k) {
+    if (it.kind === 'fr') return '法语练习册 L' + it.lesson + '：写完 + 批改对答案';
     var t = String(it.title || '');
-    if (/法语作业|法语练习册|补齐法语|练习册/.test(t)) {
-      var from = 1 + k * 4, to = Math.min(16, from + 3);
-      return '写法语练习册 L' + from + '–L' + to + '（对答案 + 标错处）';
-    }
     if (/python/i.test(t)) return '看 B 站 Python 网课第 ' + (k + 1) + ' 段，边看边敲一遍';
     if (/vlog/i.test(t)) return ['列 vlog 脚本：起床 → 早餐 → 上课 → 运动', '拍 3 段素材，补室内空镜', '剪 60 秒成片并加字幕'][k % 3];
     if (/发音/.test(t)) return '发音跟读：L15 / L16 生词挑 10 个，录音对比';
@@ -1606,24 +1639,47 @@
     if (/复习/.test(t)) return t.replace(/^复习\s*/, '') + '：按要点过一遍';
     return t;
   }
-  function planRow(date, key, tid, start, end, text, tag, done) {
+  function planRow(date, key, tid, start, end, text, tag, done, fr) {
     return '<div class="plan-row' + (done ? ' done' : '') + '">' +
-      '<input type="checkbox" class="plan-check" data-key="' + esc(key) + '" data-tid="' + esc(tid || '') + '"' + (done ? ' checked' : '') + '>' +
+      '<input type="checkbox" class="plan-check" data-key="' + esc(key) + '" data-tid="' + esc(tid || '') + '"' +
+      (fr ? ' data-fr="' + esc(String(fr)) + '"' : '') + (done ? ' checked' : '') + '>' +
       '<b class="slot">' + start + '–' + end + '</b><span>' + esc(text) + '</span><em>' + esc(tag) + '</em></div>';
+  }
+  /* 法语练习册：1–16 课；deferred（4/8/12/16）排在最后；已完成（含第 6 课）跳过 */
+  function frWorkbookItems() {
+    if (!SC || !SC.frWorkbook) return [];
+    var cfg = SC.frWorkbook;
+    var doneSet = (S.frDone || []).concat(cfg.done || []);
+    function isDone(n) { return doneSet.indexOf(n) > -1; }
+    var first = [], tail = [];
+    for (var i = 1; i <= cfg.total; i++) {
+      if (isDone(i)) continue;
+      (cfg.deferred.indexOf(i) > -1 ? tail : first).push(i);
+    }
+    return first.concat(tail).map(function (n) {
+      return { kind: 'fr', lesson: n, title: '法语练习册 L' + n, min: cfg.minPerLesson || 45,
+        tag: (cfg.deferred.indexOf(n) > -1 ? '留到最后补' : '补齐进度') + ' · 第 ' + n + ' 课' };
+    });
   }
   function buildPlan(date) {
     var day = weekdayCN(date), R = SC.routine;
     var doneMap = S.planDone[date] || {};
     var special = (SC.specialDays || []).filter(function (x) { return x.date === date; })[0];
     if (special && special.noOtherTasks) {
-      var h = planRow(date, date + '|special|0', '', '全天', '全天', special.label + ' · 只排地铁轻任务', '不排其他事', !!doneMap[date + '|special|0']);
+      var hs = planRow(date, date + '|special|0', '', '全天', '全天', special.label + ' · 只排地铁轻任务', '不排其他事', !!doneMap[date + '|special|0']);
       special.light.forEach(function (t, i) {
         var k = date + '|special|' + (i + 1);
-        h += planRow(date, k, '', '随手', '随手', t.title, '地铁上 · ' + t.min + ' 分钟', !!doneMap[k]);
+        hs += planRow(date, k, '', '随手', '随手', t.title, '地铁上 · ' + t.min + ' 分钟', !!doneMap[k]);
       });
-      return h;
+      return hs;
     }
     var slots = freeSlots(date, day);
+    /* 排今天时跳过已经过去的时段，只排从现在开始 */
+    if (date === ymd()) {
+      var nowM = new Date().getHours() * 60 + new Date().getMinutes() + 5;
+      slots = slots.map(function (s) { return { s: Math.max(s.s, nowM), e: s.e }; })
+        .filter(function (s) { return s.e - s.s >= 15; });
+    }
     var reviews = reviewFor(date);
     var tasks = openTasks().slice().sort(function (a, b) {
       if ((a.ddl || '9999') !== (b.ddl || '9999')) return (a.ddl || '9999') < (b.ddl || '9999') ? -1 : 1;
@@ -1634,31 +1690,67 @@
       items.push({ title: r.course + '：' + r.focus, min: 50,
         tag: '考前 ' + Math.abs(r.d) + ' 天 · ' + r.exam.slice(5), note: r.note, tid: '' });
     });
+    var frPerDay = R.frPerDay || 4;
     tasks.forEach(function (t) {
+      if (/补齐法语|法语练习册|从第.{1,3}课补到/.test(t.title)) {
+        frWorkbookItems().slice(0, frPerDay).forEach(function (it) { items.push(it); });
+        return;
+      }
       items.push({ title: t.title, min: t.est || 30, tid: t.id, cat: t.cat, course: t.course,
         tag: t.ddl ? t.ddl.slice(5) + ' 截止' : '无 DDL' });
     });
-    var h = '', si = 0, used = 0, deferred = [];
-    var MAX_DAY = 12, MAX_ITEM = 6;
-    items.forEach(function (it) {
-      var wanted = Math.ceil(it.min / R.pomodoroMin);
-      var need = Math.min(wanted, MAX_ITEM, MAX_DAY - used);
-      if (need < wanted) deferred.push(it.title);
-      for (var p = 0; p < need; p++) {
-        while (si < slots.length && slots[si].e - slots[si].s < R.pomodoroMin) si++;
+
+    var h = '', si = 0, cur = slots.length ? slots[0].s : 0;
+    var focus = 0, rows = 0, deferred = [], longBreaks = 0;
+    var MAX_FOCUS = R.maxFocusMin || 420;
+    function advanceSlot() {
+      si++;
+      if (si < slots.length) cur = Math.max(cur, slots[si].s);
+    }
+    items.forEach(function (it, idx) {
+      var left = Math.max(5, it.min || 25), first = true, seg = 0;
+      while (left > 0) {
+        if (focus >= MAX_FOCUS) { deferred.push(it.title); break; }
         if (si >= slots.length) { deferred.push(it.title); break; }
-        var sl = slots[si], t0 = sl.s, end = t0 + R.pomodoroMin;
-        var key = date + '|' + toTime(t0) + '|' + (it.tid || 'rev') + '|' + p;
-        h += planRow(date, key, it.tid, toTime(t0), toTime(end),
-          concreteStep(it, p), R.pomodoroMin + '′ 番茄 · ' + it.tag, !!doneMap[key]);
-        if (p === 0 && it.note) h += '<div class="plan-note">' + esc(it.note) + '</div>';
-        sl.s = end + R.breakMin;
-        used++;
+        var sl = slots[si];
+        if (cur < sl.s) cur = sl.s;
+        var room = sl.e - cur;
+        if (room < R.pomodoroMin) { advanceSlot(); continue; }
+        var take = Math.min(R.maxBlockMin || 50, left, room);
+        var end = cur + take;
+        var pomos = Math.max(1, Math.round(take / R.pomodoroMin));
+        var key = date + '|' + toTime(cur) + '|' + (it.tid || 'x') + '|' + (it.kind || '') + (it.lesson || '');
+        h += planRow(date, key, it.tid, toTime(cur), toTime(end),
+          first ? concreteStep(it, seg) : '续 · ' + concreteStep(it, seg),
+          take + '′ · ' + pomos + ' 个番茄' + (it.tag ? ' · ' + it.tag : ''),
+          !!doneMap[key], it.kind === 'fr' ? it.lesson : '');
+        if (first && it.note) h += '<div class="plan-note">' + esc(it.note) + '</div>';
+        first = false;
+        seg++;
+        left -= take;
+        focus += take;
+        rows++;
+        cur = end;
+        /* 后面还有内容才休息：短休每段都有，长休每 cycle 个番茄一次 */
+        var more = left > 0 || idx < items.length - 1;
+        if (more) {
+          var isLong = rows % (R.cycle || 4) === 0;
+          var rest = isLong ? (R.longBreakMin || 20) : R.breakMin;
+          if (isLong) {
+            longBreaks++;
+            h += '<div class="plan-row rest"><b>☕</b><span>长休息 ' + rest + '′</span>' +
+              '<em>已连续 ' + rows + ' 段 · 走一走、喝口水</em></div>';
+          }
+          cur += rest;
+          if (cur >= sl.e) advanceSlot();
+        }
       }
     });
     if (!h) h = '<p class="empty">这天没有待办和复习节点。看书、出去逛逛，也是正事。</p>';
     else {
-      h += '<div class="plan-row total"><b>✓</b><span>共 ' + used + ' 个番茄 · ' + (used * R.pomodoroMin) + ' 分钟专注</span><em>每段 25 分钟，中间休息 5 分钟</em></div>';
+      h += '<div class="plan-row total"><b>✓</b><span>共 ' + focus + ' 分钟专注 · 约 ' +
+        Math.round(focus / R.pomodoroMin) + ' 个番茄</span><em>' + R.pomodoroMin + '′ 专注 · ' +
+        R.breakMin + '′ 短休 · 每 ' + (R.cycle || 4) + ' 个番茄长休 ' + (R.longBreakMin || 20) + '′</em></div>';
       if (deferred.length) h += '<div class="plan-row quiet"><b>→</b><span>顺延：' + esc(deferred.slice(0, 4).join('、')) + (deferred.length > 4 ? ' 等' : '') + '</span><em>不硬塞，明天继续</em></div>';
       h += '<div class="plan-row quiet"><b>☕</b><span>留白：看书 / 出去逛逛</span><em>劳逸结合</em></div>';
     }
@@ -1671,9 +1763,14 @@
     $$('#planOut .plan-check').forEach(function (cb) {
       cb.onchange = function () {
         var key = this.dataset.key, tid = this.dataset.tid || '';
+        var fr = +this.dataset.fr || 0;
         S.planDone[planDate] = S.planDone[planDate] || {};
         if (this.checked) S.planDone[planDate][key] = true;
         else delete S.planDone[planDate][key];
+        if (fr) {
+          if (this.checked) { if (S.frDone.indexOf(fr) < 0) S.frDone.push(fr); }
+          else S.frDone = S.frDone.filter(function (x) { return x !== fr; });
+        }
         var allDone = false;
         if (tid) {
           var boxes = $$('#planOut .plan-check[data-tid="' + tid + '"]');
