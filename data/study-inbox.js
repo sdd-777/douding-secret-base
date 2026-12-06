@@ -1,0 +1,10 @@
+/* 学习日常聊天窗 → 工作台的同步区。
+   规则：聊天里说「我开始写X了」记一条 start；说「我写完了，学到了Y」记一条 done。
+   id 用 日期+时间 保证唯一，前端按 id 去重合并进 localStorage。
+
+   格式：
+   { id:'study-YYYYMMDD-HHMM', d:'YYYY-MM-DD', t:'HH:MM', phase:'start', title:'法语作业' }
+   { id:'study-YYYYMMDD-HHMM', d:'YYYY-MM-DD', t:'HH:MM', phase:'done', title:'法语作业', learned:'学到了...', min:25 }
+
+   phase: start=开始 / done=完成；learned=学到了什么；min=这次学了多久（可空）。 */
+window.WB_STUDY_INBOX = [];

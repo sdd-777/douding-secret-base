@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-mushroom-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261206j">
-<link rel="stylesheet" href="assets/style.css?v=20261206j">
+<link rel="stylesheet" href="assets/fonts.css?v=20261206k">
+<link rel="stylesheet" href="assets/style.css?v=20261206k">
 </head>
 <body>
 <div class="app">
@@ -257,8 +257,12 @@
             <button id="studyAdd" class="btn">打卡</button>
           </div>
           <div id="studyLog" class="ex-log"></div>
+          <div class="diary-wrap">
+            <div class="diary-head">今日学习日常 <span>聊天窗自动记</span></div>
+            <div id="studyDiary" class="diary-list"></div>
+          </div>
           <div class="week" id="studyWeekBars"></div>
-          <p class="hint">学了多少都记一笔，25 分钟也算一段。</p>
+          <p class="hint">学了多少都记一笔，25 分钟也算一段。开始和学到了什么，跟聊天窗说一声就行。</p>
         </div>
 
         <div class="block">
@@ -379,16 +383,17 @@
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/seed.js?v=20261206j"></script>
-<script src="data/water-inbox.js?v=20261206j"></script>
-<script src="data/phone-inbox.js?v=20261206j"></script>
-<script src="data/schedule.js?v=20261206j"></script>
-<script src="data/feed.js?v=20261206j"></script>
-<script src="assets/app.js?v=20261206j"></script>
+<script src="data/seed.js?v=20261206k"></script>
+<script src="data/water-inbox.js?v=20261206k"></script>
+<script src="data/study-inbox.js?v=20261206k"></script>
+<script src="data/phone-inbox.js?v=20261206k"></script>
+<script src="data/schedule.js?v=20261206k"></script>
+<script src="data/feed.js?v=20261206k"></script>
+<script src="assets/app.js?v=20261206k"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-  navigator.serviceWorker.register('sw.js?v=20261206j').catch(function () {});
+  navigator.serviceWorker.register('sw.js?v=20261206k').catch(function () {});
 }
 </script>
 </body>

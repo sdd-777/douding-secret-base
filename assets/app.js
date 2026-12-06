@@ -38,6 +38,7 @@
       water: { goal: 1800, log: {} },
       ex: { log: {} },
       study: { log: {} },
+      studyDiary: [],
       makeup: { log: {} },
       sleep: { log: {} },
       fr: { base: { lessons: {}, hw: [] }, oral: { lessons: {}, hw: [] } },
@@ -56,6 +57,7 @@
   if (!S.water) S.water = { goal: 1800, log: {} };
   if (!S.ex) S.ex = { log: {} };
   if (!S.study) S.study = { log: {} };
+  if (!S.studyDiary || !Array.isArray(S.studyDiary)) S.studyDiary = [];
   if (!S.makeup) S.makeup = { log: {} };
   if (!S.sleep) S.sleep = { log: {} };
   if (!S.fr) S.fr = { base: { lessons: {}, hw: [] }, oral: { lessons: {}, hw: [] } };
@@ -112,6 +114,21 @@
       var arr = S.water.log[d] || (S.water.log[d] = []);
       if (arr.some(function (x) { return x.id === w.id; })) return;
       arr.push({ id: w.id, t: w.t || '', ml: +w.ml, note: w.note || '聊天回复' });
+      changed = true;
+    });
+    if (changed) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  })();
+
+  /* 学习日常聊天窗：开始 / 完成 / 学到了什么，按 id 去重 */
+  (function applyStudyInbox() {
+    var box = window.WB_STUDY_INBOX;
+    if (!box || !box.length) return;
+    var changed = false;
+    box.forEach(function (x) {
+      if (!x || !x.id || !x.d) return;
+      if (S.studyDiary.some(function (y) { return y.id === x.id; })) return;
+      S.studyDiary.push({ id: x.id, d: x.d, t: x.t || '', phase: x.phase || 'start',
+        title: x.title || '学习', learned: x.learned || '', min: +x.min || 0 });
       changed = true;
     });
     if (changed) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
@@ -910,6 +927,23 @@
     }
     return t;
   }
+  function renderStudyDiary() {
+    var el = $('#studyDiary');
+    if (!el) return;
+    var today = S.studyDiary.filter(function (x) { return x.d === ymd(); });
+    if (!today.length) {
+      el.innerHTML = '<p class="empty">跟聊天窗说「我开始写X了」「我写完了，学到了Y」，这里会自动记下来。</p>';
+      return;
+    }
+    el.innerHTML = today.slice().sort(function (a, b) { return (a.t || '') < (b.t || '') ? -1 : 1; }).map(function (x) {
+      var done = x.phase === 'done';
+      var row = '<div class="diary-item ' + (done ? 'done' : 'start') + '">' +
+        '<span class="dot"></span><span class="txt"><b>' + (done ? '完成' : '开始') + ' · ' + esc(x.title) + '</b>';
+      if (x.learned) row += '<em>学到了：' + esc(x.learned) + '</em>';
+      row += '</span><span class="tm">' + (x.t || '') + '</span></div>';
+      return row;
+    }).join('');
+  }
   function renderStudy() {
     var arr = S.study.log[ymd()] || [];
     $('#studyLog').innerHTML = arr.length
@@ -917,6 +951,7 @@
           return '<div class="ex-item"><span>' + x.type + ' · ' + x.min + ' 分钟</span><em>' + x.t + '</em></div>';
         }).join('')
       : '<p class="empty">今天还没记。学一会儿就点一下。</p>';
+    renderStudyDiary();
     $('#studyWeek').textContent = '本周 ' + studyWeekTotal() + ' 分钟';
 
     var max = 1;
