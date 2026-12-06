@@ -13,4 +13,6 @@ window.WB_STUDY_INBOX = [
   { id:'study-20261206-1448', d:'2026-12-06', t:'14:48', phase:'start', title:'法语作业第六课练习', learned:'', min:0 },
   { id:'study-20261206-1558', d:'2026-12-06', t:'15:58', phase:'done', title:'法语作业第六课练习', learned:'主有形容词与后接名词一致（非拥有者）；重读人称代词形式与用法；否定句形式', min:0 },
   { id:'study-20261206-1633', d:'2026-12-06', t:'16:33', phase:'start', title:'法语作业第七课练习', learned:'', min:0 }
+,
+  { id:"study-20261206-1718", d:"2026-12-06", t:"17:18", phase:"done", title:"法语作业第七课练习", learned:"指示形容词；quel、comment、combien 的用法", min:0 }
 ];
