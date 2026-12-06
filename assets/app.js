@@ -1703,6 +1703,18 @@
     var h = '', si = 0, cur = slots.length ? slots[0].s : 0;
     var focus = 0, rows = 0, deferred = [], longBreaks = 0;
     var MAX_FOCUS = R.maxFocusMin || 420;
+    /* 当天固定日程：讲座、演出、语音训练。它们占掉的时段直接画进表里，
+       不然中间空一大段，看着像漏排。 */
+    var evs = (SC.events || []).filter(function (ev) { return ev.date === date; })
+      .sort(function (a, b) { return toMin(a.s) - toMin(b.s); });
+    var evi = 0;
+    function flushEvents(upto) {
+      while (evi < evs.length && toMin(evs[evi].s) <= upto) {
+        var ev = evs[evi++];
+        h += '<div class="plan-row event"><b>◆</b><b class="slot">' + esc(ev.s) + '–' + esc(ev.e) + '</b>' +
+          '<span>' + esc(ev.label) + '</span><em>' + esc(ev.place || '固定日程') + '</em></div>';
+      }
+    }
     function advanceSlot() {
       si++;
       if (si < slots.length) cur = Math.max(cur, slots[si].s);
@@ -1720,6 +1732,7 @@
         var end = cur + take;
         var pomos = Math.max(1, Math.round(take / R.pomodoroMin));
         var key = date + '|' + toTime(cur) + '|' + (it.tid || 'x') + '|' + (it.kind || '') + (it.lesson || '');
+        flushEvents(cur);
         h += planRow(date, key, it.tid, toTime(cur), toTime(end),
           first ? concreteStep(it, seg) : '续 · ' + concreteStep(it, seg),
           take + '′ · ' + pomos + ' 个番茄' + (it.tag ? ' · ' + it.tag : ''),
@@ -1746,6 +1759,8 @@
         }
       }
     });
+    /* 任务排完后，把还没画出来的日程补上（比如深夜的演出） */
+    flushEvents(9999);
     if (!h) h = '<p class="empty">这天没有待办和复习节点。看书、出去逛逛，也是正事。</p>';
     else {
       h += '<div class="plan-row total"><b>✓</b><span>共 ' + focus + ' 分钟专注 · 约 ' +

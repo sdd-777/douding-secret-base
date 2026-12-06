@@ -469,7 +469,7 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 
 .plan-out{display:flex;flex-direction:column}
 .plan-row{
-  display:grid;grid-template-columns:17px 62px minmax(0,1fr) auto;gap:10px;align-items:baseline;
+  display:grid;grid-template-columns:17px 80px minmax(0,1fr) auto;gap:10px;align-items:baseline;
   padding:8px 2px;border-top:1px solid var(--rule);font-size:14.5px;
 }
 .plan-row:first-child{border-top:0}
@@ -607,12 +607,19 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 .plan-row.done .slot{text-decoration:none;color:var(--ink-3)}
 .plan-row .cheer{color:var(--accent-2);font-size:12px}
 .plan-row.special{grid-template-columns:17px 62px minmax(0,1fr) auto}
-.plan-row.total{grid-template-columns:17px 62px minmax(0,1fr) auto}
 .plan-row.quiet .slot{color:var(--ink-3)}
+/* 3 个元素的行（长休息 / 汇总 / 顺延 / 留白）：时间是写死在文字里的，不要 4 列 */
+.plan-row.rest,.plan-row.total,.plan-row.quiet{grid-template-columns:17px minmax(0,1fr) auto}
+.plan-row.rest b,.plan-row.total b,.plan-row.quiet b{white-space:nowrap}
 /* 长休息行：淡蓝底，弱化但可辨识 */
-.plan-row.rest{grid-template-columns:17px 62px minmax(0,1fr) auto;background:rgba(138,167,196,.10);border-radius:7px;border-top:0;margin:3px 0}
+.plan-row.rest{background:rgba(138,167,196,.10);border-radius:7px;border-top:0;margin:3px 0}
 .plan-row.rest b{color:var(--blue)}
 .plan-row.rest span{color:var(--ink-2)}
+/* 固定日程行：讲座 / 演出 / 训练，占掉的那段时间直接标出来 */
+.plan-row.event{background:rgba(196,138,138,.10);border-radius:7px;border-top:0;margin:3px 0}
+.plan-row.event>b:first-child{color:var(--alert)}
+.plan-row.event .slot{color:var(--alert)}
+.plan-row.event span{color:var(--ink-2);font-weight:600}
 
 .ddl-form{display:grid;grid-template-columns:minmax(0,1fr) 148px 108px 104px auto;gap:7px;margin-bottom:10px}
 .ddl-form input,.ddl-form select{border:1px solid var(--rule-2);background:rgba(253,251,245,.85);padding:7px 8px;min-width:0}
@@ -652,8 +659,12 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 @media(max-width:640px){
   .plan-nav{gap:5px}
   .plan-date{width:128px;padding:3px 4px}
-  .plan-row{grid-template-columns:17px 56px minmax(0,1fr);gap:8px}
+  .plan-row{grid-template-columns:17px 84px minmax(0,1fr);gap:8px}
   .plan-row>em{grid-column:3;font-size:11px}
+  .plan-row .slot{font-size:11.5px}
+  .plan-row.rest,.plan-row.total,.plan-row.quiet{grid-template-columns:17px minmax(0,1fr)}
+  .plan-row.rest>em,.plan-row.total>em,.plan-row.quiet>em{grid-column:2;margin-top:2px}
+  .plan-row.event{grid-template-columns:17px 84px minmax(0,1fr)}
   .ddl-form{grid-template-columns:1fr}
   .ddl-item{grid-template-columns:60px minmax(0,1fr)}
   .ddl-item .ddl-ops{grid-column:2}

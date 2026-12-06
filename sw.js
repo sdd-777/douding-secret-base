@@ -1,5 +1,5 @@
 /* 豆丁の秘密基地 · Service Worker：秒开 + 离线可用 */
-var CACHE = 'douding-base-v17';
+var CACHE = 'douding-base-v18';
 var SHELL = [
   './', './index.html', './manifest.webmanifest',
   './assets/style.css', './assets/fonts.css',
@@ -72,6 +72,13 @@ self.addEventListener('fetch', function (e) {
     e.respondWith(fetch(req).then(function (r) {
       var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put('./data/feed.js', copy); }); return r;
     }).catch(function () { return caches.match('./data/feed.js'); }));
+    return;
+  }
+  /* 日程与排期：随时会加日程，走网络优先，改了立刻生效 */
+  if (/\/data\/schedule\.js/.test(url.pathname)) {
+    e.respondWith(fetch(req).then(function (r) {
+      var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put('./data/schedule.js', copy); }); return r;
+    }).catch(function () { return caches.match('./data/schedule.js'); }));
     return;
   }
   if (req.mode === 'navigate') {
