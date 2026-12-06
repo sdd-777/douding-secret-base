@@ -7,4 +7,6 @@
    { id:'study-YYYYMMDD-HHMM', d:'YYYY-MM-DD', t:'HH:MM', phase:'done', title:'法语作业', learned:'学到了...', min:25 }
 
    phase: start=开始 / done=完成；learned=学到了什么；min=这次学了多久（可空）。 */
-window.WB_STUDY_INBOX = [];
+window.WB_STUDY_INBOX = [
+  { id:'study-20261206-1214', d:'2026-12-06', t:'12:14', phase:'start', title:'法语作业第五课练习', learned:'', min:0 }
+];
