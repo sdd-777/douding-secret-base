@@ -41,6 +41,7 @@
       studyDiary: [],
       makeup: { log: {} },
       sleep: { log: {} },
+      period: { days: {}, open: false, cycle: 28 },
       fr: { base: { lessons: {}, hw: [] }, oral: { lessons: {}, hw: [] } },
       tasks: [],
       ddl: [],
@@ -61,6 +62,9 @@
   if (!S.studyDiary || !Array.isArray(S.studyDiary)) S.studyDiary = [];
   if (!S.makeup) S.makeup = { log: {} };
   if (!S.sleep) S.sleep = { log: {} };
+  if (!S.period || typeof S.period !== 'object') S.period = { days: {}, open: false, cycle: 28 };
+  if (!S.period.days || typeof S.period.days !== 'object') S.period.days = {};
+  if (!S.period.cycle) S.period.cycle = 28;
   if (!S.fr) S.fr = { base: { lessons: {}, hw: [] }, oral: { lessons: {}, hw: [] } };
   if (!S.ui) S.ui = { course: 'base', cat: 'ai', filter: 'open', pf: 'all', auto: false };
   if (!S.tasks) S.tasks = [];
@@ -196,7 +200,7 @@
     } else if (v === 'fr') {
       renderUnits(); renderReview(); renderHw(); renderLinks(); renderMonday();
     } else if (v === 'body') {
-      renderWater(); renderEx(); renderStudy(); renderMakeup(); renderSleep();
+      renderWater(); renderEx(); renderStudy(); renderMakeup(); renderPeriod(); renderSleep();
     } else if (v === 'task') {
       renderSchedule(); renderDDL(); renderInbox(); renderTasks(); renderPlan();
     }
@@ -1052,6 +1056,196 @@
     save(); renderMakeup();
   });
 
+  /* ---------- 经期 · 粉色棉花糖 ---------- */
+  /* 数据：S.period.days = { 'YYYY-MM-DD': { flow:1-5, cramp:0-5 } }
+     有记录的日子就算经期日；连续的日子自动归为一轮，用来看周期、预测下次。 */
+  var pMonthDate = null;   /* 当前看的月份（Date，1 号） */
+  var pSel = '';           /* 当前选中的某天 */
+
+  function periodRuns() {
+    var keys = Object.keys(S.period.days).sort();
+    var runs = [];
+    keys.forEach(function (d) {
+      var last = runs[runs.length - 1];
+      if (last && dayDiff(last.end, d) === 1) {
+        last.end = d; last.len = dayDiff(last.start, d) + 1;
+      } else {
+        runs.push({ start: d, end: d, len: 1 });
+      }
+    });
+    return runs;
+  }
+  function periodCycleDays() {
+    var runs = periodRuns();
+    if (runs.length < 2) return S.period.cycle || 28;
+    var sum = 0;
+    for (var i = 1; i < runs.length; i++) sum += dayDiff(runs[i - 1].start, runs[i].start);
+    var avg = Math.round(sum / (runs.length - 1));
+    return avg > 0 ? avg : 28;
+  }
+  function periodNext() {
+    var runs = periodRuns();
+    if (!runs.length) return null;
+    var last = runs[runs.length - 1];
+    return { start: addDays(last.start, periodCycleDays()), len: last.len || 5 };
+  }
+  /* 某天是不是经期（真/预测）：返回 { on, day, rec, predicted } */
+  function periodInfo(date) {
+    var rec = S.period.days[date];
+    if (rec) {
+      var n = 1;
+      periodRuns().forEach(function (r) {
+        if (date >= r.start && date <= r.end) n = dayDiff(r.start, date) + 1;
+      });
+      return { on: true, day: n, rec: rec, predicted: false };
+    }
+    var p = periodNext();
+    if (p && date >= p.start && date <= addDays(p.start, p.len - 1)) {
+      return { on: true, day: dayDiff(p.start, date) + 1, rec: null, predicted: true };
+    }
+    return { on: false };
+  }
+  var PERIOD_TIPS = [
+    '第一天，别硬扛。热水袋先备好，任务砍一半也没关系。',
+    '注意保暖，别太累啊。冷饮先放一放，早点躺下。',
+    '量大的这两天，坐着慢一点，别赶时间。',
+    '快过去了，今天松一点也不丢人。',
+    '收尾了，补一杯温水，晚上早点睡。'
+  ];
+  function periodTip(day) {
+    return PERIOD_TIPS[Math.min(day, PERIOD_TIPS.length) - 1] || PERIOD_TIPS[PERIOD_TIPS.length - 1];
+  }
+  function periodStatus() {
+    var today = ymd(), info = periodInfo(today);
+    if (info.on && !info.predicted) return { kind: 'on', day: info.day, text: '经期中 · 第 ' + info.day + ' 天' };
+    var p = periodNext();
+    if (p) {
+      var gap = dayDiff(today, p.start);
+      if (info.on && info.predicted) return { kind: 'pred', day: info.day, gap: gap, text: '预计来了 · 第 ' + info.day + ' 天' };
+      if (gap <= 3) return { kind: 'soon', gap: gap, text: gap <= 0 ? '这两天就要来了' : '还有 ' + gap + ' 天要来' };
+      return { kind: 'idle', gap: gap, text: '距下次还有 ' + gap + ' 天' };
+    }
+    return { kind: 'none', text: '还没记录，点开记一笔' };
+  }
+
+  function renderPeriod() {
+    var st = periodStatus();
+    var open = !!S.period.open;
+    $('#periodStamp').textContent = open ? '收起棉花糖' : '点一下棉花糖展开';
+    $('#periodBody').hidden = !open;
+    $('#periodToggle').setAttribute('aria-expanded', open ? 'true' : 'false');
+    $('#periodChev').textContent = open ? '收起' : '展开';
+    $('#periodState').textContent = st.text;
+    $('#periodTip').textContent = (st.kind === 'on')
+      ? periodTip(st.day)
+      : (st.kind === 'pred' ? periodTip(st.day) : (st.kind === 'none'
+        ? '记经期、流量和痛经。不想看就先收着。'
+        : '那天来了再记一笔，这里会自己往后推。'));
+
+    var p = periodNext();
+    var runs = periodRuns();
+    $('#pStat').innerHTML = [
+      '最近一次：<b>' + (runs.length ? runs[runs.length - 1].start.slice(5) : '—') + '</b>',
+      '持续：<b>' + (runs.length ? runs[runs.length - 1].len : 0) + ' 天</b>',
+      '周期：<b>' + periodCycleDays() + ' 天</b>',
+      '下次预计：<b>' + (p ? p.start.slice(5) : '—') + '</b>'
+    ].join(' · ');
+
+    if (!open) return;
+    if (!pMonthDate) {
+      var t = new Date();
+      pMonthDate = new Date(t.getFullYear(), t.getMonth(), 1);
+    }
+    if (!pSel) pSel = ymd();
+    var y = pMonthDate.getFullYear(), m = pMonthDate.getMonth();
+    $('#pMonth').textContent = y + ' 年 ' + (m + 1) + ' 月';
+
+    var first = new Date(y, m, 1), days = new Date(y, m + 1, 0).getDate();
+    var lead = first.getDay();
+    var cells = [];
+    for (var i = 0; i < lead; i++) cells.push('<div class="pc-day blank"></div>');
+    for (var d = 1; d <= days; d++) {
+      var ds = y + '-' + pad(m + 1) + '-' + pad(d);
+      var info = periodInfo(ds);
+      var cls = 'pc-day' + (info.on && !info.predicted ? ' on' : '') + (info.predicted ? ' pred' : '') +
+        (ds === ymd() ? ' today' : '') + (ds === pSel ? ' sel' : '');
+      var dots = '';
+      if (info.on) {
+        var n = info.rec ? Math.max(1, Math.min(5, info.rec.flow || 1)) : 2;
+        dots = '<span class="dots">' + new Array(n + 1).join('<i></i>') + '</span>';
+      }
+      cells.push('<div class="' + cls + '" data-d="' + ds + '"><span class="dnum">' + d + '</span>' + dots + '</div>');
+    }
+    $('#pCal').innerHTML = cells.join('');
+
+    /* 选中那天的流量 / 痛经 */
+    var rec = S.period.days[pSel];
+    var pinfo = periodInfo(pSel);
+    if (!rec) {
+      $('#pDay').innerHTML = '<div class="pday-empty"><b>' + pSel.slice(5) + ' ' +
+        weekdayCN(pSel) + '</b> · ' + (pinfo.on && pinfo.predicted ? '预测经期，还没记' : '不是经期日') +
+        '。点日期可以标记。</div>';
+    } else {
+      var flow = rec.flow || 0, cramp = rec.cramp || 0;
+      var h = '<div class="prow"><b>' + pSel.slice(5) + ' ' + weekdayCN(pSel) + '</b>' +
+        '<span class="pday-note">经期第 ' + pinfo.day + ' 天</span>' +
+        '<button class="pbtn" id="pCancel" type="button">取消这天</button></div>';
+      h += '<div class="prow"><label>流量</label><span class="picons" data-k="flow">';
+      for (var f = 1; f <= 5; f++) h += '<button type="button" class="pic drop' + (f <= flow ? ' on' : '') +
+        '" data-v="' + f + '" aria-label="流量 ' + f + '"></button>';
+      h += '</span></div>';
+      h += '<div class="prow"><label>痛经</label><span class="picons" data-k="cramp">';
+      for (var c = 1; c <= 5; c++) h += '<button type="button" class="pic bolt' + (c <= cramp ? ' on' : '') +
+        '" data-v="' + c + '" aria-label="痛经 ' + c + '"></button>';
+      h += '</span></div>';
+      $('#pDay').innerHTML = h;
+    }
+  }
+  $('#periodToggle').addEventListener('click', function () {
+    S.period.open = !S.period.open;
+    if (S.period.open && !pSel) pSel = ymd();
+    save(); renderPeriod();
+  });
+  $('#pPrev').addEventListener('click', function () {
+    pMonthDate = new Date(pMonthDate.getFullYear(), pMonthDate.getMonth() - 1, 1);
+    renderPeriod();
+  });
+  $('#pNext').addEventListener('click', function () {
+    pMonthDate = new Date(pMonthDate.getFullYear(), pMonthDate.getMonth() + 1, 1);
+    renderPeriod();
+  });
+  $('#pCal').addEventListener('click', function (e) {
+    var cell = e.target.closest && e.target.closest('[data-d]');
+    if (!cell) return;
+    var d = cell.dataset.d;
+    if (S.period.days[d]) {
+      /* 已经是经期日：再点取消 */
+      delete S.period.days[d];
+      toast('取消 ' + d.slice(5) + ' 的经期标记');
+    } else {
+      S.period.days[d] = { flow: 3, cramp: 0 };
+      toast('记下了 ' + d.slice(5) + '，流量先按中等算');
+    }
+    pSel = d;
+    save(); renderPeriod(); renderPlan();
+  });
+  $('#pDay').addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('button');
+    if (!btn) return;
+    if (btn.id === 'pCancel') {
+      delete S.period.days[pSel];
+      save(); renderPeriod(); renderPlan();
+      toast('取消这天的记录');
+      return;
+    }
+    var box = btn.closest('.picons');
+    if (!box || !pSel || !S.period.days[pSel]) return;
+    var k = box.dataset.k, v = +btn.dataset.v;
+    var rec = S.period.days[pSel];
+    rec[k] = (rec[k] === v) ? 0 : v;   /* 点同一级再点一次清零 */
+    save(); renderPeriod(); renderPlan();
+  });
+
   /* ---------- 早睡打卡 · 一周渐进计划 ---------- */
   function bedMin(t) {
     var p = (t || '00:00').split(':');
@@ -1682,6 +1876,20 @@
         .filter(function (s) { return s.e - s.s >= 15; });
     }
     var reviews = reviewFor(date);
+    /* 经期（含预测）自动放松：块更短、每日上限更低、法语少排一课 */
+    var pm = periodInfo(date);
+    var LOOSE = { blk: R.maxBlockMin || 50, cap: R.maxFocusMin || 420, fr: R.frPerDay || 4 };
+    if (pm.on) {
+      if (pm.predicted) {
+        LOOSE.blk = Math.min(LOOSE.blk, 40);
+        LOOSE.cap = Math.min(LOOSE.cap, 300);
+        LOOSE.fr = Math.min(LOOSE.fr, 3);
+      } else {
+        LOOSE.blk = Math.min(LOOSE.blk, 35);
+        LOOSE.cap = Math.min(LOOSE.cap, 240);
+        LOOSE.fr = Math.min(LOOSE.fr, 2);
+      }
+    }
     var tasks = openTasks().slice().sort(function (a, b) {
       if ((a.ddl || '9999') !== (b.ddl || '9999')) return (a.ddl || '9999') < (b.ddl || '9999') ? -1 : 1;
       return priWeight(a.pri) - priWeight(b.pri);
@@ -1691,7 +1899,7 @@
       items.push({ title: r.course + '：' + r.focus, min: 50,
         tag: '考前 ' + Math.abs(r.d) + ' 天 · ' + r.exam.slice(5), note: r.note, tid: '' });
     });
-    var frPerDay = R.frPerDay || 4;
+    var frPerDay = LOOSE.fr;
     tasks.forEach(function (t) {
       if (/补齐法语|法语练习册|从第.{1,3}课补到/.test(t.title)) {
         frWorkbookItems().slice(0, frPerDay).forEach(function (it) { items.push(it); });
@@ -1703,7 +1911,14 @@
 
     var h = '', si = 0, cur = slots.length ? slots[0].s : 0;
     var focus = 0, rows = 0, deferred = [], longBreaks = 0;
-    var MAX_FOCUS = R.maxFocusMin || 420;
+    var MAX_FOCUS = LOOSE.cap;
+    /* 经期这天先给一句人话，别一上来就是排期表 */
+    if (pm.on) {
+      h += '<div class="plan-row period-tip"><b>🌸</b><span>' +
+        (pm.predicted ? '预计这几天会来：' : '经期第 ' + pm.day + ' 天：') +
+        esc(periodTip(pm.day)) + '</span><em>' +
+        (pm.predicted ? '按预测放松' : '已放松到 ' + LOOSE.blk + '′/块') + '</em></div>';
+    }
     /* 当天固定日程：讲座、演出、语音训练。它们占掉的时段直接画进表里，
        不然中间空一大段，看着像漏排。 */
     var evs = (SC.events || []).filter(function (ev) { return ev.date === date; })
@@ -1729,7 +1944,7 @@
         if (cur < sl.s) cur = sl.s;
         var room = sl.e - cur;
         if (room < R.pomodoroMin) { advanceSlot(); continue; }
-        var take = Math.min(R.maxBlockMin || 50, left, room);
+        var take = Math.min(LOOSE.blk, left, room);
         var end = cur + take;
         var pomos = Math.max(1, Math.round(take / R.pomodoroMin));
         var key = date + '|' + toTime(cur) + '|' + (it.tid || 'x') + '|' + (it.kind || '') + (it.lesson || '');

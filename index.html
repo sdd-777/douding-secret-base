@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-mushroom-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261206n">
-<link rel="stylesheet" href="assets/style.css?v=20261206n">
+<link rel="stylesheet" href="assets/fonts.css?v=20261206o">
+<link rel="stylesheet" href="assets/style.css?v=20261206o">
 </head>
 <body>
 <div class="app">
@@ -280,6 +280,58 @@
           <p class="hint">化完妆在上面点一下，记下今天。再点一次撤销。</p>
         </div>
       </div>
+
+      <!-- F 经期：默认收起成一团粉色棉花糖，点开才看内容 -->
+      <div class="block period-block">
+        <div class="sec-head">
+          <h2><span class="sec-num">F</span>经期</h2>
+          <span class="stamp" id="periodStamp">点一下棉花糖展开</span>
+        </div>
+        <button class="period-candy" id="periodToggle" type="button" aria-expanded="false" aria-controls="periodBody">
+          <span class="candy-art" aria-hidden="true">
+            <svg viewBox="0 0 120 98">
+              <defs>
+                <radialGradient id="candyG" cx="36%" cy="28%" r="78%">
+                  <stop offset="0" stop-color="#FFE7ED"/>
+                  <stop offset="52%" stop-color="#F7C6D4"/>
+                  <stop offset="100%" stop-color="#E593AB"/>
+                </radialGradient>
+              </defs>
+              <ellipse cx="33" cy="56" rx="23" ry="21" fill="url(#candyG)"/>
+              <ellipse cx="60" cy="46" rx="26" ry="24" fill="url(#candyG)"/>
+              <ellipse cx="87" cy="56" rx="21" ry="20" fill="url(#candyG)"/>
+              <ellipse cx="60" cy="66" rx="39" ry="20" fill="url(#candyG)"/>
+              <ellipse cx="43" cy="35" rx="10" ry="6.5" fill="#FFF6F9" opacity=".8"/>
+              <path id="candyEyes" d="M45 55 q3.4 3.6 6.8 0 M68 55 q3.4 3.6 6.8 0"
+                    stroke="#8C4A5C" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+              <path d="M54 65 q6 5.2 12 0" stroke="#8C4A5C" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+              <ellipse cx="38" cy="63" rx="5.4" ry="3.2" fill="#F29AB2" opacity=".65"/>
+              <ellipse cx="82" cy="63" rx="5.4" ry="3.2" fill="#F29AB2" opacity=".65"/>
+            </svg>
+          </span>
+          <span class="candy-txt">
+            <b id="periodState">经期</b>
+            <em id="periodTip">记经期、流量和痛经。不想看就先收着。</em>
+          </span>
+          <span class="candy-chev" id="periodChev">展开</span>
+        </button>
+
+        <div class="period-body" id="periodBody" hidden>
+          <div class="period-month">
+            <button class="pm-btn" id="pPrev" type="button" aria-label="上个月">←</button>
+            <b id="pMonth">—</b>
+            <button class="pm-btn" id="pNext" type="button" aria-label="下个月">→</button>
+          </div>
+          <div class="pcal-head">
+            <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+          </div>
+          <div class="pcal" id="pCal"></div>
+          <p class="hint pcal-hint">点某一天记成经期（粉底），再点一次取消。浅粉虚线是预测。</p>
+          <div class="pday" id="pDay"></div>
+          <div class="pstat" id="pStat"></div>
+          <p class="hint">这几天任务台的排期会自动放松：单块 35 分钟、每天专注上限 240 分钟、法语一天最多两课。</p>
+        </div>
+      </div>
     </section>
 
     <!-- ================= 04 任务台 ================= -->
@@ -384,17 +436,17 @@
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/seed.js?v=20261206n"></script>
-<script src="data/water-inbox.js?v=20261206n"></script>
-<script src="data/study-inbox.js?v=20261206n"></script>
-<script src="data/phone-inbox.js?v=20261206n"></script>
-<script src="data/schedule.js?v=20261206n"></script>
-<script src="data/feed.js?v=20261206n"></script>
-<script src="assets/app.js?v=20261206n"></script>
+<script src="data/seed.js?v=20261206o"></script>
+<script src="data/water-inbox.js?v=20261206o"></script>
+<script src="data/study-inbox.js?v=20261206o"></script>
+<script src="data/phone-inbox.js?v=20261206o"></script>
+<script src="data/schedule.js?v=20261206o"></script>
+<script src="data/feed.js?v=20261206o"></script>
+<script src="assets/app.js?v=20261206o"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-  navigator.serviceWorker.register('sw.js?v=20261206n').catch(function () {});
+  navigator.serviceWorker.register('sw.js?v=20261206o').catch(function () {});
 }
 </script>
 </body>
