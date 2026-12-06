@@ -1649,7 +1649,8 @@
   function frWorkbookItems() {
     if (!SC || !SC.frWorkbook) return [];
     var cfg = SC.frWorkbook;
-    var doneSet = (S.frDone || []).concat(cfg.done || []);
+    /* 已完成 + 正在写的那一课都跳过；正在写的记在 cfg.inProgress */
+    var doneSet = (S.frDone || []).concat(cfg.done || [], cfg.inProgress || []);
     function isDone(n) { return doneSet.indexOf(n) > -1; }
     var first = [], tail = [];
     for (var i = 1; i <= cfg.total; i++) {
