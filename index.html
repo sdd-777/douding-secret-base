@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-mushroom-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261207u">
-<link rel="stylesheet" href="assets/style.css?v=20261207u">
+<link rel="stylesheet" href="assets/fonts.css?v=20261207x">
+<link rel="stylesheet" href="assets/style.css?v=20261207x">
 </head>
 <body>
 <div class="app">
@@ -332,6 +332,28 @@
           <p class="hint">这几天任务台的排期会自动放松：单块 35 分钟、每天专注上限 240 分钟、法语一天最多两课。</p>
         </div>
       </div>
+
+      <!-- G 脖子前倾矫正：每天打完卡记感受，每 7 天问一次体态有没有变 -->
+      <div class="block neck-block">
+        <div class="sec-head">
+          <img class="check-art" src="assets/check-neck.svg" alt="">
+          <h2><span class="sec-num">G</span>脖子前倾矫正</h2>
+          <span class="stamp" id="neckStamp">本周 0 次</span>
+        </div>
+        <div class="makeup-card">
+          <button id="neckToggle" class="makeup-btn" type="button">
+            <span class="mk-mark">✓</span>
+            <b id="neckLabel">今天练了吗</b>
+            <em id="neckTime">点一下标记</em>
+          </button>
+        </div>
+        <div class="nk-feel" id="neckFeel"></div>
+        <div class="week" id="neckWeek"></div>
+        <div class="nk-moves" id="neckMoves"></div>
+        <div class="nk-check" id="neckCheck"></div>
+        <div id="neckLog" class="ex-log"></div>
+        <p class="hint">点感受会自动记上今天。收下巴别仰头，慢慢来；头晕、手麻、恶心就停下，别硬撑。</p>
+      </div>
     </section>
 
     <!-- ================= 04 任务台 ================= -->
@@ -436,17 +458,17 @@
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/seed.js?v=20261207u"></script>
-<script src="data/water-inbox.js?v=20261207u"></script>
-<script src="data/study-inbox.js?v=20261207u"></script>
-<script src="data/phone-inbox.js?v=20261207u"></script>
-<script src="data/schedule.js?v=20261207u"></script>
-<script src="data/feed.js?v=20261207u"></script>
-<script src="assets/app.js?v=20261207u"></script>
+<script src="data/seed.js?v=20261207x"></script>
+<script src="data/water-inbox.js?v=20261207x"></script>
+<script src="data/study-inbox.js?v=20261207x"></script>
+<script src="data/phone-inbox.js?v=20261207x"></script>
+<script src="data/schedule.js?v=20261207x"></script>
+<script src="data/feed.js?v=20261207x"></script>
+<script src="assets/app.js?v=20261207x"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-  navigator.serviceWorker.register('sw.js?v=20261207u').catch(function () {});
+  navigator.serviceWorker.register('sw.js?v=20261207x').catch(function () {});
 }
 </script>
 </body>

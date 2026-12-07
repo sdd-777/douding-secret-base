@@ -62,6 +62,9 @@
   if (!S.studyDiary || !Array.isArray(S.studyDiary)) S.studyDiary = [];
   if (!S.makeup) S.makeup = { log: {} };
   if (!S.sleep) S.sleep = { log: {} };
+  if (!S.neck || typeof S.neck !== 'object') S.neck = { log: {}, checks: [] };
+  if (!S.neck.log || typeof S.neck.log !== 'object') S.neck.log = {};
+  if (!Array.isArray(S.neck.checks)) S.neck.checks = [];
   if (!S.period || typeof S.period !== 'object') S.period = { days: {}, open: false, cycle: 28 };
   if (!S.period.days || typeof S.period.days !== 'object') S.period.days = {};
   if (!S.period.cycle) S.period.cycle = 28;
@@ -225,7 +228,7 @@
     } else if (v === 'fr') {
       renderUnits(); renderReview(); renderHw(); renderLinks(); renderMonday();
     } else if (v === 'body') {
-      renderWater(); renderEx(); renderStudy(); renderMakeup(); renderPeriod(); renderSleep();
+      renderWater(); renderEx(); renderStudy(); renderMakeup(); renderPeriod(); renderSleep(); renderNeck();
     } else if (v === 'task') {
       renderSchedule(); renderDDL(); renderInbox(); renderTasks(); renderPlan();
     }
@@ -1332,6 +1335,163 @@
   $('#sleepPlan').addEventListener('click', function (e) {
     var b = e.target.closest('[data-sleep]');
     if (b) saveSleepDay(b.dataset.sleep);
+  });
+
+  /* ---------- 脖子前倾矫正：每日打卡 + 感受 + 七天一问体态 ---------- */
+  /* 数据：S.neck.log = { 'YYYY-MM-DD': { t:'HH:MM', feel:'放松', moves:['chin'] } }
+     S.neck.checks = [ { d:'YYYY-MM-DD', v:'略有好转', note:'' } ]  每 7 天一条 */
+  var NECK_FEELS = ['放松', '舒适', '没感觉', '酸胀', '更紧', '头晕'];
+  var NECK_MOVES = [
+    { k: 'chin', n: '收下巴 chin tuck', s: '靠墙站，下巴往回缩，3 × 15 次' },
+    { k: 'towel', n: '颈后毛巾卷', s: '仰卧垫毛巾卷，颈后靠住，3 分钟' },
+    { k: 'pec', n: '胸小肌松解', s: '网球靠墙压在锁骨下方，每侧 60 秒' },
+    { k: 'trap', n: '上斜方肌拉伸', s: '手扶椅沿，头侧倾，每侧 30 秒 × 2' },
+    { k: 'angel', n: '靠墙天使', s: '后脑、肩、臀贴墙，手臂上下滑 10 次' }
+  ];
+  var NECK_TREND = ['明显好转', '略有好转', '没变化', '更紧', '说不清'];
+  var nkPick = '';   /* 七天一问里刚点的选项，点「记下」才写库 */
+
+  function neckWeekCount() {
+    var n = 0;
+    for (var i = 0; i < 7; i++) if (S.neck.log[addDays(ymd(), -i)]) n++;
+    return n;
+  }
+  function neckStreak() {
+    var n = 0, d = ymd();
+    if (!S.neck.log[d]) d = addDays(d, -1);
+    for (var i = 0; i < 200; i++) {
+      if (S.neck.log[d]) { n++; d = addDays(d, -1); } else break;
+    }
+    return n;
+  }
+  function neckLastCheck() {
+    var c = S.neck.checks.slice().sort(function (a, b) { return a.d < b.d ? -1 : 1 });
+    return c.length ? c[c.length - 1] : null;
+  }
+  /* 距上次复查的天数；没查过就以第一次打卡为基准（不然永远问不出来） */
+  function neckBase() {
+    var last = neckLastCheck();
+    if (last) return last.d;
+    var keys = Object.keys(S.neck.log).sort();
+    return keys.length ? keys[0] : null;
+  }
+  function neckCheckGap() {
+    var base = neckBase();
+    return base ? dayDiff(base, ymd()) : null;
+  }
+  function renderNeck() {
+    var rec = S.neck.log[ymd()];
+    var btn = $('#neckToggle');
+    btn.classList.toggle('on', !!rec);
+    $('#neckLabel').textContent = rec ? '今天练过了' : '今天练了吗';
+    $('#neckTime').textContent = rec ? (rec.t + ' 标记') : '点一下标记';
+    var st = neckStreak();
+    $('#neckStamp').textContent = '本周 ' + neckWeekCount() + ' 次' + (st > 1 ? ' · 连续 ' + st + ' 天' : '');
+
+    /* 感受：点一下就直接记今天（省一步） */
+    $('#neckFeel').innerHTML = NECK_FEELS.map(function (f) {
+      var on = rec && rec.feel === f;
+      return '<button class="nk-chip' + (f === '头晕' ? ' warn' : '') + (on ? ' on' : '') +
+        '" type="button" data-feel="' + f + '">' + f + '</button>';
+    }).join('');
+
+    var bars = [];
+    for (var j = 6; j >= 0; j--) {
+      var dd = addDays(ymd(), -j);
+      var on = !!S.neck.log[dd];
+      bars.push('<div class="wbar"><i class="' + (on ? 'ok' : '') + '" style="height:' +
+        (on ? 44 : 5) + 'px"></i><span>' + dd.slice(5) + '</span></div>');
+    }
+    $('#neckWeek').innerHTML = bars.join('');
+
+    var got = (rec && rec.moves) || [];
+    $('#neckMoves').innerHTML = '<div class="nk-moves-h">今天练了什么（可不勾）</div>' +
+      NECK_MOVES.map(function (m) {
+        return '<button class="nk-move' + (got.indexOf(m.k) > -1 ? ' on' : '') +
+          '" type="button" data-move="' + m.k + '"><b>' + m.n + '</b><em>' + m.s + '</em></button>';
+      }).join('');
+
+    /* 七天一问 */
+    var gap = neckCheckGap(), last = neckLastCheck();
+    if (gap === null) {
+      $('#neckCheck').innerHTML = '<div class="nk-due">' +
+        '<div class="nk-due-h"><b>还没开始，先记个底</b><em>练满 7 天再问</em></div>' +
+        '<p class="nk-due-t">贴墙站直，看后脑能不能碰上墙、下巴是不是先碰到。练完第一次打卡，7 天后回来对比。</p></div>';
+    } else if (gap >= 7) {
+      $('#neckCheck').innerHTML = '<div class="nk-due on">' +
+        '<div class="nk-due-h"><b>' + (last ? '该复查体态了' : '第一次体态复查') + '</b><em>距上次 ' + gap + ' 天</em></div>' +
+        '<p class="nk-due-t">对着镜子或贴墙站：后脑离墙的距离、下巴前伸的程度，比 ' +
+        esc((last ? last.d : neckBase()).slice(5)) + ' 那次怎么样？</p>' +
+        '<div class="nk-feel nk-trend">' + NECK_TREND.map(function (v) {
+          return '<button class="nk-chip' + (nkPick === v ? ' on' : '') + '" type="button" data-trend="' + v + '">' + v + '</button>';
+        }).join('') + '</div>' +
+        '<div class="nk-note"><input id="neckNote" placeholder="哪里变了（可不填）"><button class="btn" id="neckSaveCheck">记下</button></div></div>';
+    } else if (last) {
+      $('#neckCheck').innerHTML = '<div class="nk-due">' +
+        '<div class="nk-due-h"><b>上次复查 ' + esc(last.d.slice(5)) + '</b><em>' +
+        esc(last.v || '—') + ' · 还有 ' + (7 - gap) + ' 天再问</em></div>' +
+        (last.note ? '<p class="nk-due-t">' + esc(last.note) + '</p>' : '') + '</div>';
+    } else {
+      $('#neckCheck').innerHTML = '<div class="nk-due">' +
+        '<div class="nk-due-h"><b>7 天后再问体态</b><em>还有 ' + (7 - gap) + ' 天</em></div>' +
+        '<p class="nk-due-t">这 7 天先照表练，别急着比。到时候再看后脑离墙的距离有没有变。</p></div>';
+    }
+
+    var days = Object.keys(S.neck.log).sort().reverse().slice(0, 7);
+    $('#neckLog').innerHTML = days.length
+      ? days.map(function (d) {
+          var r = S.neck.log[d];
+          var mv = (r.moves || []).length;
+          return '<div class="ex-item"><span>' + d.slice(5) + ' ' + weekdayCN(d).slice(1) + '</span>' +
+            '<span style="color:var(--ink-3)">' + esc(r.feel || '没记感受') +
+            (mv ? ' · ' + mv + ' 个动作' : '') + '</span><em>' + esc(r.t || '') + '</em></div>';
+        }).join('')
+      : '<p class="empty">还没练过。第一次就从收下巴开始，10 分钟够。</p>';
+  }
+  function neckMarkToday() {
+    var d = ymd();
+    if (!S.neck.log[d]) S.neck.log[d] = { t: hhmm(new Date()), feel: '', moves: [] };
+    return S.neck.log[d];
+  }
+  $('#neckToggle').addEventListener('click', function () {
+    var d = ymd();
+    if (S.neck.log[d]) {
+      delete S.neck.log[d];
+      toast('撤销今天的标记');
+    } else {
+      neckMarkToday();
+      toast('练完记下了，感受点一下');
+    }
+    save(); renderNeck();
+  });
+  $('#neckFeel').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-feel]');
+    if (!b) return;
+    var rec = neckMarkToday(), f = b.dataset.feel;
+    rec.feel = rec.feel === f ? '' : f;
+    save(); renderNeck();
+    toast(f === '头晕' ? '头晕就先停，别硬练，明天再看' : (rec.feel ? '感受记下了：' + rec.feel : '清掉了感受'));
+  });
+  $('#neckMoves').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-move]');
+    if (!b) return;
+    var rec = neckMarkToday(), k = b.dataset.move;
+    if (!rec.moves) rec.moves = [];
+    var i = rec.moves.indexOf(k);
+    if (i > -1) rec.moves.splice(i, 1); else rec.moves.push(k);
+    save(); renderNeck();
+  });
+  $('#neckCheck').addEventListener('click', function (e) {
+    var t = e.target.closest('[data-trend]');
+    if (t) { nkPick = nkPick === t.dataset.trend ? '' : t.dataset.trend; renderNeck(); return; }
+    if (e.target.id === 'neckSaveCheck') {
+      if (!nkPick) { toast('先选一个变化'); return; }
+      var note = ($('#neckNote') || {}).value || '';
+      S.neck.checks.push({ d: ymd(), v: nkPick, note: note.trim() });
+      nkPick = '';
+      save(); renderNeck();
+      toast('复查记下了，7 天后再问一次');
+    }
   });
 
   /* ---------- 周一早八前法语复习督促 ---------- */

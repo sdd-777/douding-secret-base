@@ -437,6 +437,55 @@ input[type=checkbox]:checked::after{content:"";position:absolute;inset:3px;backg
 .makeup-btn.on .mk-mark{background:#ce9697;border-color:#ce9697;color:var(--paper-3);opacity:1}
 .makeup-btn.on b{color:#a76f70}
 
+/* ---------- 脖子前倾矫正 ---------- */
+.neck-block{margin-top:16px}
+.nk-feel{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.nk-chip{
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.02em;
+  border:1px solid var(--rule-2);background:rgba(253,251,245,.8);
+  border-radius:20px;padding:5px 13px;cursor:pointer;color:var(--ink-2);
+  transition:background .16s ease,border-color .16s ease,color .16s ease;
+}
+.nk-chip:hover{border-color:#b6a3c4}
+.nk-chip.on{background:rgba(154,133,180,.14);border-color:#9A85B4;color:#6f5c88}
+.nk-chip.warn{border-color:#e3c6b6;color:#a9765c}
+.nk-chip.warn.on{background:rgba(196,138,138,.14);border-color:#c48a8a;color:#8f5a5a}
+.nk-moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:16px}
+.nk-moves-h{grid-column:1/-1;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:var(--ink-3);margin-bottom:2px}
+.nk-move{
+  display:flex;flex-direction:column;gap:2px;text-align:left;
+  border:1px solid var(--rule);background:rgba(253,251,245,.7);
+  border-radius:10px 3px 10px 3px;padding:9px 11px;cursor:pointer;
+  transition:background .16s ease,border-color .16s ease;
+}
+.nk-move:hover{border-color:#b6a3c4}
+.nk-move b{font-size:13.5px;font-weight:400;letter-spacing:.02em;color:var(--ink)}
+.nk-move em{font-style:normal;font-size:11.5px;line-height:1.45;color:var(--ink-3)}
+.nk-move.on{background:rgba(154,133,180,.12);border-color:#9A85B4}
+.nk-move.on b{color:#6f5c88}
+.nk-check{margin-top:18px}
+.nk-due{
+  border:1px solid var(--rule-2);border-radius:12px 4px 12px 4px;
+  background:rgba(253,251,245,.72);padding:12px 13px;
+}
+.nk-due.on{background:rgba(154,133,180,.09);border-color:#b6a3c4}
+.nk-due-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.nk-due-h b{font-family:var(--serif);font-size:15px;font-weight:400;letter-spacing:.02em;color:var(--ink)}
+.nk-due-h em{font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-left:auto}
+.nk-due-t{margin:6px 0 0;font-size:13px;line-height:1.6;color:var(--ink-2)}
+.nk-trend{margin-top:10px}
+.nk-note{display:flex;gap:7px;margin-top:9px}
+.nk-note input{
+  flex:1 1 auto;min-width:0;border:1px solid var(--rule-2);
+  background:rgba(253,251,245,.85);padding:7px 9px;font-size:13px;
+}
+.nk-note .btn{flex:0 0 auto}
+@media(max-width:640px){
+  .nk-moves{grid-template-columns:1fr}
+  .nk-note{flex-wrap:wrap}
+  .nk-note .btn{width:100%}
+}
+
 /* ---------- 经期 · 粉色棉花糖 ---------- */
 .period-block{margin-top:16px}
 .period-candy{
