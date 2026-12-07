@@ -1,10 +1,10 @@
 /* 豆丁の秘密基地 · Service Worker：秒开 + 离线可用 */
-var CACHE = 'douding-base-v27';
+var CACHE = 'douding-base-v28';
 var SHELL = [
   './', './index.html', './manifest.webmanifest',
   './assets/style.css', './assets/fonts.css',
   './assets/fonts/huifontp-sc-sub.woff2', './assets/fonts/honglei-banshu.woff2',
-  './assets/app.js', './data/lessons.js', './data/feed.js', './data/seed.js', './data/water-inbox.js', './data/study-inbox.js', './data/phone-inbox.js', './data/schedule.js',
+  './assets/app.js', './data/lessons.js', './data/feed.js', './data/seed.js', './data/water-inbox.js', './data/study-inbox.js', './data/sleep-inbox.js', './data/phone-inbox.js', './data/schedule.js',
   './assets/check-water.svg', './assets/check-sleep.svg', './assets/check-exercise.svg',
   './assets/check-study.svg', './assets/check-makeup.svg',
   './assets/mushroom-house.webp', './assets/cats-umbrella.webp',
@@ -54,6 +54,12 @@ self.addEventListener('fetch', function (e) {
     e.respondWith(fetch(req).then(function (r) {
       var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put('./data/water-inbox.js', copy); }); return r;
     }).catch(function () { return caches.match('./data/water-inbox.js'); }));
+    return;
+  }
+  if (/\/data\/sleep-inbox\.js/.test(url.pathname)) {
+    e.respondWith(fetch(req).then(function (r) {
+      var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put('./data/sleep-inbox.js', copy); }); return r;
+    }).catch(function () { return caches.match('./data/sleep-inbox.js'); }));
     return;
   }
   if (/\/data\/study-inbox\.js/.test(url.pathname)) {

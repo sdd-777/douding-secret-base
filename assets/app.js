@@ -1519,6 +1519,23 @@
 
   /* ---------- 课表 · 期末排班 ---------- */
   var SC = window.WB_SCHEDULE || null;
+
+  /* 聊天里说的睡觉时间：按天合并进早睡打卡，已有记录不覆盖（除非 force） */
+  (function applySleepInbox() {
+    var box = window.WB_SLEEP_INBOX;
+    if (!box || !box.length) return;
+    var changed = false;
+    box.forEach(function (x) {
+      if (!x || !x.d || !x.t) return;
+      var cur = S.sleep.log[x.d];
+      if (cur && cur.t === x.t) return;
+      if (cur && !x.force) return;
+      S.sleep.log[x.d] = { t: x.t, target: sleepTargetOn(x.d), at: x.at || '', note: x.note || '聊天回复' };
+      changed = true;
+    });
+    if (changed) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  })();
+
   function weekdayKey(d) { return ['周日', '周一', '周二', '周三', '周四', '周五', '周六'][(d || new Date()).getDay()]; }
   var schedDay = weekdayKey();
   function renderSchedule() {
