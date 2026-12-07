@@ -1,39 +1,21 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-06 03:43（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-07 04:04（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-06 03:43",
+  updatedAt: "2026-12-07 04:04",
   brief: [
-    "AI：英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
+    "AI：3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？",
     "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
-    "民生：1分钟了解吉坑隧道起火事故始末"
+    "就业：顺丰回应子公司被暂停军采资格，已成立专项工作组，如实配合核查，此事对顺丰影响有多大？",
+    "民生：重庆男生出行时遇到地铁冲出地面"
   ],
   ai: [
     {
       tag: "实时·知乎",
-      t: "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
-      s: "热度 102万 · 来自知乎实时热榜",
+      t: "3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？",
+      s: "热度 300万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-06",
-      url: "https://www.zhihu.com/question/2112321945593181625",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？",
-      s: "热度 103万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-06",
-      url: "https://www.zhihu.com/question/2112565731204375932",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？",
-      s: "热度 301万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-06",
-      url: "https://www.zhihu.com/question/2111981991000274495",
+      d: "12-07",
+      url: "https://www.zhihu.com/question/2111614666438881617",
       live: true
     },
     {
@@ -88,47 +70,47 @@ window.WB_FEED = {
   social: [
     {
       tag: "实时·百度",
-      t: "1分钟了解吉坑隧道起火事故始末",
-      s: "热度 618.3万 · 来自百度实时热榜",
+      t: "重庆男生出行时遇到地铁冲出地面",
+      s: "热度 628.7万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-06",
-      url: "https://www.baidu.com/s?wd=1%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%A7%8B%E6%9C%AB&tn=15007414_23_dg",
+      d: "12-07",
+      url: "https://www.baidu.com/s?wd=%E9%87%8D%E5%BA%86%E7%94%B7%E7%94%9F%E5%87%BA%E8%A1%8C%E6%97%B6%E9%81%87%E5%88%B0%E5%9C%B0%E9%93%81%E5%86%B2%E5%87%BA%E5%9C%B0%E9%9D%A2&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "警惕养老类App诈骗",
+      s: "热度 8470757 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-07",
+      url: "https://www.toutiao.com/trending/7716394841764020274/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716394841764020274%22%2C%22hot_board_impr_id%22%3A%2220261207120337C4DC8C834CF52A29F555%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AD%A6%E6%83%95%E5%85%BB%E8%80%81%E7%B1%BBApp%E8%AF%88%E9%AA%97%22%7D&rank=&style_id=40132&topic_id=7716394841764020274",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "隧道事故有遇难者是分拣鲍鱼苗女工",
-      s: "热度 647.0万 · 来自百度实时热榜",
+      t: "“签到赚钱”？警惕养老类App诈骗",
+      s: "热度 685.4万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-06",
-      url: "https://www.baidu.com/s?wd=%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%9C%89%E9%81%87%E9%9A%BE%E8%80%85%E6%98%AF%E5%88%86%E6%8B%A3%E9%B2%8D%E9%B1%BC%E8%8B%97%E5%A5%B3%E5%B7%A5&tn=15007414_23_dg",
+      d: "12-07",
+      url: "https://www.baidu.com/s?wd=%E2%80%9C%E7%AD%BE%E5%88%B0%E8%B5%9A%E9%92%B1%E2%80%9D%EF%BC%9F%E8%AD%A6%E6%83%95%E5%85%BB%E8%80%81%E7%B1%BBApp%E8%AF%88%E9%AA%97&tn=15007414_23_dg",
       live: true
     },
     {
       tag: "实时·头条",
-      t: "未来房价还会不会涨",
-      s: "热度 43730513 · 来自头条实时热榜",
+      t: "视频还原华人厨师地铁遭袭经过",
+      s: "热度 11434326 · 来自头条实时热榜",
       src: "头条",
-      d: "12-06",
-      url: "https://www.toutiao.com/trending/7715991966437084722/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715991966437084722%22%2C%22hot_board_impr_id%22%3A%2220261206114315DCFD24CFB907BF4F57C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%AA%E6%9D%A5%E6%88%BF%E4%BB%B7%E8%BF%98%E4%BC%9A%E4%B8%8D%E4%BC%9A%E6%B6%A8%22%7D&rank=&style_id=40132&topic_id=7715991966437084722",
+      d: "12-07",
+      url: "https://www.toutiao.com/trending/7715322788457827859/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715322788457827859%22%2C%22hot_board_impr_id%22%3A%2220261207120337C4DC8C834CF52A29F555%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%A7%86%E9%A2%91%E8%BF%98%E5%8E%9F%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%9C%B0%E9%93%81%E9%81%AD%E8%A2%AD%E7%BB%8F%E8%BF%87%22%7D&rank=&style_id=40132&topic_id=7715322788457827859",
       live: true
     },
     {
-      tag: "实时·头条",
-      t: "宁德市委书记：尽快查清事故直接原因",
-      s: "热度 88062439 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-06",
-      url: "https://www.toutiao.com/trending/7715992730761839130/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715992730761839130%22%2C%22hot_board_impr_id%22%3A%2220261206114315DCFD24CFB907BF4F57C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AE%81%E5%BE%B7%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%EF%BC%9A%E5%B0%BD%E5%BF%AB%E6%9F%A5%E6%B8%85%E4%BA%8B%E6%95%85%E7%9B%B4%E6%8E%A5%E5%8E%9F%E5%9B%A0%22%7D&rank=&style_id=40132&topic_id=7715992730761839130",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？",
-      s: "热度 481万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-06",
-      url: "https://www.zhihu.com/question/2111675083508937299",
+      tag: "实时·百度",
+      t: "教育部：中小学幼儿园100%设置护学岗",
+      s: "热度 780.9万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-07",
+      url: "https://www.baidu.com/s?wd=%E6%95%99%E8%82%B2%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD100%25%E8%AE%BE%E7%BD%AE%E6%8A%A4%E5%AD%A6%E5%B2%97&tn=15007414_23_dg",
       live: true
     },
     {
@@ -217,11 +199,11 @@ window.WB_FEED = {
   jobs: [
     {
       tag: "实时·知乎",
-      t: "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
-      s: "热度 249万 · 来自知乎实时热榜",
+      t: "顺丰回应子公司被暂停军采资格，已成立专项工作组，如实配合核查，此事对顺丰影响有多大？",
+      s: "热度 126万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-06",
-      url: "https://www.zhihu.com/question/2112665017787213643",
+      d: "12-07",
+      url: "https://www.zhihu.com/question/2112167218247229740",
       live: true
     },
     {
