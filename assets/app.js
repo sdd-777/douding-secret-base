@@ -109,6 +109,31 @@
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
   })();
 
+  /* 任务补丁：种子只补缺失项、改不动已存在的任务；这里按 id 定点覆盖字段，v 变了才跑一次 */
+  (function applyTaskPatches() {
+    var p = (window.WB_SCHEDULE || {}).taskPatches;
+    if (!p || !p.v) return;
+    S.meta = S.meta || {};
+    if (S.meta.patchV === p.v) return;
+    (p.list || []).forEach(function (it) {
+      if (!it || !it.id) return;
+      S.tasks.forEach(function (t) {
+        if (t.id !== it.id || !it.set) return;
+        Object.keys(it.set).forEach(function (k) { t[k] = it.set[k]; });
+      });
+    });
+    (p.ddlAdd || []).forEach(function (d) {
+      if (!d || !d.title) return;
+      var dup = S.ddl.some(function (x) { return x.title === d.title; });
+      if (dup) return;
+      S.ddl.push({ id: 'ddl-' + (d.date || '') + '-' + Date.now() + '-' + S.ddl.length,
+        title: d.title, date: d.date || '', time: d.time || '',
+        kind: d.kind || '其他', done: false });
+    });
+    S.meta.patchV = p.v;
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+  })();
+
   /* 聊天里回复的喝水量：按 id 去重合并，跨会话同步 */
   (function applyWaterInbox() {
     var box = window.WB_WATER_INBOX;
@@ -1825,7 +1850,7 @@
     if (/游泳/.test(t)) return '游泳练习：蛙泳腿 + 手，试着换气';
     if (/跳绳/.test(t)) return '体育场跳绳 10 分钟 × 2，结束拉伸';
     if (/散步|骑行/.test(t)) return '出门散步或骑行，放松一圈';
-    if (/卫生保健/.test(t)) return '卫生保健：过课件重点 + 做几道自测题';
+    if (/卫生保健/.test(t)) return /：/.test(t) ? t : '卫生保健：过课件重点 + 做几道自测题';
     if (/理论考/.test(t)) return '英语演讲与辩论：过理论框架 + 背高频表述';
     if (/微积分/.test(t)) return '微积分：梳理章节公式 + 做 3 道例题';
     if (/习概|习近平/.test(t)) return '习概：按框架过一遍重点论述';
@@ -1891,6 +1916,9 @@
       }
     }
     var tasks = openTasks().slice().sort(function (a, b) {
+      /* 手动置顶（pin）：考前复习、卡着硬 DDL 的任务插到队首，不被拖了很久的旧任务挤掉 */
+      var pa = a.pin ? 0 : 1, pb = b.pin ? 0 : 1;
+      if (pa !== pb) return pa - pb;
       if ((a.ddl || '9999') !== (b.ddl || '9999')) return (a.ddl || '9999') < (b.ddl || '9999') ? -1 : 1;
       return priWeight(a.pri) - priWeight(b.pri);
     });
@@ -1899,8 +1927,11 @@
       items.push({ title: r.course + '：' + r.focus, min: 50,
         tag: '考前 ' + Math.abs(r.d) + ' 天 · ' + r.exam.slice(5), note: r.note, tid: '' });
     });
-    var frPerDay = LOOSE.fr;
+    /* 法语练习册每天排几课：常态 4 课，赶 DDL 时按 frWorkbook.perDay 放宽（经期放松不压这条） */
+    var frPerDay = Math.max(LOOSE.fr, (SC.frWorkbook && SC.frWorkbook.perDay) || 0);
     tasks.forEach(function (t) {
+      /* 考试本身不占专注时间：它挂在 DDL 和考场信息里，别在排期表里占两小时 */
+      if (t.cat === '考试') return;
       if (/补齐法语|法语练习册|从第.{1,3}课补到/.test(t.title)) {
         frWorkbookItems().slice(0, frPerDay).forEach(function (it) { items.push(it); });
         return;
@@ -1944,7 +1975,14 @@
         if (cur < sl.s) cur = sl.s;
         var room = sl.e - cur;
         if (room < R.pomodoroMin) { advanceSlot(); continue; }
-        var take = Math.min(LOOSE.blk, left, room);
+        /* 一课练习册要写完 + 批改，剩不到 45 分钟就别开，留到明天整块写 */
+        if (seg === 0 && it.kind === 'fr' && room < (it.min || 45)) { advanceSlot(); continue; }
+        /* 均分而不是「能塞多少塞多少」，免得最后剩 10 分钟碎渣 */
+        var nChunks = Math.max(1, Math.ceil(left / LOOSE.blk));
+        var take = Math.min(Math.ceil(left / nChunks), room);
+        if (take < 20 && left > take) { advanceSlot(); continue; }  /* 空档太窄，不硬塞 */
+        /* 剩下的零头 <15′ 就并进这一块 */
+        if (left - take > 0 && left - take < 15) take = Math.min(left, room);
         var end = cur + take;
         var pomos = Math.max(1, Math.round(take / R.pomodoroMin));
         var key = date + '|' + toTime(cur) + '|' + (it.tid || 'x') + '|' + (it.kind || '') + (it.lesson || '');
