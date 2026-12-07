@@ -19,4 +19,6 @@ window.WB_STUDY_INBOX = [
   { id:"study-20261206-1904", d:"2026-12-06", t:"19:04", phase:"start", title:"法语作业第九课练习", learned:"", min:0 }
 ,
   { id:"study-20261206-2034", d:"2026-12-06", t:"20:34", phase:"start", title:"法语第十七课预习", learned:"", min:0 }
+,
+  { id:'study-20261207-1540', d:'2026-12-07', t:'15:40', phase:'start', title:'卫生保健题库复习', learned:'', min:25 }
 ];
