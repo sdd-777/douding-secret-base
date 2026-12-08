@@ -1,23 +1,14 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-07 04:04（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-08 08:02（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-07 04:04",
+  updatedAt: "2026-12-08 08:02",
   brief: [
-    "AI：3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？",
-    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：顺丰回应子公司被暂停军采资格，已成立专项工作组，如实配合核查，此事对顺丰影响有多大？",
-    "民生：重庆男生出行时遇到地铁冲出地面"
+    "AI：阶跃 Step 5 正式亮相：匿名模型 HungerG 揭面",
+    "出海：这份外贸“成绩单”背后有哪些亮点",
+    "就业：为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？",
+    "民生：纽约地铁亚裔男子遭围殴无人相助"
   ],
   ai: [
-    {
-      tag: "实时·知乎",
-      t: "3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？",
-      s: "热度 300万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-07",
-      url: "https://www.zhihu.com/question/2111614666438881617",
-      live: true
-    },
     {
       tag: "国产模型",
       t: "阶跃 Step 5 正式亮相：匿名模型 HungerG 揭面",
@@ -69,48 +60,48 @@ window.WB_FEED = {
   ],
   social: [
     {
+      tag: "实时·微博",
+      t: "纽约地铁亚裔男子遭围殴无人相助",
+      s: "热度 38万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-08",
+      url: "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E4%BA%9A%E8%A3%94%E7%94%B7%E5%AD%90%E9%81%AD%E5%9B%B4%E6%AE%B4%E6%97%A0%E4%BA%BA%E7%9B%B8%E5%8A%A9",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？",
+      s: "热度 215万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-08",
+      url: "https://www.zhihu.com/question/2113348633491923196",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "一男子在纽约地铁站遇刺后不治身亡，短期内纽约地铁发生多起命案，病根在哪？作为在美普通人该如何防范？",
+      s: "热度 332万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-08",
+      url: "https://www.zhihu.com/question/2113357316208844939",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "纽约地铁又一名亚裔遇袭",
+      s: "热度 60万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-08",
+      url: "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD",
+      live: true
+    },
+    {
       tag: "实时·百度",
-      t: "重庆男生出行时遇到地铁冲出地面",
-      s: "热度 628.7万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-07",
-      url: "https://www.baidu.com/s?wd=%E9%87%8D%E5%BA%86%E7%94%B7%E7%94%9F%E5%87%BA%E8%A1%8C%E6%97%B6%E9%81%87%E5%88%B0%E5%9C%B0%E9%93%81%E5%86%B2%E5%87%BA%E5%9C%B0%E9%9D%A2&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "警惕养老类App诈骗",
-      s: "热度 8470757 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-07",
-      url: "https://www.toutiao.com/trending/7716394841764020274/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716394841764020274%22%2C%22hot_board_impr_id%22%3A%2220261207120337C4DC8C834CF52A29F555%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AD%A6%E6%83%95%E5%85%BB%E8%80%81%E7%B1%BBApp%E8%AF%88%E9%AA%97%22%7D&rank=&style_id=40132&topic_id=7716394841764020274",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "“签到赚钱”？警惕养老类App诈骗",
-      s: "热度 685.4万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-07",
-      url: "https://www.baidu.com/s?wd=%E2%80%9C%E7%AD%BE%E5%88%B0%E8%B5%9A%E9%92%B1%E2%80%9D%EF%BC%9F%E8%AD%A6%E6%83%95%E5%85%BB%E8%80%81%E7%B1%BBApp%E8%AF%88%E9%AA%97&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "视频还原华人厨师地铁遭袭经过",
-      s: "热度 11434326 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-07",
-      url: "https://www.toutiao.com/trending/7715322788457827859/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715322788457827859%22%2C%22hot_board_impr_id%22%3A%2220261207120337C4DC8C834CF52A29F555%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%A7%86%E9%A2%91%E8%BF%98%E5%8E%9F%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%9C%B0%E9%93%81%E9%81%AD%E8%A2%AD%E7%BB%8F%E8%BF%87%22%7D&rank=&style_id=40132&topic_id=7715322788457827859",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "教育部：中小学幼儿园100%设置护学岗",
+      t: "政治局会议定调2027楼市",
       s: "热度 780.9万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-07",
-      url: "https://www.baidu.com/s?wd=%E6%95%99%E8%82%B2%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD100%25%E8%AE%BE%E7%BD%AE%E6%8A%A4%E5%AD%A6%E5%B2%97&tn=15007414_23_dg",
+      d: "12-08",
+      url: "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82&tn=15007414_23_dg",
       live: true
     },
     {
@@ -156,6 +147,33 @@ window.WB_FEED = {
   ],
   politics: [
     {
+      tag: "实时·头条",
+      t: "高层会议1个月三提稳市",
+      s: "热度 14478120 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-08",
+      url: "https://www.toutiao.com/trending/7716442509643300905/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716442509643300905%22%2C%22hot_board_impr_id%22%3A%2220261208160000228C1BF2263C061C29F9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%AB%98%E5%B1%82%E4%BC%9A%E8%AE%AE1%E4%B8%AA%E6%9C%88%E4%B8%89%E6%8F%90%E7%A8%B3%E5%B8%82%22%7D&rank=&style_id=40132&topic_id=7716442509643300905",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？",
+      s: "热度 1167万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-08",
+      url: "https://www.zhihu.com/question/2113546978433036310",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "政治局会议定调2027楼市",
+      s: "热度 780.9万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-08",
+      url: "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82&tn=15007414_23_dg",
+      live: true
+    },
+    {
       tag: "元首外交",
       t: "习近平同金正恩举行会谈",
       s: "12 月 1 日下午，金正恩来华国事访问。同日中共中央举行座谈会纪念朱德同志诞辰 140 周年，习近平发表重要讲话。",
@@ -199,11 +217,29 @@ window.WB_FEED = {
   jobs: [
     {
       tag: "实时·知乎",
-      t: "顺丰回应子公司被暂停军采资格，已成立专项工作组，如实配合核查，此事对顺丰影响有多大？",
-      s: "热度 126万 · 来自知乎实时热榜",
+      t: "为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？",
+      s: "热度 215万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-07",
-      url: "https://www.zhihu.com/question/2112167218247229740",
+      d: "12-08",
+      url: "https://www.zhihu.com/question/2113348633491923196",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "段永平称「Claude已经写了99%的代码，码农基本都会失业」，有道理吗？程序员未来的竞争力会是什么？",
+      s: "热度 304万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-08",
+      url: "https://www.zhihu.com/question/2113565941862884685",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？",
+      s: "热度 1167万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-08",
+      url: "https://www.zhihu.com/question/2113546978433036310",
       live: true
     },
     {
@@ -256,6 +292,15 @@ window.WB_FEED = {
     }
   ],
   global: [
+    {
+      tag: "实时·头条",
+      t: "这份外贸“成绩单”背后有哪些亮点",
+      s: "热度 29155353 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-08",
+      url: "https://www.toutiao.com/trending/7716237594111393811/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716237594111393811%22%2C%22hot_board_impr_id%22%3A%2220261208160000228C1BF2263C061C29F9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%BB%BD%E5%A4%96%E8%B4%B8%E2%80%9C%E6%88%90%E7%BB%A9%E5%8D%95%E2%80%9D%E8%83%8C%E5%90%8E%E6%9C%89%E5%93%AA%E4%BA%9B%E4%BA%AE%E7%82%B9%22%7D&rank=&style_id=40132&topic_id=7716237594111393811",
+      live: true
+    },
     {
       scope: "境内",
       tag: "新规",
