@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FBF8F0">
+<title>计时器</title>
+<style>
+:root{
+  --paper:#FBF8F0;--paper-3:#FDFBF5;--ink:#34372E;--ink-2:#595B4E;--ink-3:#8A897B;
+  --rule:#DED7C7;--rule-2:#C7BDA7;--accent:#8A9E7C;--accent-2:#63795A;--alert:#B87A62;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font:15px/1.7 ui-rounded,"Yuanti SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  display:flex;justify-content:center;padding:18px 14px 44px;
+}
+.app{width:100%;max-width:470px}
+header{display:flex;align-items:flex-end;gap:10px;margin-bottom:4px}
+h1{font-size:20px;font-weight:600;letter-spacing:.05em;margin:0}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--rule-2);margin-bottom:6px}
+.dot.on{background:var(--accent)}
+.sub{margin:0 0 16px;font-size:12.5px;color:var(--ink-3)}
+.ring-wrap{display:flex;flex-direction:column;align-items:center;margin:6px 0 4px}
+.ring{
+  position:relative;width:236px;height:236px;border-radius:50%;
+  background:conic-gradient(var(--accent) calc(var(--p,0)*1%), var(--rule) 0);
+  display:grid;place-items:center;transition:background .3s linear;
+}
+.ring::before{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--paper-3);border:1px solid var(--rule)}
+.ring.warn{background:conic-gradient(var(--alert) calc(var(--p,0)*1%), var(--rule) 0)}
+.face{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:2px}
+.num{font-family:var(--mono);font-size:44px;font-weight:600;letter-spacing:.02em;line-height:1.1;font-variant-numeric:tabular-nums}
+.mode{font-size:11.5px;letter-spacing:.14em;color:var(--ink-3);text-transform:uppercase}
+.taskline{font-size:13px;color:var(--ink-2);max-width:170px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+input[type=text],input[type=time],input[type=number]{
+  font-family:inherit;font-size:14px;color:var(--ink);
+  border:1px solid var(--rule-2);background:rgba(253,251,245,.9);
+  border-radius:8px;padding:8px 10px;width:100%;
+}
+input:focus{outline:none;border-color:var(--accent)}
+.task-in{margin:16px 0 12px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+button{
+  font-family:inherit;font-size:13.5px;color:var(--ink);cursor:pointer;
+  border:1px solid var(--rule-2);background:var(--paper-3);border-radius:9px;
+  padding:9px 15px;transition:.15s;white-space:nowrap;
+}
+button:hover{border-color:var(--accent);color:var(--accent-2)}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;padding:10px 26px}
+button.primary:hover{background:var(--accent-2);color:#fff}
+button.ghost{background:transparent;color:var(--ink-3)}
+button[hidden]{display:none}
+.quick{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
+.quick button{font-size:12.5px;padding:6px 11px;border-radius:20px;background:transparent;color:var(--ink-2)}
+.quick button.on{background:rgba(138,158,124,.14);border-color:var(--accent);color:var(--accent-2)}
+.at{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule)}
+.at-row{display:flex;gap:8px;align-items:center}
+.at-row input[type=time]{width:110px;flex:0 0 auto}
+.at-row button{flex:0 0 auto}
+h2{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin:22px 0 8px}
+.hist{border-top:1px solid var(--rule-2)}
+.hrow{display:flex;gap:9px;align-items:baseline;padding:8px 2px;border-bottom:1px solid var(--rule);font-size:13.5px}
+.hrow b{font-family:var(--mono);font-size:12px;color:var(--ink-3);font-weight:400;flex:0 0 auto}
+.hrow span{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hrow em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-left:auto;flex:0 0 auto}
+.hrow .bad{color:var(--alert)}
+.empty{font-size:13px;color:var(--ink-3);padding:10px 2px}
+.hint{font-size:12px;line-height:1.7;color:var(--ink-3);margin:10px 0 0}
+.hint b{color:var(--ink-2);font-weight:500}
+.flash{animation:fl 1s ease-in-out 3}
+@keyframes fl{50%{background:#FBEAE4}}
+body.alarm .ring{background:conic-gradient(var(--alert) 100%, var(--rule) 0)}
+body.alarm .num{color:var(--alert)}
+@media(max-width:420px){.ring{width:210px;height:210px}.num{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header><span class="dot" id="dot"></span><h1>计时器</h1></header>
+  <p class="sub" id="sub">25 分钟专注 · 到点会响，也会弹通知</p>
+
+  <div class="ring-wrap">
+    <div class="ring" id="ring" style="--p:0">
+      <div class="face">
+        <div class="num" id="num">25:00</div>
+        <div class="mode" id="mode">FOCUS</div>
+        <div class="taskline" id="taskline">在做什么？</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="task-in"><input type="text" id="task" placeholder="在做什么，例如：卫生保健知识点" maxlength="40"></div>
+
+  <div class="ctrl">
+    <button class="primary" id="go">开始</button>
+    <button id="pause" hidden>暂停</button>
+    <button id="plus" hidden>+5′</button>
+    <button id="stop" class="ghost" hidden>结束</button>
+  </div>
+
+  <div class="quick" id="quick">
+    <button data-min="25" class="on">25′ 专注</button>
+    <button data-min="5">5′ 短休</button>
+    <button data-min="20">20′ 长休</button>
+    <button data-min="15">15′</button>
+    <button data-min="45">45′</button>
+    <button data-min="60">60′</button>
+  </div>
+
+  <div class="at">
+    <div class="at-row">
+      <input type="time" id="atTime" aria-label="提醒时刻">
+      <button id="atGo">到这个点提醒我</button>
+    </div>
+    <p class="hint">「三点提醒我」就填 <b>15:00</b>。跨夜也行，会自动算到明天。</p>
+  </div>
+
+  <h2>今天的计时</h2>
+  <div class="hist" id="hist"></div>
+  <div class="ctrl" style="justify-content:flex-start;margin-top:12px">
+    <button id="copy" class="ghost">复制今天的记录</button>
+    <button id="notifyBtn" class="ghost">开启通知</button>
+    <button id="clear" class="ghost">清空</button>
+  </div>
+  <p class="hint">关掉页面也不会丢：再打开会接着走。<b>别关标签页</b>，最小化就行，标题栏会显示剩余时间。</p>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var KEY = 'douding.timer.v1';
+  var S = { total: 0, endAt: 0, leftMs: 0, running: false, paused: false, task: '', kind: 'count', hist: [] };
+  try { var raw = localStorage.getItem(KEY); if (raw) { var o = JSON.parse(raw); for (var k in o) S[k] = o[k]; } } catch (e) {}
+  if (!S.hist || !Array.isArray(S.hist)) S.hist = [];
+
+  var $ = function (id) { return document.getElementById(id); };
+  var ring = $('ring'), num = $('num'), modeEl = $('mode'), taskline = $('taskline'), dot = $('dot');
+  var go = $('go'), pause = $('pause'), plus = $('plus'), stopB = $('stop'), sub = $('sub');
+  var beepCtx = null, titleTimer = null, alarm = false, quickMin = 25;
+
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function fmt(ms) {
+    var s = Math.max(0, Math.round(ms / 1000));
+    var m = Math.floor(s / 60), r = s % 60;
+    if (m >= 60) return Math.floor(m / 60) + ':' + pad(m % 60) + ':' + pad(r);
+    return pad(m) + ':' + pad(r);
+  }
+  function now() { return Date.now(); }
+  function hm(d) { return pad(d.getHours()) + ':' + pad(d.getMinutes()); }
+
+  /* ---- 声音：不依赖音频文件，WebAudio 敲三下 ---- */
+  function ensureCtx() {
+    if (!beepCtx) {
+      try { beepCtx = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { beepCtx = null; }
+    }
+    if (beepCtx && beepCtx.state === 'suspended') { try { beepCtx.resume(); } catch (e) {} }
+    return beepCtx;
+  }
+  function beep(times) {
+    var ac = ensureCtx();
+    if (!ac) return;
+    for (var i = 0; i < (times || 3); i++) {
+      (function (i) {
+        setTimeout(function () {
+          try {
+            var o = ac.createOscillator(), g = ac.createGain();
+            o.type = 'sine'; o.frequency.value = i === 2 ? 880 : 660;
+            g.gain.setValueAtTime(0.0001, ac.currentTime);
+            g.gain.exponentialRampToValueAtTime(0.25, ac.currentTime + 0.02);
+            g.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + 0.45);
+            o.connect(g); g.connect(ac.destination);
+            o.start(); o.stop(ac.currentTime + 0.5);
+          } catch (e) {}
+        }, i * 620);
+      })(i);
+    }
+  }
+  function notify(title, body) {
+    try {
+      if ('Notification' in window && Notification.permission === 'granted') new Notification(title, { body: body, requireInteraction: true });
+    } catch (e) {}
+  }
+
+  /* ---- 渲染 ---- */
+  function leftNow() {
+    if (S.running) return Math.max(0, S.endAt - now());
+    return Math.max(0, S.leftMs);
+  }
+  function render() {
+    var left = leftNow(), total = S.total || 1;
+    var p = Math.max(0, Math.min(100, (1 - left / total) * 100));
+    ring.style.setProperty('--p', p.toFixed(2));
+    ring.classList.toggle('warn', alarm || (S.total > 0 && left <= 60000 && left > 0));
+    var shown = left;
+    if (!alarm && !S.running && !S.paused && S.leftMs === 0) shown = quickMin * 60000;
+    num.textContent = alarm ? '00:00' : fmt(shown);
+    modeEl.textContent = alarm ? 'DONE' : (S.kind === 'at' ? 'AT ' + (S.atLabel || '') : (S.paused ? 'PAUSED' : (S.total > 1800 ? 'FOCUS' : 'BREAK')));
+    taskline.textContent = S.task || '在做什么？';
+    dot.classList.toggle('on', S.running);
+    var running = S.running;
+    go.hidden = running;
+    pause.hidden = !(running || S.paused);
+    plus.hidden = !(running || S.paused || alarm || S.leftMs > 0);
+    stopB.hidden = !(running || S.paused || alarm || S.leftMs > 0);
+    pause.textContent = S.paused ? '继续' : '暂停';
+    go.textContent = S.leftMs > 0 ? '继续' : '开始';
+
+    if (running) {
+      document.title = fmt(left) + ' · ' + (S.task || '计时中');
+    } else if (alarm) {
+      document.title = '⏰ 时间到 · ' + (S.task || '计时器');
+    } else {
+      document.title = '计时器';
+    }
+  }
+
+  /* ---- 计时控制 ---- */
+  function start(ms, kind, label) {
+    alarm = false;
+    document.body.classList.remove('alarm');
+    clearTitleFlash();
+    S.total = ms;
+    S.leftMs = ms;
+    S.endAt = now() + ms;
+    S.running = true;
+    S.paused = false;
+    S.kind = kind || 'count';
+    S.atLabel = label || '';
+    S.task = ($('task').value || '').trim();
+    ensureCtx();
+    save(); render();
+  }
+  function finish(reason) {
+    S.running = false;
+    S.paused = false;
+    S.leftMs = 0;
+    alarm = true;
+    document.body.classList.add('alarm');
+    beep(3);
+    var label = S.task || (S.kind === 'at' ? '到点提醒' : '计时结束');
+    notify('到点了：' + label, S.kind === 'at' ? (S.atLabel + ' 的提醒') : ('已专注 ' + Math.round(S.total / 60000) + ' 分钟'));
+    pushHist({ t: hm(new Date()), task: label, min: Math.round((S.total || 0) / 60000), kind: S.kind, done: reason !== 'stop' });
+    save(); render();
+    flashTitle();
+  }
+  function pushHist(rec) {
+    S.hist.unshift(rec);
+    if (S.hist.length > 60) S.hist.length = 60;
+    renderHist();
+  }
+  function flashTitle() {
+    clearTitleFlash();
+    var on = false;
+    titleTimer = setInterval(function () {
+      on = !on;
+      document.title = on ? '⏰ 时间到' : '　';
+    }, 900);
+  }
+  function clearTitleFlash() { if (titleTimer) { clearInterval(titleTimer); titleTimer = null; } }
+
+  function tick() {
+    if (S.running) {
+      if (S.endAt - now() <= 0) return finish('done');
+      render();
+    }
+  }
+  setInterval(tick, 250);
+
+  /* ---- 事件 ---- */
+  go.addEventListener('click', function () {
+    ensureCtx();
+    if (S.leftMs > 0) {                      /* 暂停中 / 加时后继续 */
+      S.endAt = now() + S.leftMs; S.running = true; S.paused = false; alarm = false;
+      document.body.classList.remove('alarm'); clearTitleFlash();
+      save(); render(); return;
+    }
+    start((quickMin || 25) * 60000, 'count');
+  });
+  pause.addEventListener('click', function () {
+    if (S.paused) {
+      S.endAt = now() + S.leftMs; S.running = true; S.paused = false;
+      document.body.classList.remove('alarm'); alarm = false; clearTitleFlash();
+    } else {
+      S.leftMs = Math.max(0, S.endAt - now()); S.running = false; S.paused = true;
+    }
+    save(); render();
+  });
+  plus.addEventListener('click', function () {
+    alarm = false;
+    document.body.classList.remove('alarm');
+    clearTitleFlash();
+    S.total += 300000;
+    if (S.running) S.endAt += 300000;
+    else S.leftMs += 300000;
+    save(); render();
+  });
+  stopB.addEventListener('click', function () {
+    if (alarm) {                             /* 已到点：只关掉提醒，不再记一条 */
+      alarm = false; document.body.classList.remove('alarm'); clearTitleFlash();
+      S.leftMs = 0; save(); render(); return;
+    }
+    var used = Math.max(0, S.total - leftNow());
+    S.running = false; S.paused = false; S.leftMs = 0; alarm = false;
+    document.body.classList.remove('alarm'); clearTitleFlash();
+    if (used > 60000) pushHist({ t: hm(new Date()), task: S.task || '计时', min: Math.round(used / 60000), kind: S.kind, done: false });
+    save(); render(); document.title = '计时器';
+  });
+
+  $('quick').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-min]');
+    if (!b) return;
+    quickMin = +b.dataset.min;
+    Array.prototype.forEach.call(this.children, function (x) { x.classList.toggle('on', x === b); });
+    if (S.running || S.paused) { start(quickMin * 60000, 'count'); }
+    else { S.total = quickMin * 60000; S.leftMs = 0; render(); num.textContent = pad(quickMin) + ':00'; }
+  });
+
+  $('atGo').addEventListener('click', function () {
+    var v = $('atTime').value;
+    if (!v) { alert('先选一个时刻'); return; }
+    var parts = v.split(':'), target = new Date();
+    target.setHours(+parts[0], +parts[1], 0, 0);
+    if (target.getTime() <= now()) target.setDate(target.getDate() + 1);   /* 过了就排到明天 */
+    var ms = target.getTime() - now();
+    if (ms < 60000) { alert('这个点太近了，换一个'); return; }
+    start(ms, 'at', v);
+    sub.textContent = '已定：' + v + ' 提醒你' + (target.getDate() !== new Date().getDate() ? '（明天）' : '');
+  });
+
+  $('task').addEventListener('input', function () {
+    S.task = this.value.trim();
+    taskline.textContent = S.task || '在做什么？';
+    save();
+  });
+
+  function renderHist() {
+    var box = $('hist');
+    if (!S.hist.length) { box.innerHTML = '<p class="empty">还没有。点上面「开始」，这里会自动记。</p>'; return; }
+    box.innerHTML = S.hist.map(function (h) {
+      return '<div class="hrow"><b>' + h.t + '</b><span>' + (h.task || '计时') + '</span>' +
+        '<em class="' + (h.done ? '' : 'bad') + '">' + (h.kind === 'at' ? '到点' : h.min + '′') + (h.done ? '' : ' · 未完成') + '</em></div>';
+    }).join('');
+  }
+
+  $('copy').addEventListener('click', function () {
+    var txt = S.hist.map(function (h) {
+      return h.t + ' ' + (h.task || '计时') + ' ' + (h.kind === 'at' ? '到点提醒' : h.min + ' 分钟') + (h.done ? '' : '（未完成）');
+    }).join('\n') || '今天还没有计时记录';
+    try {
+      navigator.clipboard.writeText(txt).then(function () { sub.textContent = '已复制，粘给豆丁就行'; }, function () { alert(txt); });
+    } catch (e) { alert(txt); }
+  });
+  $('clear').addEventListener('click', function () {
+    if (!confirm('清空今天的记录？')) return;
+    S.hist = []; save(); renderHist(); sub.textContent = '记录清空了';
+  });
+  $('notifyBtn').addEventListener('click', function () {
+    if (!('Notification' in window)) { sub.textContent = '这个浏览器不支持通知，靠声音和标题提醒'; return; }
+    Notification.requestPermission().then(function (p) {
+      sub.textContent = p === 'granted' ? '通知已开，到点弹窗提醒' : '没开通知，只靠声音和标题';
+    });
+  });
+
+  /* ---- 恢复现场 ---- */
+  function restore() {
+    var qs = new URLSearchParams(location.search);
+    var m = qs.get('m'), tk = qs.get('task');
+    if (tk) { $('task').value = tk; S.task = tk; }
+    if (m && !S.running && !S.paused && S.leftMs <= 0) { quickMin = +m || 25; start(quickMin * 60000, 'count'); return; }
+    if (S.running) {
+      if (S.endAt - now() <= 0) { finish('done'); return; }
+      $('task').value = S.task || '';
+      render(); return;
+    }
+    if (S.paused && S.leftMs > 0) { $('task').value = S.task || ''; render(); return; }
+    num.textContent = pad(quickMin) + ':00';
+    render();
+  }
+  if ('Notification' in window && Notification.permission === 'default') sub.textContent = '25 分钟专注 · 建议点下方「开启通知」';
+
+  renderHist();
+  restore();
+  render();
+  /* 浏览器要求「用户点过一下」才允许出声：第一次点页面就把音频解锁 */
+  document.addEventListener('pointerdown', function () { ensureCtx(); }, { once: true });
+  document.addEventListener('keydown', function () { ensureCtx(); }, { once: true });
+  window.addEventListener('beforeunload', save);
+})();
+</script>
+</body>
+</html>
