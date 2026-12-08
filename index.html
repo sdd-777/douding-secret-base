@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-mushroom-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-mushroom-192.png">
-<link rel="stylesheet" href="assets/fonts.css?v=20261208a">
-<link rel="stylesheet" href="assets/style.css?v=20261208a">
+<link rel="stylesheet" href="assets/fonts.css?v=20261208b">
+<link rel="stylesheet" href="assets/style.css?v=20261208b">
 </head>
 <body>
 <div class="app">
@@ -40,6 +40,9 @@
       </button>
       <button class="nav-item" data-view="task">
         <b>04</b><span>任务台</span><em>DDL · 排期</em>
+      </button>
+      <button class="nav-item" data-view="timer">
+        <b>05</b><span>计时</span><em>25′ 专注 · 到点提醒</em>
       </button>
     </nav>
 
@@ -452,24 +455,81 @@
         <img class="schedule-art" src="assets/cats-umbrella.webp" alt="" aria-hidden="true" loading="lazy">
       </div>
     </section>
+
+    <!-- ================= 05 计时 ================= -->
+    <section class="view" id="view-timer">
+      <div class="grid-2">
+        <div class="block">
+          <div class="sec-head">
+            <img class="check-art" src="assets/check-timer.svg" alt="">
+            <h2><span class="sec-num">A</span>计时器</h2>
+            <span class="stamp" id="tmStamp">空闲</span>
+          </div>
+          <div class="tm-ring-wrap">
+            <div class="tm-ring" id="tmRing" style="--p:0">
+              <div class="tm-face">
+                <div class="tm-num" id="tmNum">25:00</div>
+                <div class="tm-mode" id="tmMode">FOCUS</div>
+                <div class="tm-task" id="tmTask">在做什么？</div>
+              </div>
+            </div>
+          </div>
+          <input id="tmName" class="tm-name" type="text" placeholder="在做什么，例如：卫生保健知识点" maxlength="40">
+          <div class="tm-ctrl">
+            <button class="btn tm-primary" id="tmGo" type="button">开始</button>
+            <button class="btn" id="tmPause" type="button" hidden>暂停</button>
+            <button class="btn" id="tmPlus" type="button" hidden>+5′</button>
+            <button class="btn" id="tmStop" type="button" hidden>结束</button>
+          </div>
+          <div class="tm-quick" id="tmQuick">
+            <button class="tm-chip on" data-min="25" type="button">25′ 专注</button>
+            <button class="tm-chip" data-min="5" type="button">5′ 短休</button>
+            <button class="tm-chip" data-min="20" type="button">20′ 长休</button>
+            <button class="tm-chip" data-min="15" type="button">15′</button>
+            <button class="tm-chip" data-min="45" type="button">45′</button>
+            <button class="tm-chip" data-min="60" type="button">60′</button>
+          </div>
+          <p class="hint">点页面任意一下才会出声。计时中切到别的栏目也照样走，到点会用提示音和标题提醒你。</p>
+        </div>
+
+        <div class="block">
+          <div class="sec-head"><h2><span class="sec-num">B</span>到点提醒</h2><span class="stamp" id="tmAtStamp">—</span></div>
+          <div class="tm-at">
+            <input type="time" id="tmAtTime" aria-label="提醒时刻">
+            <button class="btn" id="tmAtGo" type="button">到这个点提醒我</button>
+          </div>
+          <p class="hint">「三点提醒我」就填 15:00。点已过会自动排到明天。</p>
+
+          <div class="sec-head" style="margin-top:22px">
+            <h2><span class="sec-num">C</span>今天的计时</h2>
+            <span class="stamp" id="tmCount">0 次</span>
+          </div>
+          <div id="tmHist" class="ex-log"></div>
+          <div class="tm-foot">
+            <button class="btn ghost" id="tmCopy" type="button">复制记录</button>
+            <button class="btn ghost" id="tmClear" type="button">清空</button>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 </div>
 
 <div class="toast" id="toast"></div>
 
 <script src="data/lessons.js"></script>
-<script src="data/seed.js?v=20261208a"></script>
-<script src="data/water-inbox.js?v=20261208a"></script>
-<script src="data/study-inbox.js?v=20261208a"></script>
-<script src="data/sleep-inbox.js?v=20261208a"></script>
-<script src="data/phone-inbox.js?v=20261208a"></script>
-<script src="data/schedule.js?v=20261208a"></script>
-<script src="data/feed.js?v=20261208a"></script>
-<script src="assets/app.js?v=20261208a"></script>
+<script src="data/seed.js?v=20261208b"></script>
+<script src="data/water-inbox.js?v=20261208b"></script>
+<script src="data/study-inbox.js?v=20261208b"></script>
+<script src="data/sleep-inbox.js?v=20261208b"></script>
+<script src="data/phone-inbox.js?v=20261208b"></script>
+<script src="data/schedule.js?v=20261208b"></script>
+<script src="data/feed.js?v=20261208b"></script>
+<script src="assets/app.js?v=20261208b"></script>
 <script>
 /* 注册 Service Worker：离线可用；file:// 下自动跳过 */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-  navigator.serviceWorker.register('sw.js?v=20261208a').catch(function () {});
+  navigator.serviceWorker.register('sw.js?v=20261208b').catch(function () {});
 }
 </script>
 </body>

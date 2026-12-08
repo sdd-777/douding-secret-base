@@ -62,6 +62,10 @@
   if (!S.studyDiary || !Array.isArray(S.studyDiary)) S.studyDiary = [];
   if (!S.makeup) S.makeup = { log: {} };
   if (!S.sleep) S.sleep = { log: {} };
+  if (!S.timer || typeof S.timer !== 'object') S.timer = {};
+  if (!S.timer.hist || !Array.isArray(S.timer.hist)) S.timer.hist = [];
+  if (typeof S.timer.total !== 'number') S.timer.total = 0;
+  if (!S.timer.kind) S.timer.kind = 'count';
   if (!S.neck || typeof S.neck !== 'object') S.neck = { log: {}, checks: [] };
   if (!S.neck.log || typeof S.neck.log !== 'object') S.neck.log = {};
   if (!Array.isArray(S.neck.checks)) S.neck.checks = [];
@@ -217,10 +221,11 @@
     intel: { kicker: 'STATION 01 / 情报', title: '情报站', sub: 'AI 前沿 · 社会大事 · 时政热点 · 就业市场 · 企业出海', note: 'keep watching, keep wondering', wash: 'blue' },
     fr: { kicker: 'STATION 02 / 法语', title: '法语', sub: '基础法语 / 法语视听说 · 课后 D1、D3、D7 各过一遍', note: 'un peu chaque jour', wash: 'green' },
     body: { kicker: 'STATION 03 / 打卡', title: '打卡', sub: '早睡 · 喝水 · 锻炼 · 学习 · 化妆，都是对自己的照顾', note: 'take care of yourself', wash: 'pink' },
-    task: { kicker: 'STATION 04 / 任务', title: '任务台', sub: '收口所有 DDL，按剩余时间倒排', note: 'one thing at a time', wash: 'yellow' }
+    task: { kicker: 'STATION 04 / 任务', title: '任务台', sub: '收口所有 DDL，按剩余时间倒排', note: 'one thing at a time', wash: 'yellow' },
+    timer: { kicker: 'STATION 05 / 计时', title: '计时', sub: '25 分钟一轮 · 到点会响，「三点提醒我」也在这里', note: 'just this one thing', wash: 'rust' }
   };
 
-  var rendered = { intel: false, fr: false, body: false, task: false };
+  var rendered = { intel: false, fr: false, body: false, task: false, timer: false };
   function renderView(v, force) {
     if (rendered[v] && !force) return;
     if (v === 'intel') {
@@ -231,6 +236,8 @@
       renderWater(); renderEx(); renderStudy(); renderMakeup(); renderPeriod(); renderSleep(); renderNeck();
     } else if (v === 'task') {
       renderSchedule(); renderDDL(); renderInbox(); renderTasks(); renderPlan();
+    } else if (v === 'timer') {
+      renderTimer();
     }
     rendered[v] = true;
   }
@@ -1493,6 +1500,224 @@
       toast('复查记下了，7 天后再问一次');
     }
   });
+
+  /* ---------- 计时器 ---------- */
+  /* 数据：S.timer = { total, endAt, leftMs, running, paused, alarm, kind, atLabel, task, hist:[] }
+     时间一律用 endAt 时间戳算，切视图/页面挂后台都不会漂。 */
+  var TM = S.timer;
+  var tmMin = 25, tmCtx = null, tmTitleTimer = null, tmEndTimer = null;
+
+  function tmFmt(ms) {
+    var t = Math.max(0, Math.round(ms / 1000));
+    var m = Math.floor(t / 60), s = t % 60;
+    if (m >= 60) return Math.floor(m / 60) + ':' + pad(m % 60) + ':' + pad(s);
+    return pad(m) + ':' + pad(s);
+  }
+  function tmLeft() {
+    return TM.running ? Math.max(0, TM.endAt - Date.now()) : Math.max(0, TM.leftMs || 0);
+  }
+  function tmCtxReady() {
+    if (!tmCtx) { try { tmCtx = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { tmCtx = null; } }
+    if (tmCtx && tmCtx.state === 'suspended') { try { tmCtx.resume(); } catch (e) {} }
+    return tmCtx;
+  }
+  function tmBeep(times) {
+    var ac = tmCtxReady();
+    if (!ac) return;
+    for (var i = 0; i < (times || 3); i++) {
+      (function (i) {
+        setTimeout(function () {
+          try {
+            var o = ac.createOscillator(), g = ac.createGain();
+            o.type = 'sine'; o.frequency.value = i === 2 ? 880 : 660;
+            g.gain.setValueAtTime(0.0001, ac.currentTime);
+            g.gain.exponentialRampToValueAtTime(0.22, ac.currentTime + 0.02);
+            g.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + 0.45);
+            o.connect(g); g.connect(ac.destination);
+            o.start(); o.stop(ac.currentTime + 0.5);
+          } catch (e) {}
+        }, i * 620);
+      })(i);
+    }
+  }
+  function tmFlashTitle(label) {
+    if (tmTitleTimer) clearInterval(tmTitleTimer);
+    var on = false;
+    tmTitleTimer = setInterval(function () { on = !on; document.title = on ? '⏰ 到点 ' + label : '　'; }, 900);
+  }
+  function tmStopTitle() { if (tmTitleTimer) { clearInterval(tmTitleTimer); tmTitleTimer = null; } }
+  function tmArm() {
+    clearTimeout(tmEndTimer);
+    if (!TM.running) return;
+    var left = Math.max(0, TM.endAt - Date.now());
+    tmEndTimer = setTimeout(function () { if (TM.running && tmLeft() <= 0) tmFinish(); }, left + 60);
+  }
+  function tmRender() {
+    var ring = $('#tmRing');
+    if (!ring) return;
+    var left = tmLeft();
+    var idle = !TM.alarm && !TM.running && !TM.paused && !(TM.leftMs > 0);
+    var total = TM.total || tmMin * 60000 || 1;
+    var p = TM.alarm ? 100 : idle ? 0 : Math.max(0, Math.min(100, (1 - left / total) * 100));
+    var shown = idle ? tmMin * 60000 : left;
+    ring.style.setProperty('--p', p.toFixed(2));
+    ring.classList.toggle('tm-warn', !!(TM.alarm || (TM.running && left <= 60000)));
+    $('#tmNum').textContent = TM.alarm ? '00:00' : tmFmt(shown);
+    $('#tmMode').textContent = TM.alarm ? 'DONE'
+      : TM.kind === 'at' ? 'AT ' + (TM.atLabel || '') : (TM.paused ? 'PAUSED' : (total >= 1500000 ? 'FOCUS' : 'BREAK'));
+    $('#tmTask').textContent = TM.task || '在做什么？';
+    $('#tmStamp').textContent = TM.running ? '计时中' : TM.paused ? '暂停' : TM.alarm ? '已到点' : '空闲';
+    if (TM.kind === 'at' && TM.atLabel) $('#tmAtStamp').textContent = TM.atLabel + (TM.alarm ? ' 已提醒' : ' 已定');
+    var live = TM.running || TM.paused || TM.alarm || TM.leftMs > 0;
+    $('#tmGo').hidden = TM.running;
+    $('#tmPause').hidden = !(TM.running || TM.paused);
+    $('#tmPlus').hidden = !live;
+    $('#tmStop').hidden = !live;
+    $('#tmPause').textContent = TM.paused ? '继续' : '暂停';
+    $('#tmGo').textContent = TM.leftMs > 0 ? '继续' : '开始';
+    document.title = TM.running ? tmFmt(left) + ' · ' + (TM.task || '计时中')
+      : TM.alarm ? '⏰ 到点 · ' + (TM.task || '') : '豆丁の秘密基地';
+    if (TM.running) tmStopTitle();
+  }
+  function tmPushHist(rec) {
+    TM.hist.unshift(rec);
+    if (TM.hist.length > 80) TM.hist.length = 80;
+    renderTmHist();
+  }
+  function renderTmHist() {
+    var box = $('#tmHist');
+    if (!box) return;
+    if (!TM.hist.length) {
+      box.innerHTML = '<p class="empty">还没有。点上面「开始」，这里会自动记。</p>';
+    } else {
+      box.innerHTML = TM.hist.map(function (h) {
+        return '<div class="ex-item"><span>' + esc(h.t) + ' ' + esc(h.task || '计时') + '</span>' +
+          '<em class="' + (h.done ? '' : 'tm-bad') + '">' +
+          (h.kind === 'at' ? '到点提醒' : h.min + ' 分钟') + (h.done ? '' : ' · 未完成') + '</em></div>';
+      }).join('');
+    }
+    var today = ymd();
+    var n = TM.hist.filter(function (h) { return h.done && h.d === today; }).length;
+    $('#tmCount').textContent = TM.hist.length ? TM.hist.filter(function (h) { return h.done; }).length + ' 次完成' : '0 次';
+  }
+  function tmStart(ms, kind, label) {
+    TM.alarm = false; TM.total = ms; TM.leftMs = ms;
+    TM.endAt = Date.now() + ms;
+    TM.running = true; TM.paused = false;
+    TM.kind = kind || 'count'; TM.atLabel = label || '';
+    TM.task = ($('#tmName').value || '').trim() || TM.task || '';
+    tmCtxReady();
+    tmStopTitle();
+    save(); tmRender(); tmArm();
+  }
+  function tmFinish() {
+    TM.running = false; TM.paused = false; TM.leftMs = 0; TM.alarm = true;
+    clearTimeout(tmEndTimer);
+    var label = TM.task || (TM.kind === 'at' ? '到点提醒' : '计时结束');
+    tmBeep(3);
+    toast('⏰ 到点了：' + label);
+    try {
+      if ('Notification' in window && Notification.permission === 'granted') {
+        new Notification('到点了：' + label, {
+          body: TM.kind === 'at' ? TM.atLabel + ' 的提醒' : '这一轮专注 ' + Math.round((TM.total || 0) / 60000) + ' 分钟',
+          requireInteraction: true
+        });
+      }
+    } catch (e) {}
+    tmPushHist({ d: ymd(), t: hhmm(new Date()), task: label,
+      min: Math.round((TM.total || 0) / 60000), kind: TM.kind, done: true });
+    save(); tmRender(); tmFlashTitle(label);
+  }
+  function renderTimer() {
+    if (!$('#tmRing')) return;
+    if (!TM.running && !TM.paused && TM.leftMs && TM.leftMs < 1000) TM.leftMs = 0;
+    if (TM.task) $('#tmName').value = TM.task;
+    if (TM.running && tmLeft() <= 0) tmFinish();
+    else if (TM.running) tmArm();
+    renderTmHist();
+    tmRender();
+  }
+  if ($('#tmGo')) {
+    $('#tmGo').addEventListener('click', function () {
+      tmCtxReady();
+      if (TM.leftMs > 0) {
+        TM.alarm = false; TM.endAt = Date.now() + TM.leftMs;
+        TM.running = true; TM.paused = false;
+        tmStopTitle(); save(); tmRender(); tmArm(); return;
+      }
+      tmStart((tmMin || 25) * 60000, 'count');
+    });
+    $('#tmPause').addEventListener('click', function () {
+      if (TM.paused) {
+        TM.alarm = false; TM.endAt = Date.now() + TM.leftMs;
+        TM.running = true; TM.paused = false; tmStopTitle();
+      } else {
+        TM.leftMs = Math.max(0, TM.endAt - Date.now());
+        TM.running = false; TM.paused = true;
+        clearTimeout(tmEndTimer);
+      }
+      save(); tmRender();
+    });
+    $('#tmPlus').addEventListener('click', function () {
+      TM.alarm = false; tmStopTitle();
+      TM.total += 300000;
+      if (TM.running) TM.endAt += 300000; else TM.leftMs += 300000;
+      save(); tmRender(); tmArm();
+    });
+    $('#tmStop').addEventListener('click', function () {
+      if (TM.alarm) {
+        TM.alarm = false; TM.leftMs = 0; tmStopTitle(); save(); tmRender(); return;
+      }
+      var used = Math.max(0, (TM.total || 0) - tmLeft());
+      TM.running = false; TM.paused = false; TM.leftMs = 0;
+      clearTimeout(tmEndTimer);
+      if (used > 60000) tmPushHist({ d: ymd(), t: hhmm(new Date()), task: TM.task || '计时',
+        min: Math.round(used / 60000), kind: TM.kind, done: false });
+      save(); tmRender();
+    });
+    $('#tmQuick').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-min]');
+      if (!b) return;
+      tmMin = +b.dataset.min || 25;
+      Array.prototype.forEach.call(this.children, function (x) { x.classList.toggle('on', x === b); });
+      if (TM.running || TM.paused) tmStart(tmMin * 60000, 'count');
+      else { TM.total = tmMin * 60000; TM.leftMs = 0; TM.alarm = false; save(); tmRender(); }
+    });
+    $('#tmName').addEventListener('input', function () {
+      TM.task = this.value.trim();
+      $('#tmTask').textContent = TM.task || '在做什么？';
+      save();
+    });
+    $('#tmAtGo').addEventListener('click', function () {
+      var v = $('#tmAtTime').value;
+      if (!v) { toast('先选一个时刻'); return; }
+      var q = v.split(':'), target = new Date();
+      target.setHours(+q[0], +q[1], 0, 0);
+      if (target.getTime() <= Date.now()) target.setDate(target.getDate() + 1);
+      var ms = target.getTime() - Date.now();
+      if (ms < 60000) { toast('这个点太近了，换一个'); return; }
+      tmStart(ms, 'at', v);
+      $('#tmAtStamp').textContent = v + (target.getDate() !== new Date().getDate() ? ' 明天' : ' 今天');
+      toast('定上了：' + v + ' 提醒你');
+    });
+    $('#tmCopy').addEventListener('click', function () {
+      var txt = TM.hist.map(function (h) {
+        return h.t + ' ' + (h.task || '计时') + ' ' + (h.kind === 'at' ? '到点提醒' : h.min + ' 分钟') + (h.done ? '' : '（未完成）');
+      }).join('\n') || '今天还没有计时记录';
+      try {
+        navigator.clipboard.writeText(txt).then(function () { toast('复制好了，粘给我就行'); },
+          function () { toast(txt.slice(0, 40)); });
+      } catch (e) { toast(txt.slice(0, 40)); }
+    });
+    $('#tmClear').addEventListener('click', function () {
+      TM.hist = []; save(); renderTmHist(); toast('计时记录清空了');
+    });
+  }
+  /* 第一次点页面就把音频解锁，不然到点没声音 */
+  document.addEventListener('pointerdown', function () { tmCtxReady(); }, { once: true });
+  setInterval(function () {
+    if (TM.running) { if (tmLeft() <= 0) tmFinish(); else tmRender(); }
+  }, 250);
 
   /* ---------- 周一早八前法语复习督促 ---------- */
   function renderMonday() {
