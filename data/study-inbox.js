@@ -24,4 +24,6 @@ window.WB_STUDY_INBOX = [
   { id:'study-20261208-1024', d:'2026-12-08', t:'10:24', phase:'done', title:'法语 L17 口语句子练习', learned:'Il faut + 部分冠词 du/de la/des；量词后要用 de（deux bouteilles de lait）', min:3 }
 ,
   { id:'study-20261208-1025', d:'2026-12-08', t:'10:25', phase:'start', title:'卫生保健知识点复习', learned:'', min:25 }
+,
+  { id:'study-20261208-1124', d:'2026-12-08', t:'11:24', phase:'done', title:'卫生保健知识点复习', learned:'', min:59 }
 ];
