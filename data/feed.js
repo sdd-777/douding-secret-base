@@ -1,14 +1,59 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-08 08:02（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-09 07:31（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-08 08:02",
+  updatedAt: "2026-12-09 07:31",
   brief: [
-    "AI：阶跃 Step 5 正式亮相：匿名模型 HungerG 揭面",
-    "出海：这份外贸“成绩单”背后有哪些亮点",
-    "就业：为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？",
-    "民生：纽约地铁亚裔男子遭围殴无人相助"
+    "AI：微软总裁称AI正在失控",
+    "出海：美财长怼记者：我们为什么要制裁中国",
+    "就业：服务业就业新机会来了",
+    "民生：医生：35岁以后建议每年1次颈动脉超声"
   ],
   ai: [
+    {
+      tag: "实时·百度",
+      t: "微软总裁称AI正在失控",
+      s: "热度 627.3万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-09",
+      url: "https://www.baidu.com/s?wd=%E5%BE%AE%E8%BD%AF%E6%80%BB%E8%A3%81%E7%A7%B0AI%E6%AD%A3%E5%9C%A8%E5%A4%B1%E6%8E%A7&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "AI 带来的巨大效率红利，在 2026 年都流向了谁？",
+      s: "热度 225万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-09",
+      url: "https://www.zhihu.com/question/2111522390534353730",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？",
+      s: "热度 228万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-09",
+      url: "https://www.zhihu.com/question/2113639528821019280",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？",
+      s: "热度 228万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-09",
+      url: "https://www.zhihu.com/question/2113749979558954389",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "网友称不要给 AI 乱传文件，容易泄露隐私并被拿去训练，真有这么严重吗？用AI时需要注意哪些隐私安全？",
+      s: "热度 235万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-09",
+      url: "https://www.zhihu.com/question/2063358431243630519",
+      live: true
+    },
     {
       tag: "国产模型",
       t: "阶跃 Step 5 正式亮相：匿名模型 HungerG 揭面",
@@ -60,48 +105,30 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·微博",
-      t: "纽约地铁亚裔男子遭围殴无人相助",
-      s: "热度 38万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-08",
-      url: "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E4%BA%9A%E8%A3%94%E7%94%B7%E5%AD%90%E9%81%AD%E5%9B%B4%E6%AE%B4%E6%97%A0%E4%BA%BA%E7%9B%B8%E5%8A%A9",
+      tag: "实时·头条",
+      t: "医生：35岁以后建议每年1次颈动脉超声",
+      s: "热度 12088360 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-09",
+      url: "https://www.toutiao.com/trending/7716895771635106314/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716895771635106314%22%2C%22hot_board_impr_id%22%3A%2220261209152959C192856A46317C68993F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8C%BB%E7%94%9F%EF%BC%9A35%E5%B2%81%E4%BB%A5%E5%90%8E%E5%BB%BA%E8%AE%AE%E6%AF%8F%E5%B9%B41%E6%AC%A1%E9%A2%88%E5%8A%A8%E8%84%89%E8%B6%85%E5%A3%B0%22%7D&rank=&style_id=40132&topic_id=7716895771635106314",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？",
-      s: "热度 215万 · 来自知乎实时热榜",
+      t: "大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？",
+      s: "热度 226万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-08",
-      url: "https://www.zhihu.com/question/2113348633491923196",
+      d: "12-09",
+      url: "https://www.zhihu.com/question/2113331145144394041",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "一男子在纽约地铁站遇刺后不治身亡，短期内纽约地铁发生多起命案，病根在哪？作为在美普通人该如何防范？",
-      s: "热度 332万 · 来自知乎实时热榜",
+      t: "教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？",
+      s: "热度 231万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-08",
-      url: "https://www.zhihu.com/question/2113357316208844939",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "纽约地铁又一名亚裔遇袭",
-      s: "热度 60万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-08",
-      url: "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "政治局会议定调2027楼市",
-      s: "热度 780.9万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-08",
-      url: "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82&tn=15007414_23_dg",
+      d: "12-09",
+      url: "https://www.zhihu.com/question/2113625920615608822",
       live: true
     },
     {
@@ -147,30 +174,12 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·头条",
-      t: "高层会议1个月三提稳市",
-      s: "热度 14478120 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-08",
-      url: "https://www.toutiao.com/trending/7716442509643300905/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716442509643300905%22%2C%22hot_board_impr_id%22%3A%2220261208160000228C1BF2263C061C29F9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%AB%98%E5%B1%82%E4%BC%9A%E8%AE%AE1%E4%B8%AA%E6%9C%88%E4%B8%89%E6%8F%90%E7%A8%B3%E5%B8%82%22%7D&rank=&style_id=40132&topic_id=7716442509643300905",
-      live: true
-    },
-    {
       tag: "实时·知乎",
-      t: "政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？",
-      s: "热度 1167万 · 来自知乎实时热榜",
+      t: "12月7日中央政治局会议释放了哪些信号？对普通人有何影响？",
+      s: "热度 902万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-08",
-      url: "https://www.zhihu.com/question/2113546978433036310",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "政治局会议定调2027楼市",
-      s: "热度 780.9万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-08",
-      url: "https://www.baidu.com/s?wd=%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82&tn=15007414_23_dg",
+      d: "12-09",
+      url: "https://www.zhihu.com/question/2113292723277120243",
       live: true
     },
     {
@@ -216,30 +225,12 @@ window.WB_FEED = {
   ],
   jobs: [
     {
-      tag: "实时·知乎",
-      t: "为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？",
-      s: "热度 215万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-08",
-      url: "https://www.zhihu.com/question/2113348633491923196",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "段永平称「Claude已经写了99%的代码，码农基本都会失业」，有道理吗？程序员未来的竞争力会是什么？",
-      s: "热度 304万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-08",
-      url: "https://www.zhihu.com/question/2113565941862884685",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？",
-      s: "热度 1167万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-08",
-      url: "https://www.zhihu.com/question/2113546978433036310",
+      tag: "实时·微博",
+      t: "服务业就业新机会来了",
+      s: "热度 64万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-09",
+      url: "https://s.weibo.com/weibo?q=%E6%9C%8D%E5%8A%A1%E4%B8%9A%E5%B0%B1%E4%B8%9A%E6%96%B0%E6%9C%BA%E4%BC%9A%E6%9D%A5%E4%BA%86",
       live: true
     },
     {
@@ -293,12 +284,21 @@ window.WB_FEED = {
   ],
   global: [
     {
-      tag: "实时·头条",
-      t: "这份外贸“成绩单”背后有哪些亮点",
-      s: "热度 29155353 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-08",
-      url: "https://www.toutiao.com/trending/7716237594111393811/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716237594111393811%22%2C%22hot_board_impr_id%22%3A%2220261208160000228C1BF2263C061C29F9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%BB%BD%E5%A4%96%E8%B4%B8%E2%80%9C%E6%88%90%E7%BB%A9%E5%8D%95%E2%80%9D%E8%83%8C%E5%90%8E%E6%9C%89%E5%93%AA%E4%BA%9B%E4%BA%AE%E7%82%B9%22%7D&rank=&style_id=40132&topic_id=7716237594111393811",
+      tag: "实时·百度",
+      t: "美财长怼记者：我们为什么要制裁中国",
+      s: "热度 675.6万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-09",
+      url: "https://www.baidu.com/s?wd=%E7%BE%8E%E8%B4%A2%E9%95%BF%E6%80%BC%E8%AE%B0%E8%80%85%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%88%B6%E8%A3%81%E4%B8%AD%E5%9B%BD&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "在美遇害的中国公民梁杰财已获捐 630 多万美元，杨紫琼吴彦祖相继发声，怎么看待海外华人的集体声援？",
+      s: "热度 523万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-09",
+      url: "https://www.zhihu.com/question/2113667863542351746",
       live: true
     },
     {
