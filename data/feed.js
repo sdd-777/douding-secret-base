@@ -1,57 +1,39 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-09 07:31（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-10 11:08（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-09 07:31",
+  updatedAt: "2026-12-10 11:08",
   brief: [
-    "AI：微软总裁称AI正在失控",
-    "出海：美财长怼记者：我们为什么要制裁中国",
-    "就业：服务业就业新机会来了",
-    "民生：医生：35岁以后建议每年1次颈动脉超声"
+    "AI：卤鹅哥买智能眼镜送甲亢哥",
+    "出海：二战后德国首次选出一位极右翼州长，这在德国政坛意味着什么？将如何影响德国及欧盟政治格局？",
+    "就业：中央经济工作会议：大力提振消费",
+    "民生：马光远：中国房价怎么可能同时见底"
   ],
   ai: [
     {
-      tag: "实时·百度",
-      t: "微软总裁称AI正在失控",
-      s: "热度 627.3万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-09",
-      url: "https://www.baidu.com/s?wd=%E5%BE%AE%E8%BD%AF%E6%80%BB%E8%A3%81%E7%A7%B0AI%E6%AD%A3%E5%9C%A8%E5%A4%B1%E6%8E%A7&tn=15007414_23_dg",
+      tag: "实时·头条",
+      t: "卤鹅哥买智能眼镜送甲亢哥",
+      s: "热度 12779554 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-10",
+      url: "https://www.toutiao.com/trending/7717566485749481993/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717566485749481993%22%2C%22hot_board_impr_id%22%3A%2220261210190751B722171CD8708D55B9B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%A4%E9%B9%85%E5%93%A5%E4%B9%B0%E6%99%BA%E8%83%BD%E7%9C%BC%E9%95%9C%E9%80%81%E7%94%B2%E4%BA%A2%E5%93%A5%22%7D&rank=&style_id=40132&topic_id=7717566485749481993",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "AI 带来的巨大效率红利，在 2026 年都流向了谁？",
-      s: "热度 225万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-09",
-      url: "https://www.zhihu.com/question/2111522390534353730",
+      tag: "实时·微博",
+      t: "豆包向全国教师赠送6个月会员",
+      s: "热度 45万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-10",
+      url: "https://s.weibo.com/weibo?q=%E8%B1%86%E5%8C%85%E5%90%91%E5%85%A8%E5%9B%BD%E6%95%99%E5%B8%88%E8%B5%A0%E9%80%816%E4%B8%AA%E6%9C%88%E4%BC%9A%E5%91%98",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？",
-      s: "热度 228万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-09",
-      url: "https://www.zhihu.com/question/2113639528821019280",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？",
-      s: "热度 228万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-09",
-      url: "https://www.zhihu.com/question/2113749979558954389",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "网友称不要给 AI 乱传文件，容易泄露隐私并被拿去训练，真有这么严重吗？用AI时需要注意哪些隐私安全？",
-      s: "热度 235万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-09",
-      url: "https://www.zhihu.com/question/2063358431243630519",
+      tag: "实时·微博",
+      t: "AI赋能千行百业激活消费新动能",
+      s: "热度 92万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-10",
+      url: "https://s.weibo.com/weibo?q=AI%E8%B5%8B%E8%83%BD%E5%8D%83%E8%A1%8C%E7%99%BE%E4%B8%9A%E6%BF%80%E6%B4%BB%E6%B6%88%E8%B4%B9%E6%96%B0%E5%8A%A8%E8%83%BD",
       live: true
     },
     {
@@ -106,29 +88,47 @@ window.WB_FEED = {
   social: [
     {
       tag: "实时·头条",
-      t: "医生：35岁以后建议每年1次颈动脉超声",
-      s: "热度 12088360 · 来自头条实时热榜",
+      t: "马光远：中国房价怎么可能同时见底",
+      s: "热度 5742224 · 来自头条实时热榜",
       src: "头条",
-      d: "12-09",
-      url: "https://www.toutiao.com/trending/7716895771635106314/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716895771635106314%22%2C%22hot_board_impr_id%22%3A%2220261209152959C192856A46317C68993F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8C%BB%E7%94%9F%EF%BC%9A35%E5%B2%81%E4%BB%A5%E5%90%8E%E5%BB%BA%E8%AE%AE%E6%AF%8F%E5%B9%B41%E6%AC%A1%E9%A2%88%E5%8A%A8%E8%84%89%E8%B6%85%E5%A3%B0%22%7D&rank=&style_id=40132&topic_id=7716895771635106314",
+      d: "12-10",
+      url: "https://www.toutiao.com/trending/7717577351206276618/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717577351206276618%22%2C%22hot_board_impr_id%22%3A%2220261210190751B722171CD8708D55B9B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%85%89%E8%BF%9C%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E6%80%8E%E4%B9%88%E5%8F%AF%E8%83%BD%E5%90%8C%E6%97%B6%E8%A7%81%E5%BA%95%22%7D&rank=&style_id=40132&topic_id=7717577351206276618",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？",
-      s: "热度 226万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-09",
-      url: "https://www.zhihu.com/question/2113331145144394041",
+      tag: "实时·百度",
+      t: "适当提高城乡居民基础养老金",
+      s: "热度 647.2万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-10",
+      url: "https://www.baidu.com/s?wd=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%9F%8E%E4%B9%A1%E5%B1%85%E6%B0%91%E5%9F%BA%E7%A1%80%E5%85%BB%E8%80%81%E9%87%91&tn=15007414_23_dg",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？",
-      s: "热度 231万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-09",
-      url: "https://www.zhihu.com/question/2113625920615608822",
+      tag: "实时·百度",
+      t: "中央经济工作会议：大力提振消费",
+      s: "热度 742.8万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-10",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%EF%BC%9A%E5%A4%A7%E5%8A%9B%E6%8F%90%E6%8C%AF%E6%B6%88%E8%B4%B9&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "适当提高退休人员基本养老金",
+      s: "热度 752.0万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-10",
+      url: "https://www.baidu.com/s?wd=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "AI赋能千行百业激活消费新动能",
+      s: "热度 92万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-10",
+      url: "https://s.weibo.com/weibo?q=AI%E8%B5%8B%E8%83%BD%E5%8D%83%E8%A1%8C%E7%99%BE%E4%B8%9A%E6%BF%80%E6%B4%BB%E6%B6%88%E8%B4%B9%E6%96%B0%E5%8A%A8%E8%83%BD",
       live: true
     },
     {
@@ -174,12 +174,30 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·知乎",
-      t: "12月7日中央政治局会议释放了哪些信号？对普通人有何影响？",
-      s: "热度 902万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-09",
-      url: "https://www.zhihu.com/question/2113292723277120243",
+      tag: "实时·百度",
+      t: "中央定调：明年继续“国补”",
+      s: "热度 676.3万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-10",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%EF%BC%9A%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "中央经济工作会议：大力提振消费",
+      s: "热度 742.8万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-10",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%EF%BC%9A%E5%A4%A7%E5%8A%9B%E6%8F%90%E6%8C%AF%E6%B6%88%E8%B4%B9&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "重磅全文！中央经济工作会议举行",
+      s: "热度 28441422 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-10",
+      url: "https://www.toutiao.com/trending/7717320211280019498/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717320211280019498%22%2C%22hot_board_impr_id%22%3A%2220261210190751B722171CD8708D55B9B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%8D%E7%A3%85%E5%85%A8%E6%96%87%EF%BC%81%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%B8%BE%E8%A1%8C%22%7D&rank=&style_id=40132&topic_id=7717320211280019498",
       live: true
     },
     {
@@ -225,12 +243,30 @@ window.WB_FEED = {
   ],
   jobs: [
     {
-      tag: "实时·微博",
-      t: "服务业就业新机会来了",
-      s: "热度 64万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-09",
-      url: "https://s.weibo.com/weibo?q=%E6%9C%8D%E5%8A%A1%E4%B8%9A%E5%B0%B1%E4%B8%9A%E6%96%B0%E6%9C%BA%E4%BC%9A%E6%9D%A5%E4%BA%86",
+      tag: "实时·百度",
+      t: "中央经济工作会议：大力提振消费",
+      s: "热度 742.8万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-10",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%EF%BC%9A%E5%A4%A7%E5%8A%9B%E6%8F%90%E6%8C%AF%E6%B6%88%E8%B4%B9&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "公司承诺工作满十年发黄金胸章，拖了半年没发，女子称金价降了已亏几千块，希望把差价补上，公司应该补吗？",
+      s: "热度 269万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-10",
+      url: "https://www.zhihu.com/question/2113958733361438845",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "重磅全文！中央经济工作会议举行",
+      s: "热度 28441422 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-10",
+      url: "https://www.toutiao.com/trending/7717320211280019498/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717320211280019498%22%2C%22hot_board_impr_id%22%3A%2220261210190751B722171CD8708D55B9B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%8D%E7%A3%85%E5%85%A8%E6%96%87%EF%BC%81%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%B8%BE%E8%A1%8C%22%7D&rank=&style_id=40132&topic_id=7717320211280019498",
       live: true
     },
     {
@@ -284,21 +320,21 @@ window.WB_FEED = {
   ],
   global: [
     {
-      tag: "实时·百度",
-      t: "美财长怼记者：我们为什么要制裁中国",
-      s: "热度 675.6万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-09",
-      url: "https://www.baidu.com/s?wd=%E7%BE%8E%E8%B4%A2%E9%95%BF%E6%80%BC%E8%AE%B0%E8%80%85%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%88%B6%E8%A3%81%E4%B8%AD%E5%9B%BD&tn=15007414_23_dg",
+      tag: "实时·知乎",
+      t: "二战后德国首次选出一位极右翼州长，这在德国政坛意味着什么？将如何影响德国及欧盟政治格局？",
+      s: "热度 246万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-10",
+      url: "https://www.zhihu.com/question/2113933582469174537",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "在美遇害的中国公民梁杰财已获捐 630 多万美元，杨紫琼吴彦祖相继发声，怎么看待海外华人的集体声援？",
-      s: "热度 523万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-09",
-      url: "https://www.zhihu.com/question/2113667863542351746",
+      tag: "实时·百度",
+      t: "中式生活何以走红海外",
+      s: "热度 761.9万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-10",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%E4%BD%95%E4%BB%A5%E8%B5%B0%E7%BA%A2%E6%B5%B7%E5%A4%96&tn=15007414_23_dg",
       live: true
     },
     {
