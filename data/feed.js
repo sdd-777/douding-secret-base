@@ -1,30 +1,30 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-11 11:56（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-12 12:13（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-11 11:56",
+  updatedAt: "2026-12-12 12:13",
   brief: [
-    "AI：爱吃苹果糖的人天塌了",
-    "出海：梅赛德斯-奔驰与劳工达成协议，工人无酬每周多干 2.5 小时换德国工厂保留，该方案的落地难点在哪？",
-    "就业：中央经济工作会议里的民生“含金量”",
-    "民生：外卖大战最后的结果是不是京东出局？京东的战略转型失败了吗？"
+    "AI：各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？",
+    "出海：塞尔维亚军工厂爆炸：浓烟升腾",
+    "就业：2027 届高校毕业生预计 1299 万人",
+    "民生：陕西一职校女生遭多人扇耳光踢打，警方通报 7 人被处以治安拘留，遭遇此类校园霸凌该如何维权？"
   ],
   ai: [
     {
-      tag: "实时·百度",
-      t: "爱吃苹果糖的人天塌了",
-      s: "热度 733.0万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-11",
-      url: "https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86&tn=15007414_23_dg",
+      tag: "实时·知乎",
+      t: "各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？",
+      s: "热度 227万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-12",
+      url: "https://www.zhihu.com/question/2113215075091857805",
       live: true
     },
     {
-      tag: "实时·微博",
-      t: "英伟达芯片改售为租",
-      s: "热度 81万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-11",
-      url: "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%94%B9%E5%94%AE%E4%B8%BA%E7%A7%9F",
+      tag: "实时·知乎",
+      t: "网友喊话茶百道下架苹果糖，称苹果糖工艺繁琐却不给员工加薪，你觉得这算不算品牌跟风营销翻车了？",
+      s: "热度 556万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-12",
+      url: "https://www.zhihu.com/question/2114986194962609072",
       live: true
     },
     {
@@ -79,56 +79,11 @@ window.WB_FEED = {
   social: [
     {
       tag: "实时·知乎",
-      t: "外卖大战最后的结果是不是京东出局？京东的战略转型失败了吗？",
-      s: "热度 226万 · 来自知乎实时热榜",
+      t: "陕西一职校女生遭多人扇耳光踢打，警方通报 7 人被处以治安拘留，遭遇此类校园霸凌该如何维权？",
+      s: "热度 166万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-11",
-      url: "https://www.zhihu.com/question/2111297818770010754",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "网友称家人服用靶向药后将尿液收集作农家肥，家中孩子长期食用施肥蔬菜，会影响食品安全吗？",
-      s: "热度 235万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-11",
-      url: "https://www.zhihu.com/question/2114009969280540679",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "中央决定明年继续提高养老金，具体将如何施行？对农村居民养老将产生哪些影响？",
-      s: "热度 240万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-11",
-      url: "https://www.zhihu.com/question/2114655610922914531",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "同一个医院同一个医生，挂他的专家号要300，普通号只要30。二者有什么区别？",
-      s: "热度 269万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-11",
-      url: "https://www.zhihu.com/question/2110488010412265769",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "中央经济工作会议里的民生“含金量”",
-      s: "热度 25432970 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-11",
-      url: "https://www.toutiao.com/article/7717717557432435254",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "长沙公安称「摩托车是引发事故的主要车种」暂不解禁，该判定的依据是否充分？",
-      s: "热度 300万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-11",
-      url: "https://www.zhihu.com/question/2112930088551453244",
+      d: "12-12",
+      url: "https://www.zhihu.com/question/2114996944825275542",
       live: true
     },
     {
@@ -174,39 +129,12 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·知乎",
-      t: "中央决定明年继续提高养老金，具体将如何施行？对农村居民养老将产生哪些影响？",
-      s: "热度 240万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-11",
-      url: "https://www.zhihu.com/question/2114655610922914531",
-      live: true
-    },
-    {
       tag: "实时·头条",
-      t: "以色列新总理称战争目标尚未实现",
-      s: "热度 13957910 · 来自头条实时热榜",
+      t: "国防科工局：坚决拥护党中央决定",
+      s: "热度 6850762 · 来自头条实时热榜",
       src: "头条",
-      d: "12-11",
-      url: "https://www.toutiao.com/trending/7717131673506332681/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717131673506332681%22%2C%22hot_board_impr_id%22%3A%222026121119562481127884938FADFBA22A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E7%A7%B0%E6%88%98%E4%BA%89%E7%9B%AE%E6%A0%87%E5%B0%9A%E6%9C%AA%E5%AE%9E%E7%8E%B0%22%7D&rank=&style_id=40132&topic_id=7717131673506332681",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "中央经济工作会议里的民生“含金量”",
-      s: "热度 25432970 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-11",
-      url: "https://www.toutiao.com/article/7717717557432435254",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "数读中央经济工作会议",
-      s: "热度 62万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-11",
-      url: "https://s.weibo.com/weibo?q=%E6%95%B0%E8%AF%BB%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE",
+      d: "12-12",
+      url: "https://www.toutiao.com/trending/7718240628976206386/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718240628976206386%22%2C%22hot_board_impr_id%22%3A%2220261212201250AA4F5D9A0146CE350911%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E9%98%B2%E7%A7%91%E5%B7%A5%E5%B1%80%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%8B%A5%E6%8A%A4%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%22%7D&rank=&style_id=40132&topic_id=7718240628976206386",
       live: true
     },
     {
@@ -251,33 +179,6 @@ window.WB_FEED = {
     }
   ],
   jobs: [
-    {
-      tag: "实时·头条",
-      t: "中央经济工作会议里的民生“含金量”",
-      s: "热度 25432970 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-11",
-      url: "https://www.toutiao.com/article/7717717557432435254",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "数读中央经济工作会议",
-      s: "热度 62万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-11",
-      url: "https://s.weibo.com/weibo?q=%E6%95%B0%E8%AF%BB%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "大众汽车目标裁员10万人，员工离职除赔偿外还能再拿36万补偿，大众为何会走到砸钱请员工离职这一步？",
-      s: "热度 1686万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-11",
-      url: "https://www.zhihu.com/question/2114328287409467941",
-      live: true
-    },
     {
       tag: "总量",
       t: "2027 届高校毕业生预计 1299 万人",
@@ -329,21 +230,21 @@ window.WB_FEED = {
   ],
   global: [
     {
-      tag: "实时·知乎",
-      t: "梅赛德斯-奔驰与劳工达成协议，工人无酬每周多干 2.5 小时换德国工厂保留，该方案的落地难点在哪？",
-      s: "热度 230万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-11",
-      url: "https://www.zhihu.com/question/2113375627562717903",
+      tag: "实时·百度",
+      t: "塞尔维亚军工厂爆炸：浓烟升腾",
+      s: "热度 695.1万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-12",
+      url: "https://www.baidu.com/s?wd=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%EF%BC%9A%E6%B5%93%E7%83%9F%E5%8D%87%E8%85%BE&tn=15007414_23_dg",
       live: true
     },
     {
-      tag: "实时·头条",
-      t: "中东部将再迎一轮大范围雨雪",
-      s: "热度 17048229 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-11",
-      url: "https://www.toutiao.com/trending/7717945613924729394/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717945613924729394%22%2C%22hot_board_impr_id%22%3A%222026121119562481127884938FADFBA22A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E4%B8%9C%E9%83%A8%E5%B0%86%E5%86%8D%E8%BF%8E%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%22%7D&rank=&style_id=40132&topic_id=7717945613924729394",
+      tag: "实时·百度",
+      t: "塞尔维亚军工厂爆炸已致超1000人受伤",
+      s: "热度 723.5万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-12",
+      url: "https://www.baidu.com/s?wd=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E5%B7%B2%E8%87%B4%E8%B6%851000%E4%BA%BA%E5%8F%97%E4%BC%A4&tn=15007414_23_dg",
       live: true
     },
     {
