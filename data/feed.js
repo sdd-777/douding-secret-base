@@ -1,48 +1,30 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-13 09:55（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-14 10:32（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-13 09:55",
+  updatedAt: "2026-12-14 10:32",
   brief: [
-    "AI：OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？",
-    "出海：比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？",
-    "就业：把握主动锐意进取做好明年经济工作",
-    "民生：武汉：各区可根据天气情况灵活停课"
+    "AI：怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？",
+    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
+    "就业：公司以「员工健康」为由禁止上班喝奶茶，违者罚款 2000 元，企业用工边界在哪里？",
+    "民生：部分消费税明年起调整"
   ],
   ai: [
     {
       tag: "实时·知乎",
-      t: "OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？",
-      s: "热度 89万 · 来自知乎实时热榜",
+      t: "怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？",
+      s: "热度 172万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-13",
-      url: "https://www.zhihu.com/question/2115266573271421948",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2115751957419792180",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？",
-      s: "热度 135万 · 来自知乎实时热榜",
+      t: "画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？",
+      s: "热度 234万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-13",
-      url: "https://www.zhihu.com/question/2104229786180645670",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "木头姐再卖英伟达",
-      s: "热度 38057060 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-13",
-      url: "https://www.toutiao.com/trending/7718633806967603738/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718633806967603738%22%2C%22hot_board_impr_id%22%3A%2220261213175502419B22C4D540A55D7225%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%A8%E5%A4%B4%E5%A7%90%E5%86%8D%E5%8D%96%E8%8B%B1%E4%BC%9F%E8%BE%BE%22%7D&rank=&style_id=40132&topic_id=7718633806967603738",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？",
-      s: "热度 278万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-13",
-      url: "https://www.zhihu.com/question/2111198110630295372",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2113287899252891819",
       live: true
     },
     {
@@ -97,47 +79,128 @@ window.WB_FEED = {
   social: [
     {
       tag: "实时·头条",
-      t: "武汉：各区可根据天气情况灵活停课",
-      s: "热度 11462566 · 来自头条实时热榜",
+      t: "部分消费税明年起调整",
+      s: "热度 11852608 · 来自头条实时热榜",
       src: "头条",
-      d: "12-13",
-      url: "https://www.toutiao.com/trending/7718687721220214315/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718687721220214315%22%2C%22hot_board_impr_id%22%3A%2220261213175502419B22C4D540A55D7225%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AD%A6%E6%B1%89%EF%BC%9A%E5%90%84%E5%8C%BA%E5%8F%AF%E6%A0%B9%E6%8D%AE%E5%A4%A9%E6%B0%94%E6%83%85%E5%86%B5%E7%81%B5%E6%B4%BB%E5%81%9C%E8%AF%BE%22%7D&rank=&style_id=40132&topic_id=7718687721220214315",
+      d: "12-14",
+      url: "https://www.toutiao.com/trending/7719067774005284361/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719067774005284361%22%2C%22hot_board_impr_id%22%3A%2220261214183000F88DAE8ADF5E98B878AC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%98%8E%E5%B9%B4%E8%B5%B7%E8%B0%83%E6%95%B4%22%7D&rank=&style_id=40132&topic_id=7719067774005284361",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "央视曝光后 山西省召开警示教育大会",
-      s: "热度 637.9万 · 来自百度实时热榜",
+      t: "专家解读甘肃会宁5.8级地震",
+      s: "热度 657.0万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-13",
-      url: "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E+%E5%B1%B1%E8%A5%BF%E7%9C%81%E5%8F%AC%E5%BC%80%E8%AD%A6%E7%A4%BA%E6%95%99%E8%82%B2%E5%A4%A7%E4%BC%9A&tn=15007414_23_dg",
+      d: "12-14",
+      url: "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BB%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "老人在咖啡店无消费占座，摔倒骨折索赔 15 万被法院驳回，这个判决结果的依据是啥？商家应该赔钱吗？",
+      s: "热度 101万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2115789523837777129",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "医保局通报集采药支付新规，在未来5年将逐步实现集采药「定额报销」，如何解读？该政策落地有哪些实际改变？",
+      s: "热度 123万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2113945463200167435",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "明年起消费税部分应税消费品征收环节后移，涵盖小汽车、珠宝玉石等品目，哪些信息值得关注？",
+      s: "热度 124万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2115841419592180054",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "大范围雨雪冰冻天气来袭",
-      s: "热度 656.8万 · 来自百度实时热榜",
+      t: "明年起部分消费税调整 涉及小汽车",
+      s: "热度 723.5万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-13",
-      url: "https://www.baidu.com/s?wd=%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A9%E6%B0%94%E6%9D%A5%E8%A2%AD&tn=15007414_23_dg",
+      d: "12-14",
+      url: "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4+%E6%B6%89%E5%8F%8A%E5%B0%8F%E6%B1%BD%E8%BD%A6&tn=15007414_23_dg",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "财政部：将适当提高养老金",
-      s: "热度 714.2万 · 来自百度实时热榜",
+      t: "甘肃地震已致62人遇难",
+      s: "热度 733.2万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-13",
-      url: "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&tn=15007414_23_dg",
+      d: "12-14",
+      url: "https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B462%E4%BA%BA%E9%81%87%E9%9A%BE&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？",
+      s: "热度 206万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2113961924429869956",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "孙颖莎夺冠后直奔医疗室",
+      s: "热度 35607202 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-14",
+      url: "https://www.toutiao.com/trending/7718940318876008970/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718940318876008970%22%2C%22hot_board_impr_id%22%3A%2220261214183000F88DAE8ADF5E98B878AC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AD%99%E9%A2%96%E8%8E%8E%E5%A4%BA%E5%86%A0%E5%90%8E%E7%9B%B4%E5%A5%94%E5%8C%BB%E7%96%97%E5%AE%A4%22%7D&rank=&style_id=40132&topic_id=7718940318876008970",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "国家公祭日南京地铁有1站只过不停",
-      s: "热度 771.3万 · 来自百度实时热榜",
+      t: "甘肃5.8级地震为逆冲型破裂",
+      s: "热度 752.0万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-13",
-      url: "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C&tn=15007414_23_dg",
+      d: "12-14",
+      url: "https://www.baidu.com/s?wd=%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E9%80%86%E5%86%B2%E5%9E%8B%E7%A0%B4%E8%A3%82&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "提高养老金 向待遇较低群体倾斜",
+      s: "热度 771.2万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-14",
+      url: "https://www.baidu.com/s?wd=%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91+%E5%90%91%E5%BE%85%E9%81%87%E8%BE%83%E4%BD%8E%E7%BE%A4%E4%BD%93%E5%80%BE%E6%96%9C&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "习近平对甘肃5.8级地震作重要指示",
+      s: "热度 780.9万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-14",
+      url: "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "甘肃会宁 5.8 级地震已致 62人遇难、百余人受伤，目前救援进展如何？还有哪些信息值得关注？",
+      s: "热度 1897万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2115708293750583412",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "会宁5.8级地震61遇难121伤",
+      s: "热度 114万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-14",
+      url: "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E4%25BC%259A%25E5%25AE%25815.8%25E7%25BA%25A7%25E5%259C%25B0%25E9%259C%258761%25E9%2581%2587%25E9%259A%25BE121%25E4%25BC%25A4",
       live: true
     },
     {
@@ -183,21 +246,39 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·知乎",
-      t: "一个人劝另一个人大度、控制一下情绪，但相同性质的事情发生在自己身上，为什么他就情绪失控，也不大度了？",
-      s: "热度 101万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-13",
-      url: "https://www.zhihu.com/question/2112323650980520335",
+      tag: "实时·百度",
+      t: "中央财办：关键时刻该出手时就出手",
+      s: "热度 646.4万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-14",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E8%B4%A2%E5%8A%9E%EF%BC%9A%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%AF%A5%E5%87%BA%E6%89%8B%E6%97%B6%E5%B0%B1%E5%87%BA%E6%89%8B&tn=15007414_23_dg",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？",
-      s: "热度 753万 · 来自知乎实时热榜",
+      t: "医保局通报集采药支付新规，在未来5年将逐步实现集采药「定额报销」，如何解读？该政策落地有哪些实际改变？",
+      s: "热度 123万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-13",
-      url: "https://www.zhihu.com/question/2114768718823679989",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2113945463200167435",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "中央经济工作会议如何兼顾增长和就业",
+      s: "热度 46万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-14",
+      url: "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E4%25B8%25AD%25E5%25A4%25AE%25E7%25BB%258F%25E6%25B5%258E%25E5%25B7%25A5%25E4%25BD%259C%25E4%25BC%259A%25E8%25AE%25AE%25E5%25A6%2582%25E4%25BD%2595%25E5%2585%25BC%25E9%25A1%25BE%25E5%25A2%259E%25E9%2595%25BF%25E5%2592%258C%25E5%25B0%25B1%25E4%25B8%259A",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "《狂徒末路》剧组伪造公章调用警力，第一出品方为假国企，成都公安已介入调查，涉事各方将承担哪些责任？",
+      s: "热度 361万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2115392452337202821",
       live: true
     },
     {
@@ -243,12 +324,30 @@ window.WB_FEED = {
   ],
   jobs: [
     {
-      tag: "实时·头条",
-      t: "把握主动锐意进取做好明年经济工作",
-      s: "热度 28193363 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-13",
-      url: "https://www.toutiao.com/article/7718437772696044042",
+      tag: "实时·知乎",
+      t: "公司以「员工健康」为由禁止上班喝奶茶，违者罚款 2000 元，企业用工边界在哪里？",
+      s: "热度 86万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2115775936201224204",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "中央经济工作会议如何兼顾增长和就业",
+      s: "热度 46万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-14",
+      url: "https://m.weibo.cn/search?containerid=100103type%3D1%26q%3D%25E4%25B8%25AD%25E5%25A4%25AE%25E7%25BB%258F%25E6%25B5%258E%25E5%25B7%25A5%25E4%25BD%259C%25E4%25BC%259A%25E8%25AE%25AE%25E5%25A6%2582%25E4%25BD%2595%25E5%2585%25BC%25E9%25A1%25BE%25E5%25A2%259E%25E9%2595%25BF%25E5%2592%258C%25E5%25B0%25B1%25E4%25B8%259A",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了1个坑招20个人？",
+      s: "热度 148万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-14",
+      url: "https://www.zhihu.com/question/2113225323785490771",
       live: true
     },
     {
@@ -301,15 +400,6 @@ window.WB_FEED = {
     }
   ],
   global: [
-    {
-      tag: "实时·知乎",
-      t: "比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？",
-      s: "热度 171万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-13",
-      url: "https://www.zhihu.com/question/2110830220714496491",
-      live: true
-    },
     {
       scope: "境内",
       tag: "新规",
