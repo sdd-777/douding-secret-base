@@ -1,66 +1,84 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-16 10:07（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-17 03:04（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-16 10:07",
+  updatedAt: "2026-12-17 03:04",
   brief: [
-    "AI：王毅：中美元首晚宴讨论了芯片等合作",
-    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：张家齐的工资依旧被妈妈管着",
-    "民生：雪天有人点外卖存负罪感 外卖员回应"
+    "AI：RTX3070Ti 显卡复产，仅三家英伟达合作伙伴规划供货，该显卡值得入手吗？",
+    "出海：如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？对比亚迪出海业务有何影响？",
+    "就业：胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
+    "民生：中国气象局：大范围雨雪冰冻天气来袭"
   ],
   ai: [
     {
-      tag: "实时·头条",
-      t: "王毅：中美元首晚宴讨论了芯片等合作",
-      s: "热度 5657911 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-16",
-      url: "https://www.toutiao.com/trending/7719834674830249514/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719834674830249514%22%2C%22hot_board_impr_id%22%3A%2220261216180644B10547EE8AA1D6BBC86D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%8B%E6%AF%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E8%AE%A8%E8%AE%BA%E4%BA%86%E8%8A%AF%E7%89%87%E7%AD%89%E5%90%88%E4%BD%9C%22%7D&rank=&style_id=40132&topic_id=7719834674830249514",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "中方回应中美是否就AI管控达成一致",
-      s: "热度 10309387 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-16",
-      url: "https://www.toutiao.com/trending/7719802999970729523/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719802999970729523%22%2C%22hot_board_impr_id%22%3A%2220261216180644B10547EE8AA1D6BBC86D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E7%BE%8E%E6%98%AF%E5%90%A6%E5%B0%B1AI%E7%AE%A1%E6%8E%A7%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4%22%7D&rank=&style_id=40132&topic_id=7719802999970729523",
-      live: true
-    },
-    {
       tag: "实时·知乎",
-      t: "如何看待2026年12月15日，ChatGPT的聊天模式和codex正式合并？",
-      s: "热度 81万 · 来自知乎实时热榜",
+      t: "RTX3070Ti 显卡复产，仅三家英伟达合作伙伴规划供货，该显卡值得入手吗？",
+      s: "热度 189万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-16",
-      url: "https://www.zhihu.com/question/2116101745856222039",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "英伟达暂停对华出货 L20、RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？",
-      s: "热度 83万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-16",
-      url: "https://www.zhihu.com/question/2116175132351910211",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "G20晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？",
-      s: "热度 96万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-16",
-      url: "https://www.zhihu.com/question/2116267446273438189",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2114895308991755808",
       live: true
     },
     {
       tag: "实时·微博",
-      t: "三个始终有利于为智能技术发展明方向",
-      s: "热度 71万 · 来自微博实时热榜",
+      t: "英伟达大涨",
+      s: "热度 27万 · 来自微博实时热榜",
       src: "微博",
-      d: "12-16",
-      url: "https://s.weibo.com/weibo?q=%E4%B8%89%E4%B8%AA%E5%A7%8B%E7%BB%88%E6%9C%89%E5%88%A9%E4%BA%8E%E4%B8%BA%E6%99%BA%E8%83%BD%E6%8A%80%E6%9C%AF%E5%8F%91%E5%B1%95%E6%98%8E%E6%96%B9%E5%90%91",
+      d: "12-17",
+      url: "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%A4%A7%E6%B6%A8",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
+      s: "热度 196万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2116243809835152317",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？",
+      s: "热度 378万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2116464003002152082",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "到2030年全国算力要吃掉8个三峡大坝",
+      s: "热度 742.7万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-17",
+      url: "https://www.baidu.com/s?wd=%E5%88%B02030%E5%B9%B4%E5%85%A8%E5%9B%BD%E7%AE%97%E5%8A%9B%E8%A6%81%E5%90%83%E6%8E%898%E4%B8%AA%E4%B8%89%E5%B3%A1%E5%A4%A7%E5%9D%9D&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？",
+      s: "热度 907万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2116551503343382643",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "特朗普：若美不卖 中国很快能造好芯片",
+      s: "热度 26154590 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-17",
+      url: "https://www.toutiao.com/trending/7720094208261901887/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720094208261901887%22%2C%22hot_board_impr_id%22%3A%22202612171100000D6D581D51228615EABE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8B%A5%E7%BE%8E%E4%B8%8D%E5%8D%96+%E4%B8%AD%E5%9B%BD%E5%BE%88%E5%BF%AB%E8%83%BD%E9%80%A0%E5%A5%BD%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7720094208261901887",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+      s: "热度 3643万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2116561077471286361",
       live: true
     },
     {
@@ -114,21 +132,48 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·百度",
-      t: "雪天有人点外卖存负罪感 外卖员回应",
-      s: "热度 714.2万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-16",
-      url: "https://www.baidu.com/s?wd=%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94&tn=15007414_23_dg",
+      tag: "实时·头条",
+      t: "中国气象局：大范围雨雪冰冻天气来袭",
+      s: "热度 6449642 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-17",
+      url: "https://www.toutiao.com/trending/7719850791179436570/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719850791179436570%22%2C%22hot_board_impr_id%22%3A%22202612171100000D6D581D51228615EABE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E6%B0%94%E8%B1%A1%E5%B1%80%EF%BC%9A%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A9%E6%B0%94%E6%9D%A5%E8%A2%AD%22%7D&rank=&style_id=40132&topic_id=7719850791179436570",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "外卖员称想趁雨雪天多挣点钱",
+      s: "热度 27万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-17",
+      url: "https://s.weibo.com/weibo?q=%E5%A4%96%E5%8D%96%E5%91%98%E7%A7%B0%E6%83%B3%E8%B6%81%E9%9B%A8%E9%9B%AA%E5%A4%A9%E5%A4%9A%E6%8C%A3%E7%82%B9%E9%92%B1",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "小伙甲状腺术后狂飙英文 医生：正常",
-      s: "热度 733.1万 · 来自百度实时热榜",
+      t: "个人养老金1.2万元额度将清零",
+      s: "热度 676.0万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-16",
-      url: "https://www.baidu.com/s?wd=%E5%B0%8F%E4%BC%99%E7%94%B2%E7%8A%B6%E8%85%BA%E6%9C%AF%E5%90%8E%E7%8B%82%E9%A3%99%E8%8B%B1%E6%96%87+%E5%8C%BB%E7%94%9F%EF%BC%9A%E6%AD%A3%E5%B8%B8&tn=15007414_23_dg",
+      d: "12-17",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "网传“河南濮阳地震了”不实",
+      s: "热度 10633662 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-17",
+      url: "https://www.toutiao.com/trending/7719067333297815562/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719067333297815562%22%2C%22hot_board_impr_id%22%3A%22202612171100000D6D581D51228615EABE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BD%91%E4%BC%A0%E2%80%9C%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E5%9C%B0%E9%9C%87%E4%BA%86%E2%80%9D%E4%B8%8D%E5%AE%9E%22%7D&rank=&style_id=40132&topic_id=7719067333297815562",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "网传“河南濮阳地震”不实",
+      s: "热度 685.4万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-17",
+      url: "https://www.baidu.com/s?wd=%E7%BD%91%E4%BC%A0%E2%80%9C%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E&tn=15007414_23_dg",
       live: true
     },
     {
@@ -175,92 +220,29 @@ window.WB_FEED = {
   politics: [
     {
       tag: "实时·头条",
-      t: "王毅：中美元首晚宴讨论了芯片等合作",
-      s: "热度 5657911 · 来自头条实时热榜",
+      t: "高市献媚意总理日官员神情错愕",
+      s: "热度 9621736 · 来自头条实时热榜",
       src: "头条",
-      d: "12-16",
-      url: "https://www.toutiao.com/trending/7719834674830249514/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719834674830249514%22%2C%22hot_board_impr_id%22%3A%2220261216180644B10547EE8AA1D6BBC86D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%8B%E6%AF%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E8%AE%A8%E8%AE%BA%E4%BA%86%E8%8A%AF%E7%89%87%E7%AD%89%E5%90%88%E4%BD%9C%22%7D&rank=&style_id=40132&topic_id=7719834674830249514",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "毛宁发布中美元首合照",
-      s: "热度 656.8万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-16",
-      url: "https://www.baidu.com/s?wd=%E6%AF%9B%E5%AE%81%E5%8F%91%E5%B8%83%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%90%88%E7%85%A7&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "外交部回应特朗普涉台言论",
-      s: "热度 7637382 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-16",
-      url: "https://www.toutiao.com/trending/7719810042694894106/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719810042694894106%22%2C%22hot_board_impr_id%22%3A%2220261216180644B10547EE8AA1D6BBC86D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E8%A8%80%E8%AE%BA%22%7D&rank=&style_id=40132&topic_id=7719810042694894106",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "外交部回应巴西拒绝联署G20宣言",
-      s: "热度 665.6万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-16",
-      url: "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E5%B7%B4%E8%A5%BF%E6%8B%92%E7%BB%9D%E8%81%94%E7%BD%B2G20%E5%AE%A3%E8%A8%80&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "中方回应中美是否就AI管控达成一致",
-      s: "热度 10309387 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-16",
-      url: "https://www.toutiao.com/trending/7719802999970729523/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719802999970729523%22%2C%22hot_board_impr_id%22%3A%2220261216180644B10547EE8AA1D6BBC86D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E7%BE%8E%E6%98%AF%E5%90%A6%E5%B0%B1AI%E7%AE%A1%E6%8E%A7%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4%22%7D&rank=&style_id=40132&topic_id=7719802999970729523",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "中美元首达成重要共识",
-      s: "热度 31万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-16",
-      url: "https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "中方回应中日领导人在G20简短交谈",
-      s: "热度 723.6万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-16",
-      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E6%97%A5%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%9C%A8G20%E7%AE%80%E7%9F%AD%E4%BA%A4%E8%B0%88&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "中美元首晚宴现场",
-      s: "热度 86万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-16",
-      url: "https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E7%8E%B0%E5%9C%BA",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "王毅：中美元首晚宴气氛比预想得好",
-      s: "热度 780.9万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-16",
-      url: "https://www.baidu.com/s?wd=%E7%8E%8B%E6%AF%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E6%B0%94%E6%B0%9B%E6%AF%94%E9%A2%84%E6%83%B3%E5%BE%97%E5%A5%BD&tn=15007414_23_dg",
+      d: "12-17",
+      url: "https://www.toutiao.com/trending/7719703580625686057/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719703580625686057%22%2C%22hot_board_impr_id%22%3A%22202612171100000D6D581D51228615EABE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%AB%98%E5%B8%82%E7%8C%AE%E5%AA%9A%E6%84%8F%E6%80%BB%E7%90%86%E6%97%A5%E5%AE%98%E5%91%98%E7%A5%9E%E6%83%85%E9%94%99%E6%84%95%22%7D&rank=&style_id=40132&topic_id=7719703580625686057",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
-      s: "热度 3057万 · 来自知乎实时热榜",
+      t: "华春莹再度出任外交部新闻发言人，哪些信息值得关注？",
+      s: "热度 1340万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-16",
-      url: "https://www.zhihu.com/question/2116436456860395057",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2116652239800629161",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "中央多部门集中增设省部级新闻发言人",
+      s: "热度 28905292 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-17",
+      url: "https://www.toutiao.com/trending/7720053576671694390/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720053576671694390%22%2C%22hot_board_impr_id%22%3A%22202612171100000D6D581D51228615EABE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E5%A4%9A%E9%83%A8%E9%97%A8%E9%9B%86%E4%B8%AD%E5%A2%9E%E8%AE%BE%E7%9C%81%E9%83%A8%E7%BA%A7%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA%22%7D&rank=&style_id=40132&topic_id=7720053576671694390",
       live: true
     },
     {
@@ -306,12 +288,12 @@ window.WB_FEED = {
   ],
   jobs: [
     {
-      tag: "实时·微博",
-      t: "张家齐的工资依旧被妈妈管着",
-      s: "热度 23万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-16",
-      url: "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%AE%B6%E9%BD%90%E7%9A%84%E5%B7%A5%E8%B5%84%E4%BE%9D%E6%97%A7%E8%A2%AB%E5%A6%88%E5%A6%88%E7%AE%A1%E7%9D%80",
+      tag: "实时·知乎",
+      t: "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
+      s: "热度 508万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2116707029028958220",
       live: true
     },
     {
@@ -364,6 +346,24 @@ window.WB_FEED = {
     }
   ],
   global: [
+    {
+      tag: "实时·知乎",
+      t: "如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？对比亚迪出海业务有何影响？",
+      s: "热度 315万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2116304763230876242",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+      s: "热度 3643万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-17",
+      url: "https://www.zhihu.com/question/2116561077471286361",
+      live: true
+    },
     {
       scope: "境内",
       tag: "新规",
