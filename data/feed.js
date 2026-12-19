@@ -1,75 +1,30 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-18 01:58（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-19 01:56（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-18 01:58",
+  updatedAt: "2026-12-19 01:56",
   brief: [
-    "AI：中国芯片用系统巧劲破解美国封锁",
-    "出海：欧盟同意全面开启乌入盟谈判",
-    "就业：怪不得老一辈觉得考公简单",
-    "民生：男孩不想上学被爸爸带出海打渔吐到站不起，这种教育方式可取吗？"
+    "AI：如何评价蔡浩宇的AI新游《Whispers from the Star》（《群星低语》）宣布停服？",
+    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
+    "就业：大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
+    "民生：人民日报：心疼骑手不点外卖有错吗"
   ],
   ai: [
     {
-      tag: "实时·头条",
-      t: "中国芯片用系统巧劲破解美国封锁",
-      s: "热度 5019877 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-18",
-      url: "https://www.toutiao.com/trending/7720314787317419561/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720314787317419561%22%2C%22hot_board_impr_id%22%3A%22202612180958004D35EB5553281D98F8C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%94%A8%E7%B3%BB%E7%BB%9F%E5%B7%A7%E5%8A%B2%E7%A0%B4%E8%A7%A3%E7%BE%8E%E5%9B%BD%E5%B0%81%E9%94%81%22%7D&rank=&style_id=40132&topic_id=7720314787317419561",
+      tag: "实时·知乎",
+      t: "如何评价蔡浩宇的AI新游《Whispers from the Star》（《群星低语》）宣布停服？",
+      s: "热度 102万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-19",
+      url: "https://www.zhihu.com/question/2116871722620277259",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？",
-      s: "热度 209万 · 来自知乎实时热榜",
+      t: "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
+      s: "热度 105万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-18",
-      url: "https://www.zhihu.com/question/2116651805094437071",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "怎么看Anthropic称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？",
-      s: "热度 219万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-18",
-      url: "https://www.zhihu.com/question/2116588866421445398",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "苹果收紧Apple账户限制",
-      s: "热度 31万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-18",
-      url: "https://s.weibo.com/weibo?q=%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "人工除冰VS机器人作业",
-      s: "热度 12346905 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-18",
-      url: "https://www.toutiao.com/trending/7719531732140229147/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719531732140229147%22%2C%22hot_board_impr_id%22%3A%22202612180958004D35EB5553281D98F8C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E5%B7%A5%E9%99%A4%E5%86%B0VS%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%9C%E4%B8%9A%22%7D&rank=&style_id=40132&topic_id=7719531732140229147",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
-      s: "热度 249万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-18",
-      url: "https://www.zhihu.com/question/2116658830516016963",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "英伟达市值暴涨2.4万亿元",
-      s: "热度 24863614 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-18",
-      url: "https://www.toutiao.com/trending/7720408222871326227/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720408222871326227%22%2C%22hot_board_impr_id%22%3A%22202612180958004D35EB5553281D98F8C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B8%82%E5%80%BC%E6%9A%B4%E6%B6%A82.4%E4%B8%87%E4%BA%BF%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7720408222871326227",
+      d: "12-19",
+      url: "https://www.zhihu.com/question/2117209904180207647",
       live: true
     },
     {
@@ -123,48 +78,30 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·知乎",
-      t: "男孩不想上学被爸爸带出海打渔吐到站不起，这种教育方式可取吗？",
-      s: "热度 213万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-18",
-      url: "https://www.zhihu.com/question/2116695820749874163",
-      live: true
-    },
-    {
       tag: "实时·头条",
-      t: "网传“甘肃定西5.8级地震”不实",
-      s: "热度 8276378 · 来自头条实时热榜",
+      t: "人民日报：心疼骑手不点外卖有错吗",
+      s: "热度 2611863 · 来自头条实时热榜",
       src: "头条",
-      d: "12-18",
-      url: "https://www.toutiao.com/trending/7720115680300892211/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720115680300892211%22%2C%22hot_board_impr_id%22%3A%22202612180958004D35EB5553281D98F8C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BD%91%E4%BC%A0%E2%80%9C%E7%94%98%E8%82%83%E5%AE%9A%E8%A5%BF5.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E%22%7D&rank=&style_id=40132&topic_id=7720115680300892211",
+      d: "12-19",
+      url: "https://www.toutiao.com/trending/7720213028134666267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720213028134666267%22%2C%22hot_board_impr_id%22%3A%22202612190955263D1BF5EE2D890E7D54C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%BF%83%E7%96%BC%E9%AA%91%E6%89%8B%E4%B8%8D%E7%82%B9%E5%A4%96%E5%8D%96%E6%9C%89%E9%94%99%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7720213028134666267",
       live: true
     },
     {
-      tag: "实时·百度",
-      t: "“甘肃定西发生5.8级地震”不实",
-      s: "热度 685.7万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-18",
-      url: "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%98%E8%82%83%E5%AE%9A%E8%A5%BF%E5%8F%91%E7%94%9F5.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "个人养老金1.2万额度将清零",
-      s: "热度 10108791 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-18",
-      url: "https://www.toutiao.com/trending/7720085851321352754/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720085851321352754%22%2C%22hot_board_impr_id%22%3A%22202612180958004D35EB5553281D98F8C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6%22%7D&rank=&style_id=40132&topic_id=7720085851321352754",
+      tag: "实时·微博",
+      t: "日本北海道7.2级地震",
+      s: "热度 25万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-19",
+      url: "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "一向以「真诚」打动消费者的胖东来，为何在卡蓓诺洗发水事件中翻车了？若造假属实，企业要承担哪些法律责任？",
-      s: "热度 236万 · 来自知乎实时热榜",
+      t: "南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？",
+      s: "热度 748万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-18",
-      url: "https://www.zhihu.com/question/2116829571647664587",
+      d: "12-19",
+      url: "https://www.zhihu.com/question/2117255931318891964",
       live: true
     },
     {
@@ -210,30 +147,21 @@ window.WB_FEED = {
   ],
   politics: [
     {
+      tag: "实时·百度",
+      t: "外交部连发4个严重",
+      s: "热度 742.5万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-19",
+      url: "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E5%8F%914%E4%B8%AA%E4%B8%A5%E9%87%8D&tn=15007414_23_dg",
+      live: true
+    },
+    {
       tag: "实时·头条",
-      t: "国务院对哈尔滨猪肉事件挂牌督办",
-      s: "热度 7488776 · 来自头条实时热榜",
+      t: "三张图读懂中央农村工作会议",
+      s: "热度 8671690 · 来自头条实时热榜",
       src: "头条",
-      d: "12-18",
-      url: "https://www.toutiao.com/trending/7720242095792852506/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720242095792852506%22%2C%22hot_board_impr_id%22%3A%22202612180958004D35EB5553281D98F8C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AF%B9%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E%22%7D&rank=&style_id=40132&topic_id=7720242095792852506",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "白小纯凌杀被通知延期",
-      s: "热度 67万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-18",
-      url: "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%87%8C%E6%9D%80%E8%A2%AB%E9%80%9A%E7%9F%A5%E5%BB%B6%E6%9C%9F",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "美通过法案禁止中国汽车输美直至2042年，外交部敦促美方停止将经贸问题政治化，若该法案落地影响有多大？",
-      s: "热度 267万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-18",
-      url: "https://www.zhihu.com/question/2116926558569100932",
+      d: "12-19",
+      url: "https://www.toutiao.com/trending/7720170047288659497/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720170047288659497%22%2C%22hot_board_impr_id%22%3A%22202612190955263D1BF5EE2D890E7D54C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%89%E5%BC%A0%E5%9B%BE%E8%AF%BB%E6%87%82%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%22%7D&rank=&style_id=40132&topic_id=7720170047288659497",
       live: true
     },
     {
@@ -279,12 +207,30 @@ window.WB_FEED = {
   ],
   jobs: [
     {
+      tag: "实时·知乎",
+      t: "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
+      s: "热度 159万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-19",
+      url: "https://www.zhihu.com/question/2117358192044926339",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "三张图读懂中央农村工作会议",
+      s: "热度 8671690 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-19",
+      url: "https://www.toutiao.com/trending/7720170047288659497/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720170047288659497%22%2C%22hot_board_impr_id%22%3A%22202612190955263D1BF5EE2D890E7D54C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%89%E5%BC%A0%E5%9B%BE%E8%AF%BB%E6%87%82%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%22%7D&rank=&style_id=40132&topic_id=7720170047288659497",
+      live: true
+    },
+    {
       tag: "实时·微博",
-      t: "怪不得老一辈觉得考公简单",
-      s: "热度 31万 · 来自微博实时热榜",
+      t: "2027年三农工作怎么干",
+      s: "热度 66万 · 来自微博实时热榜",
       src: "微博",
-      d: "12-18",
-      url: "https://s.weibo.com/weibo?q=%E6%80%AA%E4%B8%8D%E5%BE%97%E8%80%81%E4%B8%80%E8%BE%88%E8%A7%89%E5%BE%97%E8%80%83%E5%85%AC%E7%AE%80%E5%8D%95",
+      d: "12-19",
+      url: "https://s.weibo.com/weibo?q=2027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2",
       live: true
     },
     {
@@ -337,33 +283,6 @@ window.WB_FEED = {
     }
   ],
   global: [
-    {
-      tag: "实时·头条",
-      t: "欧盟同意全面开启乌入盟谈判",
-      s: "热度 5547822 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-18",
-      url: "https://www.toutiao.com/trending/7719843685701156907/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719843685701156907%22%2C%22hot_board_impr_id%22%3A%22202612180958004D35EB5553281D98F8C0%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AC%A7%E7%9B%9F%E5%90%8C%E6%84%8F%E5%85%A8%E9%9D%A2%E5%BC%80%E5%90%AF%E4%B9%8C%E5%85%A5%E7%9B%9F%E8%B0%88%E5%88%A4%22%7D&rank=&style_id=40132&topic_id=7719843685701156907",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "男孩不想上学被爸爸带出海打渔吐到站不起，这种教育方式可取吗？",
-      s: "热度 213万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-18",
-      url: "https://www.zhihu.com/question/2116695820749874163",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？",
-      s: "热度 732万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-18",
-      url: "https://www.zhihu.com/question/2116973431816189895",
-      live: true
-    },
     {
       scope: "境内",
       tag: "新规",
