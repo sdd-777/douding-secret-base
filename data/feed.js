@@ -1,30 +1,48 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-19 01:56（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-20 01:43（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-19 01:56",
+  updatedAt: "2026-12-20 01:43",
   brief: [
-    "AI：如何评价蔡浩宇的AI新游《Whispers from the Star》（《群星低语》）宣布停服？",
+    "AI：清华博士用AI攻破数学难题为何被封号",
     "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
-    "民生：人民日报：心疼骑手不点外卖有错吗"
+    "就业：2027 届高校毕业生预计 1299 万人",
+    "民生：「中餐」列入联合国教科文组织人类非遗代表作名录"
   ],
   ai: [
     {
-      tag: "实时·知乎",
-      t: "如何评价蔡浩宇的AI新游《Whispers from the Star》（《群星低语》）宣布停服？",
-      s: "热度 102万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-19",
-      url: "https://www.zhihu.com/question/2116871722620277259",
+      tag: "实时·头条",
+      t: "清华博士用AI攻破数学难题为何被封号",
+      s: "热度 8273488 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-20",
+      url: "https://www.toutiao.com/trending/7720202798935147058/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720202798935147058%22%2C%22hot_board_impr_id%22%3A%2220261220094327A07EA28D620EA2D30504%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%94%A8AI%E6%94%BB%E7%A0%B4%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E4%B8%BA%E4%BD%95%E8%A2%AB%E5%B0%81%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7720202798935147058",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
-      s: "热度 105万 · 来自知乎实时热榜",
+      t: "单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？",
+      s: "热度 125万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-19",
-      url: "https://www.zhihu.com/question/2117209904180207647",
+      d: "12-20",
+      url: "https://www.zhihu.com/question/2117679550024962244",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？",
+      s: "热度 156万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-20",
+      url: "https://www.zhihu.com/question/2117571799584133320",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
+      s: "热度 897万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-20",
+      url: "https://www.zhihu.com/question/2117742550350160135",
       live: true
     },
     {
@@ -78,33 +96,6 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·头条",
-      t: "人民日报：心疼骑手不点外卖有错吗",
-      s: "热度 2611863 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-19",
-      url: "https://www.toutiao.com/trending/7720213028134666267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720213028134666267%22%2C%22hot_board_impr_id%22%3A%22202612190955263D1BF5EE2D890E7D54C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%BF%83%E7%96%BC%E9%AA%91%E6%89%8B%E4%B8%8D%E7%82%B9%E5%A4%96%E5%8D%96%E6%9C%89%E9%94%99%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7720213028134666267",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "日本北海道7.2级地震",
-      s: "热度 25万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-19",
-      url: "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%937.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？",
-      s: "热度 748万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-19",
-      url: "https://www.zhihu.com/question/2117255931318891964",
-      live: true
-    },
-    {
       tag: "文化",
       t: "「中餐」列入联合国教科文组织人类非遗代表作名录",
       s: "12 月 1 日通过。至此中国共有 46 个项目列入非遗名录名册，总数世界第一。可作饮食文化对外传播的素材。",
@@ -148,20 +139,11 @@ window.WB_FEED = {
   politics: [
     {
       tag: "实时·百度",
-      t: "外交部连发4个严重",
-      s: "热度 742.5万 · 来自百度实时热榜",
+      t: "中央巡查组反馈情况 山西省省长表态",
+      s: "热度 723.8万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-19",
-      url: "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E5%8F%914%E4%B8%AA%E4%B8%A5%E9%87%8D&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "三张图读懂中央农村工作会议",
-      s: "热度 8671690 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-19",
-      url: "https://www.toutiao.com/trending/7720170047288659497/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720170047288659497%22%2C%22hot_board_impr_id%22%3A%22202612190955263D1BF5EE2D890E7D54C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%89%E5%BC%A0%E5%9B%BE%E8%AF%BB%E6%87%82%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%22%7D&rank=&style_id=40132&topic_id=7720170047288659497",
+      d: "12-20",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E5%8F%8D%E9%A6%88%E6%83%85%E5%86%B5+%E5%B1%B1%E8%A5%BF%E7%9C%81%E7%9C%81%E9%95%BF%E8%A1%A8%E6%80%81&tn=15007414_23_dg",
       live: true
     },
     {
@@ -206,33 +188,6 @@ window.WB_FEED = {
     }
   ],
   jobs: [
-    {
-      tag: "实时·知乎",
-      t: "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
-      s: "热度 159万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-19",
-      url: "https://www.zhihu.com/question/2117358192044926339",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "三张图读懂中央农村工作会议",
-      s: "热度 8671690 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-19",
-      url: "https://www.toutiao.com/trending/7720170047288659497/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720170047288659497%22%2C%22hot_board_impr_id%22%3A%22202612190955263D1BF5EE2D890E7D54C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%89%E5%BC%A0%E5%9B%BE%E8%AF%BB%E6%87%82%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%22%7D&rank=&style_id=40132&topic_id=7720170047288659497",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "2027年三农工作怎么干",
-      s: "热度 66万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-19",
-      url: "https://s.weibo.com/weibo?q=2027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2",
-      live: true
-    },
     {
       tag: "总量",
       t: "2027 届高校毕业生预计 1299 万人",
