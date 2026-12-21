@@ -1,48 +1,48 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-20 01:43（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-21 01:53（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-20 01:43",
+  updatedAt: "2026-12-21 01:53",
   brief: [
-    "AI：清华博士用AI攻破数学难题为何被封号",
+    "AI：AI的钱到底被谁赚走了",
     "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：2027 届高校毕业生预计 1299 万人",
-    "民生：「中餐」列入联合国教科文组织人类非遗代表作名录"
+    "就业：公务员等三类人员不得弹性延迟退休",
+    "民生：脑瘫女孩怀孕 医生：脑瘫可以要孩子"
   ],
   ai: [
     {
       tag: "实时·头条",
-      t: "清华博士用AI攻破数学难题为何被封号",
-      s: "热度 8273488 · 来自头条实时热榜",
+      t: "AI的钱到底被谁赚走了",
+      s: "热度 3622473 · 来自头条实时热榜",
       src: "头条",
-      d: "12-20",
-      url: "https://www.toutiao.com/trending/7720202798935147058/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720202798935147058%22%2C%22hot_board_impr_id%22%3A%2220261220094327A07EA28D620EA2D30504%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B8%85%E5%8D%8E%E5%8D%9A%E5%A3%AB%E7%94%A8AI%E6%94%BB%E7%A0%B4%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E4%B8%BA%E4%BD%95%E8%A2%AB%E5%B0%81%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7720202798935147058",
+      d: "12-21",
+      url: "https://www.toutiao.com/trending/7720415363590472201/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720415363590472201%22%2C%22hot_board_impr_id%22%3A%2220261221095238B8F7E541A03AEFD61DBD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22AI%E7%9A%84%E9%92%B1%E5%88%B0%E5%BA%95%E8%A2%AB%E8%B0%81%E8%B5%9A%E8%B5%B0%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7720415363590472201",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？",
-      s: "热度 125万 · 来自知乎实时热榜",
+      t: "AI视频对日本动漫的冲击到底有多大？",
+      s: "热度 113万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-20",
-      url: "https://www.zhihu.com/question/2117679550024962244",
+      d: "12-21",
+      url: "https://www.zhihu.com/question/2117269577369391381",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？",
-      s: "热度 156万 · 来自知乎实时热榜",
+      t: "印度公布军用机器人「塔拉」，可手持步枪行进，这一军用机器人属于什么水平的？",
+      s: "热度 141万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-20",
-      url: "https://www.zhihu.com/question/2117571799584133320",
+      d: "12-21",
+      url: "https://www.zhihu.com/question/2116793710335878443",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
-      s: "热度 897万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-20",
-      url: "https://www.zhihu.com/question/2117742550350160135",
+      tag: "实时·微博",
+      t: "下载京东JoyAI APP送你去跨晚第一排",
+      s: "热度 60万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-21",
+      url: "https://s.weibo.com/weibo?q=%E4%B8%8B%E8%BD%BD%E4%BA%AC%E4%B8%9CJoyAI+APP%E9%80%81%E4%BD%A0%E5%8E%BB%E8%B7%A8%E6%99%9A%E7%AC%AC%E4%B8%80%E6%8E%92",
       live: true
     },
     {
@@ -96,6 +96,15 @@ window.WB_FEED = {
   ],
   social: [
     {
+      tag: "实时·百度",
+      t: "脑瘫女孩怀孕 医生：脑瘫可以要孩子",
+      s: "热度 618.4万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-21",
+      url: "https://www.baidu.com/s?wd=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E6%80%80%E5%AD%95+%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%84%91%E7%98%AB%E5%8F%AF%E4%BB%A5%E8%A6%81%E5%AD%A9%E5%AD%90&tn=15007414_23_dg",
+      live: true
+    },
+    {
       tag: "文化",
       t: "「中餐」列入联合国教科文组织人类非遗代表作名录",
       s: "12 月 1 日通过。至此中国共有 46 个项目列入非遗名录名册，总数世界第一。可作饮食文化对外传播的素材。",
@@ -138,12 +147,12 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·百度",
-      t: "中央巡查组反馈情况 山西省省长表态",
-      s: "热度 723.8万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-20",
-      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E5%8F%8D%E9%A6%88%E6%83%85%E5%86%B5+%E5%B1%B1%E8%A5%BF%E7%9C%81%E7%9C%81%E9%95%BF%E8%A1%A8%E6%80%81&tn=15007414_23_dg",
+      tag: "实时·头条",
+      t: "中央纪委国家监委这三年干了这些事",
+      s: "热度 3277749 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-21",
+      url: "https://www.toutiao.com/trending/7721510644530201097/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721510644530201097%22%2C%22hot_board_impr_id%22%3A%2220261221095238B8F7E541A03AEFD61DBD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E7%BA%AA%E5%A7%94%E5%9B%BD%E5%AE%B6%E7%9B%91%E5%A7%94%E8%BF%99%E4%B8%89%E5%B9%B4%E5%B9%B2%E4%BA%86%E8%BF%99%E4%BA%9B%E4%BA%8B%22%7D&rank=&style_id=40132&topic_id=7721510644530201097",
       live: true
     },
     {
@@ -188,6 +197,15 @@ window.WB_FEED = {
     }
   ],
   jobs: [
+    {
+      tag: "实时·微博",
+      t: "公务员等三类人员不得弹性延迟退休",
+      s: "热度 37万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-21",
+      url: "https://s.weibo.com/weibo?q=%E5%85%AC%E5%8A%A1%E5%91%98%E7%AD%89%E4%B8%89%E7%B1%BB%E4%BA%BA%E5%91%98%E4%B8%8D%E5%BE%97%E5%BC%B9%E6%80%A7%E5%BB%B6%E8%BF%9F%E9%80%80%E4%BC%91",
+      live: true
+    },
     {
       tag: "总量",
       t: "2027 届高校毕业生预计 1299 万人",
