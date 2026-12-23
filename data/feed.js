@@ -1,30 +1,21 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-22 03:43（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-23 03:09（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-22 03:43",
+  updatedAt: "2026-12-23 03:09",
   brief: [
-    "AI：DeepSeek 按量计费",
-    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：中央农村工作会议释放多重信号",
-    "民生：医生：三层穿衣比穿厚更管用"
+    "AI：如何看待人大高瓴「AI 天才」董冠t(卡比)多篇论文涉嫌造假？",
+    "出海：美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
+    "就业：2027 届高校毕业生预计 1299 万人",
+    "民生：明年养老金上调多少怎么调"
   ],
   ai: [
     {
-      tag: "实时·百度",
-      t: "DeepSeek 按量计费",
-      s: "热度 618.2万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-22",
-      url: "https://www.baidu.com/s?wd=DeepSeek+%E6%8C%89%E9%87%8F%E8%AE%A1%E8%B4%B9&tn=15007414_23_dg",
-      live: true
-    },
-    {
       tag: "实时·知乎",
-      t: "有哪些事，即使 AI 做得比你好，你也不愿意交给 AI？",
-      s: "热度 202万 · 来自知乎实时热榜",
+      t: "如何看待人大高瓴「AI 天才」董冠t(卡比)多篇论文涉嫌造假？",
+      s: "热度 504万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-22",
-      url: "https://www.zhihu.com/question/2116131117967467186",
+      d: "12-23",
+      url: "https://www.zhihu.com/question/2118432967085265126",
       live: true
     },
     {
@@ -79,38 +70,38 @@ window.WB_FEED = {
   social: [
     {
       tag: "实时·头条",
-      t: "医生：三层穿衣比穿厚更管用",
-      s: "热度 7824610 · 来自头条实时热榜",
+      t: "明年养老金上调多少怎么调",
+      s: "热度 3664410 · 来自头条实时热榜",
       src: "头条",
-      d: "12-22",
-      url: "https://www.toutiao.com/trending/7721868520435122739/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721868520435122739%22%2C%22hot_board_impr_id%22%3A%2220261222114252A7B3AB10617DE41AC312%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8C%BB%E7%94%9F%EF%BC%9A%E4%B8%89%E5%B1%82%E7%A9%BF%E8%A1%A3%E6%AF%94%E7%A9%BF%E5%8E%9A%E6%9B%B4%E7%AE%A1%E7%94%A8%22%7D&rank=&style_id=40132&topic_id=7721868520435122739",
+      d: "12-23",
+      url: "https://www.toutiao.com/trending/7721561818304462886/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721561818304462886%22%2C%22hot_board_impr_id%22%3A%2220261223110912EC85F3BC096CC9A21013%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%98%8E%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E5%A4%9A%E5%B0%91%E6%80%8E%E4%B9%88%E8%B0%83%22%7D&rank=&style_id=40132&topic_id=7721561818304462886",
       live: true
     },
     {
-      tag: "实时·头条",
-      t: "马光远：中国应下决心提高养老金",
-      s: "热度 8647531 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-22",
-      url: "https://www.toutiao.com/trending/7719455677836460571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719455677836460571%22%2C%22hot_board_impr_id%22%3A%2220261222114252A7B3AB10617DE41AC312%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%85%89%E8%BF%9C%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%BA%94%E4%B8%8B%E5%86%B3%E5%BF%83%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91%22%7D&rank=&style_id=40132&topic_id=7719455677836460571",
+      tag: "实时·微博",
+      t: "多地医保缴费年限延至男30女25",
+      s: "热度 28万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-23",
+      url: "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%9C%B0%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90%E5%BB%B6%E8%87%B3%E7%94%B730%E5%A5%B325",
       live: true
     },
     {
-      tag: "实时·头条",
-      t: "对适当提高养老金该有怎样预期",
-      s: "热度 11672947 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-22",
-      url: "https://www.toutiao.com/trending/7721496083142164543/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721496083142164543%22%2C%22hot_board_impr_id%22%3A%2220261222114252A7B3AB10617DE41AC312%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AF%B9%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91%E8%AF%A5%E6%9C%89%E6%80%8E%E6%A0%B7%E9%A2%84%E6%9C%9F%22%7D&rank=&style_id=40132&topic_id=7721496083142164543",
+      tag: "实时·微博",
+      t: "小店唯一员工刚交社保就说怀孕",
+      s: "热度 40万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-23",
+      url: "https://s.weibo.com/weibo?q=%E5%B0%8F%E5%BA%97%E5%94%AF%E4%B8%80%E5%91%98%E5%B7%A5%E5%88%9A%E4%BA%A4%E7%A4%BE%E4%BF%9D%E5%B0%B1%E8%AF%B4%E6%80%80%E5%AD%95",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "日本东京房价大崩盘，中心二手房挂牌价创21年最大跌幅，为何出现如此明显的降温？这轮房价调整会持续多久？",
-      s: "热度 830万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-22",
-      url: "https://www.zhihu.com/question/2118409794600166242",
+      tag: "实时·微博",
+      t: "我国邮政快递市场规模持续壮大",
+      s: "热度 122万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-23",
+      url: "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E9%82%AE%E6%94%BF%E5%BF%AB%E9%80%92%E5%B8%82%E5%9C%BA%E8%A7%84%E6%A8%A1%E6%8C%81%E7%BB%AD%E5%A3%AE%E5%A4%A7",
       live: true
     },
     {
@@ -156,30 +147,48 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·头条",
-      t: "武契奇回应塞尔维亚前总理被捕",
-      s: "热度 4745866 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-22",
-      url: "https://www.toutiao.com/trending/7721894736637906470/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721894736637906470%22%2C%22hot_board_impr_id%22%3A%2220261222114252A7B3AB10617DE41AC312%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AD%A6%E5%A5%91%E5%A5%87%E5%9B%9E%E5%BA%94%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%89%8D%E6%80%BB%E7%90%86%E8%A2%AB%E6%8D%95%22%7D&rank=&style_id=40132&topic_id=7721894736637906470",
+      tag: "实时·百度",
+      t: "刘强东决定注资后 追觅安全了吗",
+      s: "热度 619.1万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-23",
+      url: "https://www.baidu.com/s?wd=%E5%88%98%E5%BC%BA%E4%B8%9C%E5%86%B3%E5%AE%9A%E6%B3%A8%E8%B5%84%E5%90%8E+%E8%BF%BD%E8%A7%85%E5%AE%89%E5%85%A8%E4%BA%86%E5%90%97&tn=15007414_23_dg",
       live: true
     },
     {
       tag: "实时·头条",
-      t: "内塔尼亚胡连文件夹都没给新总理留",
-      s: "热度 9557000 · 来自头条实时热榜",
+      t: "央媒：中日关系不存在什么政经分离",
+      s: "热度 3315695 · 来自头条实时热榜",
       src: "头条",
-      d: "12-22",
-      url: "https://www.toutiao.com/trending/7721703818672570411/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721703818672570411%22%2C%22hot_board_impr_id%22%3A%2220261222114252A7B3AB10617DE41AC312%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%BF%9E%E6%96%87%E4%BB%B6%E5%A4%B9%E9%83%BD%E6%B2%A1%E7%BB%99%E6%96%B0%E6%80%BB%E7%90%86%E7%95%99%22%7D&rank=&style_id=40132&topic_id=7721703818672570411",
+      d: "12-23",
+      url: "https://www.toutiao.com/trending/7722280016003747338/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722280016003747338%22%2C%22hot_board_impr_id%22%3A%2220261223110912EC85F3BC096CC9A21013%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%AE%E5%AA%92%EF%BC%9A%E4%B8%AD%E6%97%A5%E5%85%B3%E7%B3%BB%E4%B8%8D%E5%AD%98%E5%9C%A8%E4%BB%80%E4%B9%88%E6%94%BF%E7%BB%8F%E5%88%86%E7%A6%BB%22%7D&rank=&style_id=40132&topic_id=7722280016003747338",
       live: true
     },
     {
-      tag: "实时·微博",
-      t: "中央农村工作会议释放多重信号",
-      s: "热度 67万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-22",
-      url: "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7",
+      tag: "实时·头条",
+      t: "特朗普与以色列新总理“握手角力”",
+      s: "热度 4049800 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-23",
+      url: "https://www.toutiao.com/trending/7721634642834686015/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721634642834686015%22%2C%22hot_board_impr_id%22%3A%2220261223110912EC85F3BC096CC9A21013%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8E%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E2%80%9C%E6%8F%A1%E6%89%8B%E8%A7%92%E5%8A%9B%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7721634642834686015",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "内塔尼亚胡上特朗普最爱节目批以新总理",
+      s: "热度 8155295 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-23",
+      url: "https://www.toutiao.com/trending/7722305533666922047/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722305533666922047%22%2C%22hot_board_impr_id%22%3A%2220261223110912EC85F3BC096CC9A21013%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8A%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%80%E7%88%B1%E8%8A%82%E7%9B%AE%E6%89%B9%E4%BB%A5%E6%96%B0%E6%80%BB%E7%90%86%22%7D&rank=&style_id=40132&topic_id=7722305533666922047",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "如何看待人大高瓴「AI 天才」董冠t(卡比)多篇论文涉嫌造假？",
+      s: "热度 504万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-23",
+      url: "https://www.zhihu.com/question/2118432967085265126",
       live: true
     },
     {
@@ -224,24 +233,6 @@ window.WB_FEED = {
     }
   ],
   jobs: [
-    {
-      tag: "实时·微博",
-      t: "中央农村工作会议释放多重信号",
-      s: "热度 67万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-22",
-      url: "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？",
-      s: "热度 828万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-22",
-      url: "https://www.zhihu.com/question/2118478785238648681",
-      live: true
-    },
     {
       tag: "总量",
       t: "2027 届高校毕业生预计 1299 万人",
@@ -292,6 +283,24 @@ window.WB_FEED = {
     }
   ],
   global: [
+    {
+      tag: "实时·知乎",
+      t: "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
+      s: "热度 249万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-23",
+      url: "https://www.zhihu.com/question/2118996238175691929",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "外资集体出手上海“扫楼”",
+      s: "热度 742.5万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-23",
+      url: "https://www.baidu.com/s?wd=%E5%A4%96%E8%B5%84%E9%9B%86%E4%BD%93%E5%87%BA%E6%89%8B%E4%B8%8A%E6%B5%B7%E2%80%9C%E6%89%AB%E6%A5%BC%E2%80%9D&tn=15007414_23_dg",
+      live: true
+    },
     {
       scope: "境内",
       tag: "新规",
