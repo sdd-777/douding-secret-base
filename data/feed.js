@@ -1,57 +1,48 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-25 02:55（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-26 02:47（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-25 02:55",
+  updatedAt: "2026-12-26 02:47",
   brief: [
-    "AI：网民用AI编造“大厂裁员内幕”",
-    "出海：中国芯片设备进口创历史新高",
-    "就业：为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？",
-    "民生：女员工转正怀孕个体户承担高额社保"
+    "AI：AI 领域有哪些曾经争论不休的技术路线，如今已有结论？",
+    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
+    "就业：SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
+    "民生：有钱不敢花？专家谈消费卡壳真正原因"
   ],
   ai: [
     {
-      tag: "实时·百度",
-      t: "网民用AI编造“大厂裁员内幕”",
-      s: "热度 684.7万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-25",
-      url: "https://www.baidu.com/s?wd=%E7%BD%91%E6%B0%91%E7%94%A8AI%E7%BC%96%E9%80%A0%E2%80%9C%E5%A4%A7%E5%8E%82%E8%A3%81%E5%91%98%E5%86%85%E5%B9%95%E2%80%9D&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "中国芯片设备进口创历史新高",
-      s: "热度 4556568 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-25",
-      url: "https://www.toutiao.com/trending/7722921615646147082/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722921615646147082%22%2C%22hot_board_impr_id%22%3A%22202612251055018CE7DFEC31F2BEF7722C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E8%AE%BE%E5%A4%87%E8%BF%9B%E5%8F%A3%E5%88%9B%E5%8E%86%E5%8F%B2%E6%96%B0%E9%AB%98%22%7D&rank=&style_id=40132&topic_id=7722921615646147082",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "美国重击之下我们的AI还能打吗",
-      s: "热度 6797601 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-25",
-      url: "https://www.toutiao.com/trending/7723058617171054123/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723058617171054123%22%2C%22hot_board_impr_id%22%3A%22202612251055018CE7DFEC31F2BEF7722C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E9%87%8D%E5%87%BB%E4%B9%8B%E4%B8%8B%E6%88%91%E4%BB%AC%E7%9A%84AI%E8%BF%98%E8%83%BD%E6%89%93%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7723058617171054123",
+      tag: "实时·知乎",
+      t: "AI 领域有哪些曾经争论不休的技术路线，如今已有结论？",
+      s: "热度 74万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-26",
+      url: "https://www.zhihu.com/question/2111048030552172532",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "曝字节跳动前AI负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？",
-      s: "热度 209万 · 来自知乎实时热榜",
+      t: "华谊要拍 AI电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI电影能救华谊吗？",
+      s: "热度 105万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-25",
-      url: "https://www.zhihu.com/question/2119545259558564985",
+      d: "12-26",
+      url: "https://www.zhihu.com/question/2119483626358300932",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？",
-      s: "热度 280万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-25",
-      url: "https://www.zhihu.com/question/2119701216980759875",
+      tag: "实时·微博",
+      t: "中国AI公司拒绝向Anthropic授权",
+      s: "热度 42.0万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-26",
+      url: "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "人类简史作者预言AI两种结局",
+      s: "热度 42.4万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-26",
+      url: "https://s.weibo.com/weibo?q=%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E4%BD%9C%E8%80%85%E9%A2%84%E8%A8%80AI%E4%B8%A4%E7%A7%8D%E7%BB%93%E5%B1%80",
       live: true
     },
     {
@@ -105,39 +96,48 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·微博",
-      t: "女员工转正怀孕个体户承担高额社保",
-      s: "热度 39万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-25",
-      url: "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%91%98%E5%B7%A5%E8%BD%AC%E6%AD%A3%E6%80%80%E5%AD%95%E4%B8%AA%E4%BD%93%E6%88%B7%E6%89%BF%E6%8B%85%E9%AB%98%E9%A2%9D%E7%A4%BE%E4%BF%9D",
+      tag: "实时·百度",
+      t: "有钱不敢花？专家谈消费卡壳真正原因",
+      s: "热度 617.5万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-26",
+      url: "https://www.baidu.com/s?wd=%E6%9C%89%E9%92%B1%E4%B8%8D%E6%95%A2%E8%8A%B1%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%B0%88%E6%B6%88%E8%B4%B9%E5%8D%A1%E5%A3%B3%E7%9C%9F%E6%AD%A3%E5%8E%9F%E5%9B%A0&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同？",
+      s: "热度 69万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-26",
+      url: "https://www.zhihu.com/question/2119554293661562872",
       live: true
     },
     {
       tag: "实时·微博",
-      t: "猫被宠物医院编造成骨折骗保",
-      s: "热度 60万 · 来自微博实时热榜",
+      t: "医生一百多斤踩孩子做康复",
+      s: "热度 25.9万 · 来自微博实时热榜",
       src: "微博",
-      d: "12-25",
-      url: "https://s.weibo.com/weibo?q=%E7%8C%AB%E8%A2%AB%E5%AE%A0%E7%89%A9%E5%8C%BB%E9%99%A2%E7%BC%96%E9%80%A0%E6%88%90%E9%AA%A8%E6%8A%98%E9%AA%97%E4%BF%9D",
+      d: "12-26",
+      url: "https://s.weibo.com/weibo?q=%E5%8C%BB%E7%94%9F%E4%B8%80%E7%99%BE%E5%A4%9A%E6%96%A4%E8%B8%A9%E5%AD%A9%E5%AD%90%E5%81%9A%E5%BA%B7%E5%A4%8D",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "医保缴费最低年限 男30年女25年",
-      s: "热度 771.2万 · 来自百度实时热榜",
+      t: "泸州地震",
+      s: "热度 676.2万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-25",
-      url: "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&tn=15007414_23_dg",
+      d: "12-26",
+      url: "https://www.baidu.com/s?wd=%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87&tn=15007414_23_dg",
       live: true
     },
     {
       tag: "实时·头条",
-      t: "多地统一医保最低缴费年限男30女25年",
-      s: "热度 10140829 · 来自头条实时热榜",
+      t: "这些降雪天气相关信息都是假的",
+      s: "热度 3403556 · 来自头条实时热榜",
       src: "头条",
-      d: "12-25",
-      url: "https://www.toutiao.com/trending/7721933983583391295/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721933983583391295%22%2C%22hot_board_impr_id%22%3A%22202612251055018CE7DFEC31F2BEF7722C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E5%9C%B0%E7%BB%9F%E4%B8%80%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90%E7%94%B730%E5%A5%B325%E5%B9%B4%22%7D&rank=&style_id=40132&topic_id=7721933983583391295",
+      d: "12-26",
+      url: "https://www.toutiao.com/trending/7723180161902133267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723180161902133267%22%2C%22hot_board_impr_id%22%3A%222026122610450068793625F8532E07F4AB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7723180161902133267",
       live: true
     },
     {
@@ -184,11 +184,11 @@ window.WB_FEED = {
   politics: [
     {
       tag: "实时·知乎",
-      t: "发改委明确虚拟货币「挖矿」活动释义并征求意见，会对相关产业链产生哪些影响？",
-      s: "热度 201万 · 来自知乎实时热榜",
+      t: "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
+      s: "热度 120万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-25",
-      url: "https://www.zhihu.com/question/2119094082106680312",
+      d: "12-26",
+      url: "https://www.zhihu.com/question/2119730504316490898",
       live: true
     },
     {
@@ -235,29 +235,11 @@ window.WB_FEED = {
   jobs: [
     {
       tag: "实时·知乎",
-      t: "为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？",
-      s: "热度 173万 · 来自知乎实时热榜",
+      t: "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
+      s: "热度 477万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-25",
-      url: "https://www.zhihu.com/question/2117318878103597724",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "网民用AI编造“大厂裁员内幕”",
-      s: "热度 684.7万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-25",
-      url: "https://www.baidu.com/s?wd=%E7%BD%91%E6%B0%91%E7%94%A8AI%E7%BC%96%E9%80%A0%E2%80%9C%E5%A4%A7%E5%8E%82%E8%A3%81%E5%91%98%E5%86%85%E5%B9%95%E2%80%9D&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "钱塘区成立工作组进驻娃哈哈下沙基地进行协调，最终可能会怎样收场？",
-      s: "热度 201万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-25",
-      url: "https://www.zhihu.com/question/2119539493283946746",
+      d: "12-26",
+      url: "https://www.zhihu.com/question/2119833953964253442",
       live: true
     },
     {
@@ -310,24 +292,6 @@ window.WB_FEED = {
     }
   ],
   global: [
-    {
-      tag: "实时·头条",
-      t: "中国芯片设备进口创历史新高",
-      s: "热度 4556568 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-25",
-      url: "https://www.toutiao.com/trending/7722921615646147082/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722921615646147082%22%2C%22hot_board_impr_id%22%3A%22202612251055018CE7DFEC31F2BEF7722C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E8%AE%BE%E5%A4%87%E8%BF%9B%E5%8F%A3%E5%88%9B%E5%8E%86%E5%8F%B2%E6%96%B0%E9%AB%98%22%7D&rank=&style_id=40132&topic_id=7722921615646147082",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？",
-      s: "热度 280万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-25",
-      url: "https://www.zhihu.com/question/2119701216980759875",
-      live: true
-    },
     {
       scope: "境内",
       tag: "新规",
