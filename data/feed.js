@@ -1,48 +1,75 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-26 02:47（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-27 02:19（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-26 02:47",
+  updatedAt: "2026-12-27 02:19",
   brief: [
-    "AI：AI 领域有哪些曾经争论不休的技术路线，如今已有结论？",
+    "AI：怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
     "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
-    "民生：有钱不敢花？专家谈消费卡壳真正原因"
+    "就业：怎么看Claude Code作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？",
+    "民生：全国多地消费市场暖意浓"
   ],
   ai: [
     {
       tag: "实时·知乎",
-      t: "AI 领域有哪些曾经争论不休的技术路线，如今已有结论？",
-      s: "热度 74万 · 来自知乎实时热榜",
+      t: "怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
+      s: "热度 84万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-26",
-      url: "https://www.zhihu.com/question/2111048030552172532",
+      d: "12-27",
+      url: "https://www.zhihu.com/question/2119983621339665916",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "华谊要拍 AI电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI电影能救华谊吗？",
-      s: "热度 105万 · 来自知乎实时热榜",
+      t: "如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？",
+      s: "热度 89万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-26",
-      url: "https://www.zhihu.com/question/2119483626358300932",
+      d: "12-27",
+      url: "https://www.zhihu.com/question/2119826990555517875",
       live: true
     },
     {
-      tag: "实时·微博",
+      tag: "实时·头条",
       t: "中国AI公司拒绝向Anthropic授权",
-      s: "热度 42.0万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-26",
-      url: "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83",
+      s: "热度 2932933 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-27",
+      url: "https://www.toutiao.com/trending/7723045829933727782/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723045829933727782%22%2C%22hot_board_impr_id%22%3A%2220261227101500A8FD71715C374515D553%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7723045829933727782",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "AI用代码拍片了 影视行业该慌吗",
+      s: "热度 723.4万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-27",
+      url: "https://www.baidu.com/s?wd=AI%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8B%8D%E7%89%87%E4%BA%86+%E5%BD%B1%E8%A7%86%E8%A1%8C%E4%B8%9A%E8%AF%A5%E6%85%8C%E5%90%97&tn=15007414_23_dg",
       live: true
     },
     {
       tag: "实时·微博",
-      t: "人类简史作者预言AI两种结局",
-      s: "热度 42.4万 · 来自微博实时热榜",
+      t: "多家银企直联账户遭AI攻击",
+      s: "热度 26.7万 · 来自微博实时热榜",
       src: "微博",
-      d: "12-26",
-      url: "https://s.weibo.com/weibo?q=%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E4%BD%9C%E8%80%85%E9%A2%84%E8%A8%80AI%E4%B8%A4%E7%A7%8D%E7%BB%93%E5%B1%80",
+      d: "12-27",
+      url: "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "黑客用AI攻击多家银企直联支付账户",
+      s: "热度 742.6万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-27",
+      url: "https://www.baidu.com/s?wd=%E9%BB%91%E5%AE%A2%E7%94%A8AI%E6%94%BB%E5%87%BB%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E6%94%AF%E4%BB%98%E8%B4%A6%E6%88%B7&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "马斯克明年计划采购2500亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？",
+      s: "热度 132万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-27",
+      url: "https://www.zhihu.com/question/2119369770411757974",
       live: true
     },
     {
@@ -96,48 +123,12 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·百度",
-      t: "有钱不敢花？专家谈消费卡壳真正原因",
-      s: "热度 617.5万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-26",
-      url: "https://www.baidu.com/s?wd=%E6%9C%89%E9%92%B1%E4%B8%8D%E6%95%A2%E8%8A%B1%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%B0%88%E6%B6%88%E8%B4%B9%E5%8D%A1%E5%A3%B3%E7%9C%9F%E6%AD%A3%E5%8E%9F%E5%9B%A0&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同？",
-      s: "热度 69万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-26",
-      url: "https://www.zhihu.com/question/2119554293661562872",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "医生一百多斤踩孩子做康复",
-      s: "热度 25.9万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-26",
-      url: "https://s.weibo.com/weibo?q=%E5%8C%BB%E7%94%9F%E4%B8%80%E7%99%BE%E5%A4%9A%E6%96%A4%E8%B8%A9%E5%AD%A9%E5%AD%90%E5%81%9A%E5%BA%B7%E5%A4%8D",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "泸州地震",
-      s: "热度 676.2万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-26",
-      url: "https://www.baidu.com/s?wd=%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87&tn=15007414_23_dg",
-      live: true
-    },
-    {
       tag: "实时·头条",
-      t: "这些降雪天气相关信息都是假的",
-      s: "热度 3403556 · 来自头条实时热榜",
+      t: "全国多地消费市场暖意浓",
+      s: "热度 5906203 · 来自头条实时热榜",
       src: "头条",
-      d: "12-26",
-      url: "https://www.toutiao.com/trending/7723180161902133267/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723180161902133267%22%2C%22hot_board_impr_id%22%3A%222026122610450068793625F8532E07F4AB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7723180161902133267",
+      d: "12-27",
+      url: "https://www.toutiao.com/article/7723709338224689683",
       live: true
     },
     {
@@ -183,15 +174,6 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·知乎",
-      t: "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
-      s: "热度 120万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-26",
-      url: "https://www.zhihu.com/question/2119730504316490898",
-      live: true
-    },
-    {
       tag: "元首外交",
       t: "习近平同金正恩举行会谈",
       s: "12 月 1 日下午，金正恩来华国事访问。同日中共中央举行座谈会纪念朱德同志诞辰 140 周年，习近平发表重要讲话。",
@@ -235,11 +217,11 @@ window.WB_FEED = {
   jobs: [
     {
       tag: "实时·知乎",
-      t: "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
-      s: "热度 477万 · 来自知乎实时热榜",
+      t: "怎么看Claude Code作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？",
+      s: "热度 111万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-26",
-      url: "https://www.zhihu.com/question/2119833953964253442",
+      d: "12-27",
+      url: "https://www.zhihu.com/question/2119755302362992793",
       live: true
     },
     {
