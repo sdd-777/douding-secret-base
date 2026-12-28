@@ -1,75 +1,102 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-27 02:19（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-28 02:42（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-27 02:19",
+  updatedAt: "2026-12-28 02:42",
   brief: [
-    "AI：怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
-    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：怎么看Claude Code作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？",
-    "民生：全国多地消费市场暖意浓"
+    "AI：荷兰为何反对美升级对华芯片禁令",
+    "出海：据说叶尼塞河出土了殷商青铜器，殷商的语言像叶尼塞语系的语言吗？好像王国维提出过有戎族祖先来自欧洲？",
+    "就业：大厂裁员说成释放去外部生态",
+    "民生：冬季户外运动释放文旅消费新活力"
   ],
   ai: [
     {
-      tag: "实时·知乎",
-      t: "怎样看待《人类简史》作者预言AI两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
-      s: "热度 84万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-27",
-      url: "https://www.zhihu.com/question/2119983621339665916",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "如何评价DeepSeek在DeepSWE所得80分中有50分为假阳性，修正后得分不足GPT一半？",
-      s: "热度 89万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-27",
-      url: "https://www.zhihu.com/question/2119826990555517875",
-      live: true
-    },
-    {
       tag: "实时·头条",
-      t: "中国AI公司拒绝向Anthropic授权",
-      s: "热度 2932933 · 来自头条实时热榜",
+      t: "荷兰为何反对美升级对华芯片禁令",
+      s: "热度 3646644 · 来自头条实时热榜",
       src: "头条",
-      d: "12-27",
-      url: "https://www.toutiao.com/trending/7723045829933727782/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723045829933727782%22%2C%22hot_board_impr_id%22%3A%2220261227101500A8FD71715C374515D553%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7723045829933727782",
+      d: "12-28",
+      url: "https://www.toutiao.com/trending/7724002779798179355/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724002779798179355%22%2C%22hot_board_impr_id%22%3A%2220261228104219289C3113A89FFC7690B4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8D%B7%E5%85%B0%E4%B8%BA%E4%BD%95%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%8D%87%E7%BA%A7%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E7%A6%81%E4%BB%A4%22%7D&rank=&style_id=40132&topic_id=7724002779798179355",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "怎么看Anthropic员工称开源实验室反对限制 AI，是因为认知不足，缺乏想象力，不相信超级智能？",
+      s: "热度 107万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-28",
+      url: "https://www.zhihu.com/question/2120546603031336156",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "AI用代码拍片了 影视行业该慌吗",
-      s: "热度 723.4万 · 来自百度实时热榜",
+      t: "特朗普强调芯片是中国台湾制造",
+      s: "热度 665.7万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-27",
-      url: "https://www.baidu.com/s?wd=AI%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8B%8D%E7%89%87%E4%BA%86+%E5%BD%B1%E8%A7%86%E8%A1%8C%E4%B8%9A%E8%AF%A5%E6%85%8C%E5%90%97&tn=15007414_23_dg",
+      d: "12-28",
+      url: "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BC%BA%E8%B0%83%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "大空头「迈克尔·伯里」做多AI仅隔7日就再次做空，并警告AI泡沫已破裂，2027将真相大白，你怎么看？",
+      s: "热度 116万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-28",
+      url: "https://www.zhihu.com/question/2118723447006220932",
       live: true
     },
     {
       tag: "实时·微博",
-      t: "多家银企直联账户遭AI攻击",
-      s: "热度 26.7万 · 来自微博实时热榜",
+      t: "特朗普强调芯片都是中国台湾制造",
+      s: "热度 28.6万 · 来自微博实时热榜",
       src: "微博",
-      d: "12-27",
-      url: "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB",
+      d: "12-28",
+      url: "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BC%BA%E8%B0%83%E8%8A%AF%E7%89%87%E9%83%BD%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "黑客用AI攻击多家银企直联支付账户",
-      s: "热度 742.6万 · 来自百度实时热榜",
+      t: "特朗普披露拒签芯片管制法案原因",
+      s: "热度 704.8万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-27",
-      url: "https://www.baidu.com/s?wd=%E9%BB%91%E5%AE%A2%E7%94%A8AI%E6%94%BB%E5%87%BB%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E6%94%AF%E4%BB%98%E8%B4%A6%E6%88%B7&tn=15007414_23_dg",
+      d: "12-28",
+      url: "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%AB%E9%9C%B2%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8E%9F%E5%9B%A0&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "水果店6个苹果2178元？店方：有玫瑰味",
+      s: "热度 742.7万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-28",
+      url: "https://www.baidu.com/s?wd=%E6%B0%B4%E6%9E%9C%E5%BA%976%E4%B8%AA%E8%8B%B9%E6%9E%9C2178%E5%85%83%EF%BC%9F%E5%BA%97%E6%96%B9%EF%BC%9A%E6%9C%89%E7%8E%AB%E7%91%B0%E5%91%B3&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "特朗普拒签芯片管制法案",
+      s: "热度 78.2万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-28",
+      url: "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "特朗普拒绝签署AI芯片出口法案",
+      s: "热度 771.4万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-28",
+      url: "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2AI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88&tn=15007414_23_dg",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "马斯克明年计划采购2500亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？",
-      s: "热度 132万 · 来自知乎实时热榜",
+      t: "怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？",
+      s: "热度 1037万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-27",
-      url: "https://www.zhihu.com/question/2119369770411757974",
+      d: "12-28",
+      url: "https://www.zhihu.com/question/2120450882655490486",
       live: true
     },
     {
@@ -123,12 +150,21 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·头条",
-      t: "全国多地消费市场暖意浓",
-      s: "热度 5906203 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-27",
-      url: "https://www.toutiao.com/article/7723709338224689683",
+      tag: "实时·微博",
+      t: "冬季户外运动释放文旅消费新活力",
+      s: "热度 63.2万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-28",
+      url: "https://s.weibo.com/weibo?q=%E5%86%AC%E5%AD%A3%E6%88%B7%E5%A4%96%E8%BF%90%E5%8A%A8%E9%87%8A%E6%94%BE%E6%96%87%E6%97%85%E6%B6%88%E8%B4%B9%E6%96%B0%E6%B4%BB%E5%8A%9B",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？",
+      s: "热度 1037万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-28",
+      url: "https://www.zhihu.com/question/2120450882655490486",
       live: true
     },
     {
@@ -216,12 +252,12 @@ window.WB_FEED = {
   ],
   jobs: [
     {
-      tag: "实时·知乎",
-      t: "怎么看Claude Code作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？",
-      s: "热度 111万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-27",
-      url: "https://www.zhihu.com/question/2119755302362992793",
+      tag: "实时·微博",
+      t: "大厂裁员说成释放去外部生态",
+      s: "热度 28.1万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-28",
+      url: "https://s.weibo.com/weibo?q=%E5%A4%A7%E5%8E%82%E8%A3%81%E5%91%98%E8%AF%B4%E6%88%90%E9%87%8A%E6%94%BE%E5%8E%BB%E5%A4%96%E9%83%A8%E7%94%9F%E6%80%81",
       live: true
     },
     {
@@ -274,6 +310,60 @@ window.WB_FEED = {
     }
   ],
   global: [
+    {
+      tag: "实时·知乎",
+      t: "据说叶尼塞河出土了殷商青铜器，殷商的语言像叶尼塞语系的语言吗？好像王国维提出过有戎族祖先来自欧洲？",
+      s: "热度 111万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-28",
+      url: "https://www.zhihu.com/question/2091496441697002255",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "特朗普强调芯片是中国台湾制造",
+      s: "热度 665.7万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-28",
+      url: "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BC%BA%E8%B0%83%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "特朗普强调芯片都是中国台湾制造",
+      s: "热度 28.6万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-28",
+      url: "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BC%BA%E8%B0%83%E8%8A%AF%E7%89%87%E9%83%BD%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "比亚迪匈牙利工厂停产，因组装车间缺乏供暖，从巴西工厂事件到匈牙利工厂停产，如何看待比亚迪出海之路？",
+      s: "热度 224万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-28",
+      url: "https://www.zhihu.com/question/2120565150449264184",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？",
+      s: "热度 229万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-28",
+      url: "https://www.zhihu.com/question/2120784037061194682",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "特朗普拒绝签署AI芯片出口法案",
+      s: "热度 771.4万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-28",
+      url: "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2AI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88&tn=15007414_23_dg",
+      live: true
+    },
     {
       scope: "境内",
       tag: "新规",
