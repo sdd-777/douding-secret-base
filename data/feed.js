@@ -1,39 +1,39 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-29 04:34（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-30 03:17（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-29 04:34",
+  updatedAt: "2026-12-30 03:17",
   brief: [
-    "AI：AI再这么发展过2天就到2027了",
-    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？",
-    "民生：7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？"
+    "AI：内娱拍不出的上位感AI短剧给了",
+    "出海：中企在古巴的贸易面临多大风险",
+    "就业：2027 届高校毕业生预计 1299 万人",
+    "民生：谭秦东家人发布讣告，称谭医生已经去世，为什么尿毒症进展会如此迅速？"
   ],
   ai: [
     {
-      tag: "实时·百度",
-      t: "AI再这么发展过2天就到2027了",
-      s: "热度 647.2万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-29",
-      url: "https://www.baidu.com/s?wd=AI%E5%86%8D%E8%BF%99%E4%B9%88%E5%8F%91%E5%B1%95%E8%BF%872%E5%A4%A9%E5%B0%B1%E5%88%B02027%E4%BA%86&tn=15007414_23_dg",
+      tag: "实时·微博",
+      t: "内娱拍不出的上位感AI短剧给了",
+      s: "热度 76.5万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-30",
+      url: "https://s.weibo.com/weibo?q=%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "如何看待全球大模型周调用量TOP5中国占四席且DeepSeek过半，说明国产模型已经赢在使用量了吗？",
-      s: "热度 181万 · 来自知乎实时热榜",
+      t: "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
+      s: "热度 383万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-29",
-      url: "https://www.zhihu.com/question/2120922892573660117",
+      d: "12-30",
+      url: "https://www.zhihu.com/question/2121011224519374399",
       live: true
     },
     {
-      tag: "实时·百度",
-      t: "人民日报评李乃文批一些演员不如AI",
-      s: "热度 771.3万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-29",
-      url: "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI&tn=15007414_23_dg",
+      tag: "实时·知乎",
+      t: "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
+      s: "热度 467万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-30",
+      url: "https://www.zhihu.com/question/2121381224530850139",
       live: true
     },
     {
@@ -88,47 +88,29 @@ window.WB_FEED = {
   social: [
     {
       tag: "实时·知乎",
-      t: "7 岁姐姐推倒 2 岁妹妹，致其缝了四针，妈妈崩溃称「已是第二次」，这种情况应该怎么教育引导孩子？",
-      s: "热度 144万 · 来自知乎实时热榜",
+      t: "谭秦东家人发布讣告，称谭医生已经去世，为什么尿毒症进展会如此迅速？",
+      s: "热度 199万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-29",
-      url: "https://www.zhihu.com/question/2120851035371717731",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "宁波地铁发生爆炸？谣言",
-      s: "热度 27134849 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-29",
-      url: "https://www.toutiao.com/trending/7724279798638264859/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724279798638264859%22%2C%22hot_board_impr_id%22%3A%22202612291230004AAF4182F56AFB0B47FD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AE%81%E6%B3%A2%E5%9C%B0%E9%93%81%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8%EF%BC%9F%E8%B0%A3%E8%A8%80%22%7D&rank=&style_id=40132&topic_id=7724279798638264859",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "宁波地铁发生爆炸？官方辟谣",
-      s: "热度 684.9万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-29",
-      url: "https://www.baidu.com/s?wd=%E5%AE%81%E6%B3%A2%E5%9C%B0%E9%93%81%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8%EF%BC%9F%E5%AE%98%E6%96%B9%E8%BE%9F%E8%B0%A3&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·头条",
-      t: "2027养老金上调信号",
-      s: "热度 36628215 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-29",
-      url: "https://www.toutiao.com/trending/7724200205121470505/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724200205121470505%22%2C%22hot_board_impr_id%22%3A%22202612291230004AAF4182F56AFB0B47FD%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222027%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7724200205121470505",
+      d: "12-30",
+      url: "https://www.zhihu.com/question/2121252336429548157",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "华山旅游集团为何负债 80 多亿？为什么华山索道净利率高达 43.4%，景区经营方却深陷债务压力？",
-      s: "热度 635万 · 来自知乎实时热榜",
+      t: "2027 年数码国补退出，会对数码消费市场产生怎样的影响？",
+      s: "热度 257万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-29",
-      url: "https://www.zhihu.com/question/2120926158866879177",
+      d: "12-30",
+      url: "https://www.zhihu.com/question/2121358134929273312",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "中戏演员王大卫转行送外卖月入七八千",
+      s: "热度 742.7万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-30",
+      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E7%8E%8B%E5%A4%A7%E5%8D%AB%E8%BD%AC%E8%A1%8C%E9%80%81%E5%A4%96%E5%8D%96%E6%9C%88%E5%85%A5%E4%B8%83%E5%85%AB%E5%8D%83&tn=15007414_23_dg",
       live: true
     },
     {
@@ -174,12 +156,39 @@ window.WB_FEED = {
   ],
   politics: [
     {
+      tag: "实时·头条",
+      t: "一图速览2027年“两新”政策",
+      s: "热度 25435289 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-30",
+      url: "https://www.toutiao.com/article/7724746382375928370",
+      live: true
+    },
+    {
       tag: "实时·知乎",
-      t: "如何看待海口马拉松鸣枪开跑后，智界 RX 计时车突发故障停在赛道中央，导致选手绕行？",
-      s: "热度 2908万 · 来自知乎实时热榜",
+      t: "2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
+      s: "热度 1154万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-29",
-      url: "https://www.zhihu.com/question/2120593582776239276",
+      d: "12-30",
+      url: "https://www.zhihu.com/question/2121362846495930335",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "安理会紧急会议 “四常”一致反对",
+      s: "热度 780.9万 · 来自百度实时热榜",
+      src: "百度",
+      d: "12-30",
+      url: "https://www.baidu.com/s?wd=%E5%AE%89%E7%90%86%E4%BC%9A%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE+%E2%80%9C%E5%9B%9B%E5%B8%B8%E2%80%9D%E4%B8%80%E8%87%B4%E5%8F%8D%E5%AF%B9&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "总书记强调防止新官不理旧账",
+      s: "来自微博实时热榜",
+      src: "微博",
+      d: "12-30",
+      url: "https://s.weibo.com/weibo?q=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BC%BA%E8%B0%83%E9%98%B2%E6%AD%A2%E6%96%B0%E5%AE%98%E4%B8%8D%E7%90%86%E6%97%A7%E8%B4%A6",
       live: true
     },
     {
@@ -224,15 +233,6 @@ window.WB_FEED = {
     }
   ],
   jobs: [
-    {
-      tag: "实时·知乎",
-      t: "央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？",
-      s: "热度 918万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-29",
-      url: "https://www.zhihu.com/question/2120557990348592710",
-      live: true
-    },
     {
       tag: "总量",
       t: "2027 届高校毕业生预计 1299 万人",
@@ -283,6 +283,15 @@ window.WB_FEED = {
     }
   ],
   global: [
+    {
+      tag: "实时·头条",
+      t: "中企在古巴的贸易面临多大风险",
+      s: "热度 8466672 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-30",
+      url: "https://www.toutiao.com/trending/7724854654743350803/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724854654743350803%22%2C%22hot_board_impr_id%22%3A%2220261230111500E9223F85A5549273AF84%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E4%BC%81%E5%9C%A8%E5%8F%A4%E5%B7%B4%E7%9A%84%E8%B4%B8%E6%98%93%E9%9D%A2%E4%B8%B4%E5%A4%9A%E5%A4%A7%E9%A3%8E%E9%99%A9%22%7D&rank=&style_id=40132&topic_id=7724854654743350803",
+      live: true
+    },
     {
       scope: "境内",
       tag: "新规",
