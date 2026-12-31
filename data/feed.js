@@ -1,39 +1,30 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-30 03:17（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2026-12-31 03:29（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-30 03:17",
+  updatedAt: "2026-12-31 03:29",
   brief: [
-    "AI：内娱拍不出的上位感AI短剧给了",
-    "出海：中企在古巴的贸易面临多大风险",
+    "AI：99%AI开发的国产独立游戏《装备大师》发售后卖了5w+份，对此你怎么看？",
+    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
     "就业：2027 届高校毕业生预计 1299 万人",
-    "民生：谭秦东家人发布讣告，称谭医生已经去世，为什么尿毒症进展会如此迅速？"
+    "民生：外卖员38年等来鲁迅文学奖"
   ],
   ai: [
     {
+      tag: "实时·知乎",
+      t: "99%AI开发的国产独立游戏《装备大师》发售后卖了5w+份，对此你怎么看？",
+      s: "热度 96万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-31",
+      url: "https://www.zhihu.com/question/2120909305524253963",
+      live: true
+    },
+    {
       tag: "实时·微博",
-      t: "内娱拍不出的上位感AI短剧给了",
-      s: "热度 76.5万 · 来自微博实时热榜",
+      t: "新手宝妈的AI育儿师阿福",
+      s: "来自微博实时热榜",
       src: "微博",
-      d: "12-30",
-      url: "https://s.weibo.com/weibo?q=%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "怎么看中国首条 8 英寸 90nm 硅光量产线正式通线，外媒称中国找到无需EUV的 AI 算力道路？",
-      s: "热度 383万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-30",
-      url: "https://www.zhihu.com/question/2121011224519374399",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
-      s: "热度 467万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-30",
-      url: "https://www.zhihu.com/question/2121381224530850139",
+      d: "12-31",
+      url: "https://s.weibo.com/weibo?q=%E6%96%B0%E6%89%8B%E5%AE%9D%E5%A6%88%E7%9A%84AI%E8%82%B2%E5%84%BF%E5%B8%88%E9%98%BF%E7%A6%8F",
       live: true
     },
     {
@@ -87,30 +78,39 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·知乎",
-      t: "谭秦东家人发布讣告，称谭医生已经去世，为什么尿毒症进展会如此迅速？",
-      s: "热度 199万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-30",
-      url: "https://www.zhihu.com/question/2121252336429548157",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "2027 年数码国补退出，会对数码消费市场产生怎样的影响？",
-      s: "热度 257万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-30",
-      url: "https://www.zhihu.com/question/2121358134929273312",
-      live: true
-    },
-    {
       tag: "实时·百度",
-      t: "中戏演员王大卫转行送外卖月入七八千",
-      s: "热度 742.7万 · 来自百度实时热榜",
+      t: "外卖员38年等来鲁迅文学奖",
+      s: "热度 637.5万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-30",
-      url: "https://www.baidu.com/s?wd=%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E7%8E%8B%E5%A4%A7%E5%8D%AB%E8%BD%AC%E8%A1%8C%E9%80%81%E5%A4%96%E5%8D%96%E6%9C%88%E5%85%A5%E4%B8%83%E5%85%AB%E5%8D%83&tn=15007414_23_dg",
+      d: "12-31",
+      url: "https://www.baidu.com/s?wd=%E5%A4%96%E5%8D%96%E5%91%9838%E5%B9%B4%E7%AD%89%E6%9D%A5%E9%B2%81%E8%BF%85%E6%96%87%E5%AD%A6%E5%A5%96&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "医生谈小羊蹄美甲健康风险",
+      s: "热度 32.3万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-31",
+      url: "https://s.weibo.com/weibo?q=%E5%8C%BB%E7%94%9F%E8%B0%88%E5%B0%8F%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E5%81%A5%E5%BA%B7%E9%A3%8E%E9%99%A9",
+      live: true
+    },
+    {
+      tag: "实时·微博",
+      t: "元旦消费热潮释放市场强劲活力",
+      s: "热度 33.4万 · 来自微博实时热榜",
+      src: "微博",
+      d: "12-31",
+      url: "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E6%B6%88%E8%B4%B9%E7%83%AD%E6%BD%AE%E9%87%8A%E6%94%BE%E5%B8%82%E5%9C%BA%E5%BC%BA%E5%8A%B2%E6%B4%BB%E5%8A%9B",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？",
+      s: "热度 331万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-31",
+      url: "https://www.zhihu.com/question/2121698745054262896",
       live: true
     },
     {
@@ -156,39 +156,30 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·头条",
-      t: "一图速览2027年“两新”政策",
-      s: "热度 25435289 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-30",
-      url: "https://www.toutiao.com/article/7724746382375928370",
+      tag: "实时·知乎",
+      t: "如果给自己颁一个 2026 年度大奖，奖项名称由你自己决定，你会给自己颁什么奖？",
+      s: "热度 132万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "12-31",
+      url: "https://www.zhihu.com/question/2113671823065878859",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
-      s: "热度 1154万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-30",
-      url: "https://www.zhihu.com/question/2121362846495930335",
+      tag: "实时·头条",
+      t: "洪磊任外交部副部长",
+      s: "热度 5144582 · 来自头条实时热榜",
+      src: "头条",
+      d: "12-31",
+      url: "https://www.toutiao.com/trending/7725020768161038390/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725020768161038390%22%2C%22hot_board_impr_id%22%3A%2220261231112812F65914D47866F36CC516%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%22%7D&rank=&style_id=40132&topic_id=7725020768161038390",
       live: true
     },
     {
       tag: "实时·百度",
-      t: "安理会紧急会议 “四常”一致反对",
-      s: "热度 780.9万 · 来自百度实时热榜",
+      t: "2027“国补”政策更精准更有温度",
+      s: "热度 761.9万 · 来自百度实时热榜",
       src: "百度",
-      d: "12-30",
-      url: "https://www.baidu.com/s?wd=%E5%AE%89%E7%90%86%E4%BC%9A%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE+%E2%80%9C%E5%9B%9B%E5%B8%B8%E2%80%9D%E4%B8%80%E8%87%B4%E5%8F%8D%E5%AF%B9&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "总书记强调防止新官不理旧账",
-      s: "来自微博实时热榜",
-      src: "微博",
-      d: "12-30",
-      url: "https://s.weibo.com/weibo?q=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BC%BA%E8%B0%83%E9%98%B2%E6%AD%A2%E6%96%B0%E5%AE%98%E4%B8%8D%E7%90%86%E6%97%A7%E8%B4%A6",
+      d: "12-31",
+      url: "https://www.baidu.com/s?wd=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6&tn=15007414_23_dg",
       live: true
     },
     {
@@ -283,15 +274,6 @@ window.WB_FEED = {
     }
   ],
   global: [
-    {
-      tag: "实时·头条",
-      t: "中企在古巴的贸易面临多大风险",
-      s: "热度 8466672 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-30",
-      url: "https://www.toutiao.com/trending/7724854654743350803/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724854654743350803%22%2C%22hot_board_impr_id%22%3A%2220261230111500E9223F85A5549273AF84%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E4%BC%81%E5%9C%A8%E5%8F%A4%E5%B7%B4%E7%9A%84%E8%B4%B8%E6%98%93%E9%9D%A2%E4%B8%B4%E5%A4%9A%E5%A4%A7%E9%A3%8E%E9%99%A9%22%7D&rank=&style_id=40132&topic_id=7724854654743350803",
-      live: true
-    },
     {
       scope: "境内",
       tag: "新规",
