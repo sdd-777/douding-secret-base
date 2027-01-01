@@ -1,30 +1,93 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2026-12-31 03:29（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2027-01-01 03:35（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2026-12-31 03:29",
+  updatedAt: "2027-01-01 03:35",
   brief: [
-    "AI：99%AI开发的国产独立游戏《装备大师》发售后卖了5w+份，对此你怎么看？",
+    "AI：山东夫妻把3800斤苹果送给了摆摊女孩",
     "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：2027 届高校毕业生预计 1299 万人",
-    "民生：外卖员38年等来鲁迅文学奖"
+    "就业：孙怡工作室硬刚汤晶媚工作室",
+    "民生：「中餐」列入联合国教科文组织人类非遗代表作名录"
   ],
   ai: [
     {
-      tag: "实时·知乎",
-      t: "99%AI开发的国产独立游戏《装备大师》发售后卖了5w+份，对此你怎么看？",
-      s: "热度 96万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-31",
-      url: "https://www.zhihu.com/question/2120909305524253963",
+      tag: "实时·百度",
+      t: "山东夫妻把3800斤苹果送给了摆摊女孩",
+      s: "热度 647.7万 · 来自百度实时热榜",
+      src: "百度",
+      d: "01-01",
+      url: "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E5%A4%AB%E5%A6%BB%E6%8A%8A3800%E6%96%A4%E8%8B%B9%E6%9E%9C%E9%80%81%E7%BB%99%E4%BA%86%E6%91%86%E6%91%8A%E5%A5%B3%E5%AD%A9&tn=15007414_23_dg",
       live: true
     },
     {
-      tag: "实时·微博",
-      t: "新手宝妈的AI育儿师阿福",
-      s: "来自微博实时热榜",
-      src: "微博",
-      d: "12-31",
-      url: "https://s.weibo.com/weibo?q=%E6%96%B0%E6%89%8B%E5%AE%9D%E5%A6%88%E7%9A%84AI%E8%82%B2%E5%84%BF%E5%B8%88%E9%98%BF%E7%A6%8F",
+      tag: "实时·知乎",
+      t: "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
+      s: "热度 108万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-01",
+      url: "https://www.zhihu.com/question/2122245020744996650",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "如何评价OpenAI发布大量数学手稿，宣称证明大黎曼猜想、朗兰兹纲领核心猜想，推翻强弱宇宙监督猜想？",
+      s: "热度 109万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-01",
+      url: "https://www.zhihu.com/question/2122240716189459004",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "华为徐直军称算力基础设施是「确定性的大机会」，并强调坚持硬件战略，为什么AI越发展，硬件反而越重要？",
+      s: "热度 112万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-01",
+      url: "https://www.zhihu.com/question/2121963043970213667",
+      live: true
+    },
+    {
+      tag: "实时·百度",
+      t: "特斯拉第三代人形机器人震撼亮相",
+      s: "热度 704.1万 · 来自百度实时热榜",
+      src: "百度",
+      d: "01-01",
+      url: "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%87%E6%92%BC%E4%BA%AE%E7%9B%B8&tn=15007414_23_dg",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "DeepSeek 比Kimi 好在哪里？",
+      s: "热度 119万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-01",
+      url: "https://www.zhihu.com/question/1885121338173289950",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "特斯拉第三代人形机器人亮相",
+      s: "热度 5997194 · 来自头条实时热榜",
+      src: "头条",
+      d: "01-01",
+      url: "https://www.toutiao.com/trending/7725547183935619622/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725547183935619622%22%2C%22hot_board_impr_id%22%3A%2220270101113502D8109A2834CD9FC7725F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%AE%E7%9B%B8%22%7D&rank=&style_id=40132&topic_id=7725547183935619622",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？",
+      s: "热度 259万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-01",
+      url: "https://www.zhihu.com/question/2121975079169016096",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "如何评价DeepSeek Harness理科学习插件DSH-Grind？",
+      s: "热度 338万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-01",
+      url: "https://www.zhihu.com/question/2121213492174905998",
       live: true
     },
     {
@@ -78,42 +141,6 @@ window.WB_FEED = {
   ],
   social: [
     {
-      tag: "实时·百度",
-      t: "外卖员38年等来鲁迅文学奖",
-      s: "热度 637.5万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-31",
-      url: "https://www.baidu.com/s?wd=%E5%A4%96%E5%8D%96%E5%91%9838%E5%B9%B4%E7%AD%89%E6%9D%A5%E9%B2%81%E8%BF%85%E6%96%87%E5%AD%A6%E5%A5%96&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "医生谈小羊蹄美甲健康风险",
-      s: "热度 32.3万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-31",
-      url: "https://s.weibo.com/weibo?q=%E5%8C%BB%E7%94%9F%E8%B0%88%E5%B0%8F%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E5%81%A5%E5%BA%B7%E9%A3%8E%E9%99%A9",
-      live: true
-    },
-    {
-      tag: "实时·微博",
-      t: "元旦消费热潮释放市场强劲活力",
-      s: "热度 33.4万 · 来自微博实时热榜",
-      src: "微博",
-      d: "12-31",
-      url: "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E6%B6%88%E8%B4%B9%E7%83%AD%E6%BD%AE%E9%87%8A%E6%94%BE%E5%B8%82%E5%9C%BA%E5%BC%BA%E5%8A%B2%E6%B4%BB%E5%8A%9B",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？",
-      s: "热度 331万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "12-31",
-      url: "https://www.zhihu.com/question/2121698745054262896",
-      live: true
-    },
-    {
       tag: "文化",
       t: "「中餐」列入联合国教科文组织人类非遗代表作名录",
       s: "12 月 1 日通过。至此中国共有 46 个项目列入非遗名录名册，总数世界第一。可作饮食文化对外传播的素材。",
@@ -157,29 +184,20 @@ window.WB_FEED = {
   politics: [
     {
       tag: "实时·知乎",
-      t: "如果给自己颁一个 2026 年度大奖，奖项名称由你自己决定，你会给自己颁什么奖？",
-      s: "热度 132万 · 来自知乎实时热榜",
+      t: "国防部回应「中国航母已有远离本土作战部署能力」，称辽宁舰编队远海实战化训练是年度例行性安排，怎样解读？",
+      s: "热度 104万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "12-31",
-      url: "https://www.zhihu.com/question/2113671823065878859",
+      d: "01-01",
+      url: "https://www.zhihu.com/question/2122000315675437007",
       live: true
     },
     {
-      tag: "实时·头条",
-      t: "洪磊任外交部副部长",
-      s: "热度 5144582 · 来自头条实时热榜",
-      src: "头条",
-      d: "12-31",
-      url: "https://www.toutiao.com/trending/7725020768161038390/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725020768161038390%22%2C%22hot_board_impr_id%22%3A%2220261231112812F65914D47866F36CC516%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%22%7D&rank=&style_id=40132&topic_id=7725020768161038390",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "2027“国补”政策更精准更有温度",
-      s: "热度 761.9万 · 来自百度实时热榜",
-      src: "百度",
-      d: "12-31",
-      url: "https://www.baidu.com/s?wd=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6&tn=15007414_23_dg",
+      tag: "实时·微博",
+      t: "跟着总书记看2027两件大事",
+      s: "来自微博实时热榜",
+      src: "微博",
+      d: "01-01",
+      url: "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9C%8B2027%E4%B8%A4%E4%BB%B6%E5%A4%A7%E4%BA%8B",
       live: true
     },
     {
@@ -224,6 +242,15 @@ window.WB_FEED = {
     }
   ],
   jobs: [
+    {
+      tag: "实时·微博",
+      t: "孙怡工作室硬刚汤晶媚工作室",
+      s: "热度 38.6万 · 来自微博实时热榜",
+      src: "微博",
+      d: "01-01",
+      url: "https://s.weibo.com/weibo?q=%E5%AD%99%E6%80%A1%E5%B7%A5%E4%BD%9C%E5%AE%A4%E7%A1%AC%E5%88%9A%E6%B1%A4%E6%99%B6%E5%AA%9A%E5%B7%A5%E4%BD%9C%E5%AE%A4",
+      live: true
+    },
     {
       tag: "总量",
       t: "2027 届高校毕业生预计 1299 万人",
