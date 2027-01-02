@@ -1,93 +1,57 @@
-/* 每日情报源 · GitHub Actions 自动生成于 2027-01-01 03:35（4/4 平台）
+/* 每日情报源 · GitHub Actions 自动生成于 2027-01-02 03:09（4/4 平台）
    结构：brief / ai / social / politics / jobs / global（含 scope 境内·境外） */
 window.WB_FEED = {
-  updatedAt: "2027-01-01 03:35",
+  updatedAt: "2027-01-02 03:09",
   brief: [
-    "AI：山东夫妻把3800斤苹果送给了摆摊女孩",
-    "出海：《对外投资管理办法》12 月 1 日施行，出海进入全周期监管",
-    "就业：孙怡工作室硬刚汤晶媚工作室",
-    "民生：「中餐」列入联合国教科文组织人类非遗代表作名录"
+    "AI：OpenAI 确认 Codex 存在漏洞，关闭分析功能仍会上传本地代码，会带来哪些实际安全隐患？",
+    "出海：本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
+    "就业：2027 届高校毕业生预计 1299 万人",
+    "民生：国足终于不是养老院了"
   ],
   ai: [
     {
-      tag: "实时·百度",
-      t: "山东夫妻把3800斤苹果送给了摆摊女孩",
-      s: "热度 647.7万 · 来自百度实时热榜",
-      src: "百度",
-      d: "01-01",
-      url: "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E5%A4%AB%E5%A6%BB%E6%8A%8A3800%E6%96%A4%E8%8B%B9%E6%9E%9C%E9%80%81%E7%BB%99%E4%BA%86%E6%91%86%E6%91%8A%E5%A5%B3%E5%AD%A9&tn=15007414_23_dg",
+      tag: "实时·知乎",
+      t: "OpenAI 确认 Codex 存在漏洞，关闭分析功能仍会上传本地代码，会带来哪些实际安全隐患？",
+      s: "热度 111万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-02",
+      url: "https://www.zhihu.com/question/2122214576288699715",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "怎么看待OpenAI宣称证伪了宇宙监督猜想？",
-      s: "热度 108万 · 来自知乎实时热榜",
+      t: "鉴于ChatGPT频繁重置，这是否意味着算力成本已大幅降低？",
+      s: "热度 124万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "01-01",
-      url: "https://www.zhihu.com/question/2122245020744996650",
+      d: "01-02",
+      url: "https://www.zhihu.com/question/2120575641338880747",
       live: true
     },
     {
       tag: "实时·知乎",
-      t: "如何评价OpenAI发布大量数学手稿，宣称证明大黎曼猜想、朗兰兹纲领核心猜想，推翻强弱宇宙监督猜想？",
-      s: "热度 109万 · 来自知乎实时热榜",
+      t: "本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
+      s: "热度 173万 · 来自知乎实时热榜",
       src: "知乎",
-      d: "01-01",
-      url: "https://www.zhihu.com/question/2122240716189459004",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "华为徐直军称算力基础设施是「确定性的大机会」，并强调坚持硬件战略，为什么AI越发展，硬件反而越重要？",
-      s: "热度 112万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "01-01",
-      url: "https://www.zhihu.com/question/2121963043970213667",
-      live: true
-    },
-    {
-      tag: "实时·百度",
-      t: "特斯拉第三代人形机器人震撼亮相",
-      s: "热度 704.1万 · 来自百度实时热榜",
-      src: "百度",
-      d: "01-01",
-      url: "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%87%E6%92%BC%E4%BA%AE%E7%9B%B8&tn=15007414_23_dg",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "DeepSeek 比Kimi 好在哪里？",
-      s: "热度 119万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "01-01",
-      url: "https://www.zhihu.com/question/1885121338173289950",
+      d: "01-02",
+      url: "https://www.zhihu.com/question/2122382423480722915",
       live: true
     },
     {
       tag: "实时·头条",
-      t: "特斯拉第三代人形机器人亮相",
-      s: "热度 5997194 · 来自头条实时热榜",
+      t: "跨年晚会纯AI零真人",
+      s: "热度 9613040 · 来自头条实时热榜",
       src: "头条",
-      d: "01-01",
-      url: "https://www.toutiao.com/trending/7725547183935619622/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725547183935619622%22%2C%22hot_board_impr_id%22%3A%2220270101113502D8109A2834CD9FC7725F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%AE%E7%9B%B8%22%7D&rank=&style_id=40132&topic_id=7725547183935619622",
+      d: "01-02",
+      url: "https://www.toutiao.com/trending/7725476269525303336/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725476269525303336%22%2C%22hot_board_impr_id%22%3A%22202701021108481E2C66AF3CC2B6D5B091%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E7%BA%AFAI%E9%9B%B6%E7%9C%9F%E4%BA%BA%22%7D&rank=&style_id=40132&topic_id=7725476269525303336",
       live: true
     },
     {
-      tag: "实时·知乎",
-      t: "怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？",
-      s: "热度 259万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "01-01",
-      url: "https://www.zhihu.com/question/2121975079169016096",
-      live: true
-    },
-    {
-      tag: "实时·知乎",
-      t: "如何评价DeepSeek Harness理科学习插件DSH-Grind？",
-      s: "热度 338万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "01-01",
-      url: "https://www.zhihu.com/question/2121213492174905998",
+      tag: "实时·百度",
+      t: "iPhone遭恶意攻击！苹果回应",
+      s: "热度 732.8万 · 来自百度实时热榜",
+      src: "百度",
+      d: "01-02",
+      url: "https://www.baidu.com/s?wd=iPhone%E9%81%AD%E6%81%B6%E6%84%8F%E6%94%BB%E5%87%BB%EF%BC%81%E8%8B%B9%E6%9E%9C%E5%9B%9E%E5%BA%94&tn=15007414_23_dg",
       live: true
     },
     {
@@ -141,6 +105,24 @@ window.WB_FEED = {
   ],
   social: [
     {
+      tag: "实时·头条",
+      t: "国足终于不是养老院了",
+      s: "热度 10624053 · 来自头条实时热榜",
+      src: "头条",
+      d: "01-02",
+      url: "https://www.toutiao.com/trending/7725446201822756905/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725446201822756905%22%2C%22hot_board_impr_id%22%3A%22202701021108481E2C66AF3CC2B6D5B091%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E8%B6%B3%E7%BB%88%E4%BA%8E%E4%B8%8D%E6%98%AF%E5%85%BB%E8%80%81%E9%99%A2%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7725446201822756905",
+      live: true
+    },
+    {
+      tag: "实时·头条",
+      t: "129万抗癌针纳入医保后降价超100万",
+      s: "热度 14340971 · 来自头条实时热榜",
+      src: "头条",
+      d: "01-02",
+      url: "https://www.toutiao.com/trending/7724663208174321702/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724663208174321702%22%2C%22hot_board_impr_id%22%3A%22202701021108481E2C66AF3CC2B6D5B091%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87%22%7D&rank=&style_id=40132&topic_id=7724663208174321702",
+      live: true
+    },
+    {
       tag: "文化",
       t: "「中餐」列入联合国教科文组织人类非遗代表作名录",
       s: "12 月 1 日通过。至此中国共有 46 个项目列入非遗名录名册，总数世界第一。可作饮食文化对外传播的素材。",
@@ -183,21 +165,12 @@ window.WB_FEED = {
   ],
   politics: [
     {
-      tag: "实时·知乎",
-      t: "国防部回应「中国航母已有远离本土作战部署能力」，称辽宁舰编队远海实战化训练是年度例行性安排，怎样解读？",
-      s: "热度 104万 · 来自知乎实时热榜",
-      src: "知乎",
-      d: "01-01",
-      url: "https://www.zhihu.com/question/2122000315675437007",
-      live: true
-    },
-    {
       tag: "实时·微博",
-      t: "跟着总书记看2027两件大事",
+      t: "跟着习近平总书记奔赴2027",
       s: "来自微博实时热榜",
       src: "微博",
-      d: "01-01",
-      url: "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9C%8B2027%E4%B8%A4%E4%BB%B6%E5%A4%A7%E4%BA%8B",
+      d: "01-02",
+      url: "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A5%94%E8%B5%B42027",
       live: true
     },
     {
@@ -242,15 +215,6 @@ window.WB_FEED = {
     }
   ],
   jobs: [
-    {
-      tag: "实时·微博",
-      t: "孙怡工作室硬刚汤晶媚工作室",
-      s: "热度 38.6万 · 来自微博实时热榜",
-      src: "微博",
-      d: "01-01",
-      url: "https://s.weibo.com/weibo?q=%E5%AD%99%E6%80%A1%E5%B7%A5%E4%BD%9C%E5%AE%A4%E7%A1%AC%E5%88%9A%E6%B1%A4%E6%99%B6%E5%AA%9A%E5%B7%A5%E4%BD%9C%E5%AE%A4",
-      live: true
-    },
     {
       tag: "总量",
       t: "2027 届高校毕业生预计 1299 万人",
@@ -301,6 +265,24 @@ window.WB_FEED = {
     }
   ],
   global: [
+    {
+      tag: "实时·知乎",
+      t: "本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
+      s: "热度 173万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-02",
+      url: "https://www.zhihu.com/question/2122382423480722915",
+      live: true
+    },
+    {
+      tag: "实时·知乎",
+      t: "比亚迪2026年销量突破460万辆，海外销量首次超过180万辆，同比增长76.5%，如何评价这一成绩？",
+      s: "热度 287万 · 来自知乎实时热榜",
+      src: "知乎",
+      d: "01-02",
+      url: "https://www.zhihu.com/question/2122410158831825050",
+      live: true
+    },
     {
       scope: "境内",
       tag: "新规",
